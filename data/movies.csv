@@ -1,0 +1,1683 @@
+movie_id,title,release_year,director,genres,primary_genre,budget_millions,avg_rating_baseline,popularity_score,imdb_id
+1,Night,1991,Taika Waititi,Children,Children,55.8,3.27,0.77,tt1558591
+2,A Night Storm,2024,John McTiernan,Documentary,Documentary,181.8,3.2,0.48,tt7138374
+3,Shattered Shadow,1960,Alfonso Cuarón,Horror|Fantasy|Comedy,Horror,3.6,3.33,0.84,tt1814803
+4,Our Moon,1993,Christopher Nolan,Western|Children|Mystery,Western,10.9,3.23,0.37,tt6167228
+5,Flying Heart Storm,1997,Ridley Scott,Children|Mystery|Fantasy|Drama,Children,52.7,3.32,0.55,tt6310606
+6,Falling Shadow,1969,John McTiernan,Western|Drama|Crime,Western,7.2,3.31,0.47,tt9444066
+7,Lost Experiment,1989,Christopher Nolan,Mystery|Fantasy|Animation|Children,Mystery,73.5,3.29,0.63,tt5379418
+8,Eternal Mountain,2018,Paul Thomas Anderson,Drama|Fantasy,Drama,189.3,3.36,0.67,tt9890057
+9,Old Life,1971,Quentin Tarantino,Comedy|Crime|Romance|Film-Noir,Comedy,1.4,3.33,0.57,tt7952574
+10,Broken Story,1974,John Woo,Horror|Children|Film-Noir,Horror,6.8,3.22,0.41,tt4518934
+11,Project Love,1998,Terrence Malick,Documentary|Comedy|Musical,Documentary,62.2,3.27,0.57,tt8997858
+12,Legend Night,1974,Akira Kurosawa,Film-Noir|Drama|Adventure|Children,Film-Noir,13.2,3.31,0.89,tt1537026
+13,Resurrection Project,1976,Wes Anderson,Western|Crime|Fantasy,Western,8.2,3.27,0.59,tt3653384
+14,Project,1985,Lars von Trier,Musical|Sci-Fi,Musical,72.5,3.26,0.5,tt4259166
+15,Lost Night,1989,Tony Scott,Animation|Adventure,Animation,22.2,3.36,1.02,tt5643670
+16,Old Shadow,1987,John Woo,Thriller,Thriller,23.2,3.33,0.63,tt6929332
+17,Our Algorithm River,2012,Stanley Kubrick,Adventure|Children|Western|Documentary,Adventure,184.8,3.26,0.67,tt1933230
+18,New Castle River,1983,Damien Chazelle,Animation|Sci-Fi,Animation,65.6,3.34,0.92,tt1742635
+19,Broken Story,1990,Alfonso Cuarón,Thriller|Documentary,Thriller,69.8,3.26,0.74,tt2862152
+20,Secret Ice,2018,Barry Jenkins,Western|Thriller,Western,47.2,3.24,0.38,tt1081186
+21,Broken Dream,1967,Quentin Tarantino,War|Western|Crime,War,1.3,3.23,0.47,tt3217625
+22,My Protocol,2011,Denis Villeneuve,Drama|Adventure|Animation|Documentary,Drama,167.8,3.34,0.72,tt5407805
+23,Sky,2000,Jordan Peele,Comedy|Film-Noir,Comedy,119.7,3.29,0.82,tt1317071
+24,Forgotten Queen,1969,John Woo,Fantasy|Comedy,Fantasy,14.0,3.38,1.04,tt4198412
+25,First Bridge,1998,Richard Linklater,War|Action|Film-Noir|Sci-Fi|Horror,War,12.8,3.27,0.74,tt4537001
+26,Our Mission,1994,Barry Jenkins,Horror|Documentary|Fantasy,Horror,42.9,3.25,0.38,tt952264
+27,Final Shadow Sun,1976,Terrence Malick,Crime|Sci-Fi|Romance|Fantasy|Action,Crime,2.1,3.36,1.04,tt2600715
+28,Waiting Star,1978,Jean-Luc Godard,Film-Noir,Film-Noir,5.8,3.12,0.36,tt769324
+29,Sky,1973,Andrei Tarkovsky,Romance|Comedy|Drama,Romance,13.0,3.42,1.23,tt3070445
+30,Night Sun,2012,Jordan Peele,Children|Mystery,Children,219.3,3.27,0.75,tt3831818
+31,Leaving Wall Resurrection,1989,Taika Waititi,Documentary,Documentary,34.9,3.2,0.31,tt1264686
+32,Shadow Window,2011,John Woo,Action|Children,Action,220.5,3.35,0.53,tt9840679
+33,Ice Legend,2015,Andrei Tarkovsky,Horror|Romance|Children,Horror,102.4,3.3,0.65,tt4373534
+34,Final Story,1985,Akira Kurosawa,Horror|Western,Horror,54.8,3.2,0.25,tt5138571
+35,Falling Forest Chronicles,1997,Ang Lee,Romance,Romance,54.9,3.38,0.66,tt3019694
+36,Rain,1960,Lars von Trier,Romance|Horror,Romance,7.2,3.31,0.59,tt3685314
+37,Standing Revelation,1970,Barry Jenkins,Horror|Animation|Drama,Horror,10.3,3.33,0.48,tt3440845
+38,A Fire,1969,Stanley Kubrick,Documentary|Mystery,Documentary,7.7,3.24,0.35,tt193026
+39,Experiment,2014,Taika Waititi,War|Sci-Fi,War,22.1,3.27,0.41,tt2136059
+40,Standing Wall,2000,François Truffaut,War|Romance|Sci-Fi,War,225.3,3.31,0.77,tt8063715
+41,Walking Fire,1995,Sam Raimi,Drama|Fantasy,Drama,38.0,3.36,0.88,tt4034149
+42,Lost Castle Time,1989,Hayao Miyazaki,Documentary|Animation|Romance,Documentary,35.6,3.3,0.63,tt7075534
+43,Waiting Forest Experiment,1962,Michael Mann,Action|Musical,Action,4.8,3.3,0.53,tt7130010
+44,Running Castle,1988,George Lucas,Romance|Thriller,Romance,7.2,3.35,0.59,tt6883308
+45,Wall,1963,Federico Fellini,Action|Animation|Romance,Action,2.5,3.38,0.72,tt943636
+46,Lost Sky Sun,2008,Damien Chazelle,Romance|Fantasy|Animation,Romance,122.9,3.33,0.83,tt973851
+47,Moon Heart,1965,Steven Spielberg,Documentary|Action|Comedy|Children,Documentary,2.3,3.34,0.79,tt9561839
+48,Wall,2007,Alfonso Cuarón,Children|Crime|Film-Noir,Children,35.9,3.25,0.26,tt5333774
+49,Leaving Ocean Journey,1985,David Fincher,Drama|Children|Film-Noir,Drama,68.8,3.27,0.61,tt2130966
+50,Queen,2004,John Woo,Musical|Animation,Musical,131.4,3.25,0.42,tt7147416
+51,Love,2006,Terrence Malick,Sci-Fi|Comedy|Romance|Animation,Sci-Fi,186.1,3.38,1.1,tt4631230
+52,Castle,2019,Jean-Luc Godard,Fantasy|Horror|Drama|Romance,Fantasy,234.3,3.34,0.53,tt7663202
+53,Ultimate Queen,2008,Michael Haneke,Horror,Horror,53.6,3.25,0.36,tt4434434
+54,Finding Legend,1995,Ang Lee,Documentary,Documentary,11.4,3.2,0.49,tt8296976
+55,Old Chronicles Journey,2022,François Truffaut,Animation|Film-Noir|Drama,Animation,107.1,3.29,0.43,tt9856883
+56,Broken Garden Mission,2002,Andrei Tarkovsky,Fantasy|Film-Noir|Western,Fantasy,65.3,3.19,0.47,tt5394016
+57,Broken Project,1984,Chloé Zhao,Fantasy|War|Film-Noir,Fantasy,78.5,3.21,0.56,tt5070190
+58,First Rain Castle,1976,Damien Chazelle,Adventure,Adventure,8.5,3.4,0.96,tt2218618
+59,Project,1961,Michael Mann,Thriller|Sci-Fi,Thriller,5.4,3.34,0.99,tt4335884
+60,Gate Heart,2011,George Lucas,Adventure,Adventure,46.4,3.4,1.05,tt5197514
+61,Old War,2013,John McTiernan,Drama|War|Mystery,Drama,118.1,3.3,0.57,tt9973813
+62,Rain,1967,Richard Linklater,Children|Documentary|War|Comedy|Horror,Children,1.7,3.27,0.41,tt9360893
+63,The Forest Legend,2020,Barry Jenkins,Film-Noir,Film-Noir,179.7,3.12,0.3,tt7717381
+64,Old Ice,1985,Jean-Luc Godard,Drama,Drama,53.6,3.42,1.2,tt2486328
+65,First Revelation Mission,1996,François Truffaut,Film-Noir,Film-Noir,57.5,3.12,0.36,tt8496529
+66,Ultimate Mind,2015,Pedro Almodóvar,Action|Animation|Drama,Action,240.9,3.39,1.05,tt9750239
+67,The Project,1994,Michael Mann,Crime,Crime,40.3,3.35,0.81,tt4766692
+68,Shattered River,2022,Ridley Scott,Romance|Horror,Romance,87.1,3.31,0.38,tt2798193
+69,Flying Door Mountain,1964,Stanley Kubrick,Fantasy,Fantasy,5.2,3.3,0.88,tt6880932
+70,Resurrection,2019,Ingmar Bergman,War,War,96.8,3.2,0.5,tt7516216
+71,Sky Life,1996,François Truffaut,Thriller|Children|Action|Horror,Thriller,50.7,3.32,0.47,tt2757144
+72,The King Storm,1974,Stanley Kubrick,Comedy|Thriller|Film-Noir|Fantasy,Comedy,10.7,3.3,0.55,tt8194999
+73,Fire,1978,Hayao Miyazaki,War|Comedy,War,13.0,3.33,0.5,tt7061578
+74,Standing Window Story,1996,Lars von Trier,Thriller|Comedy|Sci-Fi|Fantasy,Thriller,41.3,3.36,0.59,tt9217243
+75,Leaving Wind,1990,Michael Mann,Romance|Adventure,Romance,28.9,3.39,0.75,tt6495997
+76,Falling Revelation,1979,George Lucas,Comedy|War|Horror|Romance|Adventure,Comedy,13.2,3.33,0.63,tt8923994
+77,Story,2012,Paul Thomas Anderson,Fantasy,Fantasy,91.3,3.3,0.72,tt1447467
+78,Protocol,2008,Pedro Almodóvar,Thriller|Adventure|Animation,Thriller,66.3,3.35,0.83,tt4921419
+79,Mission Love,1972,François Truffaut,Film-Noir|Action,Film-Noir,1.2,3.27,0.71,tt5021894
+80,Final Time Forest,1983,Alfonso Cuarón,Mystery|Drama,Mystery,42.3,3.35,0.76,tt3995475
+81,Great Wall Story,2019,Barry Jenkins,Crime|Animation|Sci-Fi,Crime,236.9,3.34,1.02,tt5118975
+82,River,2018,Lars von Trier,Mystery|Thriller,Mystery,35.6,3.3,0.53,tt6122335
+83,Flying Light Algorithm,2010,Damien Chazelle,Adventure,Adventure,228.5,3.4,1.0,tt4901541
+84,Storm,2005,Taika Waititi,Fantasy|Comedy|Children,Fantasy,226.8,3.34,0.78,tt5283033
+85,Day,1976,Ridley Scott,Horror|Romance|Crime|Children,Horror,2.4,3.31,0.65,tt6238070
+86,Leaving Shadow,1992,John Carpenter,Film-Noir|Horror|Children|Drama|Adventure,Film-Noir,15.6,3.29,0.87,tt6767458
+87,Awakening,1971,Federico Fellini,Western,Western,2.3,3.15,0.26,tt4498338
+88,Waiting Signal,1973,Taika Waititi,Western|Horror,Western,13.8,3.2,0.29,tt1160605
+89,Wall,1998,Ingmar Bergman,Adventure,Adventure,76.0,3.4,0.64,tt8364869
+90,Old Castle Wall,2007,John Woo,Comedy|Romance,Comedy,167.2,3.41,1.1,tt6947048
+91,Shadow Star,1987,François Truffaut,Drama|Musical,Drama,12.5,3.3,0.71,tt9234621
+92,Matrix Mountain,1995,Greta Gerwig,Sci-Fi|Animation|Documentary|Horror|Western,Sci-Fi,49.8,3.25,0.27,tt5695355
+93,Last Revelation,1968,Ang Lee,Documentary|Drama,Documentary,5.3,3.31,0.4,tt147572
+94,Last Life,1982,Denis Villeneuve,Action|Comedy|Western,Action,31.9,3.34,0.88,tt9979312
+95,First Ice Mission,2013,Sam Raimi,Animation,Animation,124.3,3.33,0.83,tt8710704
+96,Ultimate Window Code,1965,Sam Raimi,Action|Adventure,Action,15.0,3.41,1.11,tt7251684
+97,Door,2016,David Fincher,Horror|Comedy|Animation|Thriller,Horror,76.0,3.34,0.76,tt9299894
+98,Ocean,1997,Stanley Kubrick,Romance|Children|War,Romance,69.0,3.28,0.65,tt9349870
+99,Sky,1989,Ingmar Bergman,Sci-Fi|Mystery,Sci-Fi,36.2,3.31,0.37,tt7259911
+100,Great Star,2020,David Fincher,Animation,Animation,32.4,3.33,0.39,tt6351976
+101,King King,2002,Denis Villeneuve,Romance|Adventure,Romance,242.4,3.39,0.85,tt5999644
+102,Infinite Sky Gate,1988,James Cameron,Western|Musical,Western,13.6,3.16,0.25,tt3894319
+103,King,1963,John McTiernan,Fantasy|Action|Crime|Comedy,Fantasy,10.7,3.38,0.62,tt5801311
+104,First Time,2011,David Fincher,Action,Action,32.0,3.42,0.88,tt6411494
+105,Lost World Quest,2001,Michael Mann,Adventure|Comedy|Crime,Adventure,191.1,3.4,0.44,tt1468710
+106,Falling River Bridge,2013,Damien Chazelle,War|Children,War,92.8,3.24,0.29,tt8264342
+107,Dark Day Legend,1967,Martin Scorsese,Documentary|Comedy,Documentary,11.6,3.33,0.51,tt2113003
+108,Running River Ocean,1989,Tim Burton,Musical|Animation|Mystery,Musical,69.6,3.26,0.28,tt414430
+109,My Wind,2011,Terrence Malick,Children|Mystery,Children,15.0,3.27,0.45,tt7819145
+110,Star Love,1991,Jean-Luc Godard,War|Animation|Mystery,War,70.3,3.27,0.66,tt3817362
+111,First Heart,1974,Sam Raimi,Musical|Western|Comedy,Musical,3.9,3.26,0.33,tt3409671
+112,Last Project,1969,Bong Joon-ho,Thriller|Sci-Fi|War|Horror|Film-Noir,Thriller,9.8,3.25,0.74,tt5522534
+113,Signal Bridge,1968,John Carpenter,Film-Noir|Fantasy,Film-Noir,9.1,3.21,0.36,tt1344712
+114,Ultimate Day Light,1969,Ridley Scott,War|Mystery|Sci-Fi,War,8.9,3.27,0.8,tt788246
+115,Standing Queen,2001,John McTiernan,Comedy|Adventure,Comedy,118.1,3.42,1.11,tt5861929
+116,Mind,1982,Christopher Nolan,Sci-Fi|Western,Sci-Fi,44.3,3.25,0.55,tt6205194
+117,Dark Ocean Sun,1966,Terrence Malick,Animation|Horror|Children,Animation,8.6,3.28,0.5,tt4327787
+118,Algorithm,1979,Michael Haneke,Comedy,Comedy,13.8,3.45,0.73,tt6675963
+119,Flying Mind Ocean,2002,Wes Anderson,War|Animation|Romance,War,132.0,3.3,0.31,tt5281912
+120,New Sun,2022,Greta Gerwig,Comedy|Western,Comedy,28.5,3.3,0.81,tt1796860
+121,Broken Mission,1964,Michael Haneke,Comedy|Mystery|Western|Animation,Comedy,3.1,3.3,0.72,tt2877286
+122,Day,1990,François Truffaut,Sci-Fi|Drama|War,Sci-Fi,28.2,3.33,0.85,tt7968776
+123,Road Queen,2016,Stanley Kubrick,Mystery|War|Romance,Mystery,241.9,3.28,0.75,tt2421942
+124,Dream,2007,Ang Lee,War|Children|Film-Noir|Adventure,War,193.1,3.25,0.39,tt8712629
+125,Final Mind,1988,François Truffaut,Action|Romance|Adventure|Documentary,Action,42.7,3.35,0.52,tt1469112
+126,The Wind,2002,Paul Thomas Anderson,Film-Noir,Film-Noir,230.2,3.12,0.24,tt2428554
+127,Gate,1960,Ridley Scott,Documentary,Documentary,12.6,3.2,0.42,tt8954536
+128,Walking Light War,1966,Jordan Peele,Sci-Fi|Animation,Sci-Fi,2.1,3.34,0.95,tt9093490
+129,Infinite Queen Time,1997,Jean-Luc Godard,Musical,Musical,23.0,3.17,0.32,tt1536363
+130,Hidden Heart,2024,Tim Burton,Mystery|Thriller|Adventure,Mystery,162.6,3.33,0.99,tt4355545
+131,Moon,2004,Jordan Peele,Children|Horror|Comedy,Children,20.6,3.33,0.68,tt3037508
+132,Protocol,2021,Terrence Malick,Comedy|Animation,Comedy,181.9,3.39,1.12,tt720485
+133,A Revelation Day,2000,Lars von Trier,Western|Thriller|Fantasy,Western,18.8,3.26,0.59,tt4900144
+134,Walking Dream,2002,Damien Chazelle,Musical,Musical,114.9,3.17,0.32,tt7477556
+135,Ocean City,2023,George Lucas,War|Fantasy,War,202.3,3.25,0.61,tt1424175
+136,Waiting City,2001,James Cameron,Film-Noir,Film-Noir,83.6,3.12,0.28,tt7249041
+137,Ultimate Moon Quest,2005,Richard Linklater,Fantasy|Adventure|Animation|Horror|Sci-Fi,Fantasy,107.5,3.33,0.66,tt2784131
+138,Time,2016,Christopher Nolan,Drama,Drama,196.8,3.42,0.74,tt6523230
+139,Day,2017,Akira Kurosawa,Animation|Comedy,Animation,137.1,3.39,0.7,tt4775638
+140,Our Night,2023,Sam Raimi,Western|Children,Western,72.8,3.21,0.32,tt7587220
+141,Forgotten Light,2022,Greta Gerwig,Animation,Animation,118.5,3.33,0.91,tt7567726
+142,Awakening,2000,Andrei Tarkovsky,Western|Film-Noir|War,Western,214.3,3.16,0.38,tt3020762
+143,Window Road,1977,Jordan Peele,Action|Musical|War,Action,7.3,3.27,0.79,tt2277199
+144,Mind Mountain,2021,Sam Raimi,Romance|Animation,Romance,40.1,3.35,0.57,tt1344282
+145,Falling Garden Experiment,1983,Wes Anderson,Adventure|Children,Adventure,43.9,3.34,0.54,tt2817354
+146,Flying Storm Garden,1996,Ridley Scott,Western|Fantasy,Western,14.4,3.23,0.36,tt9050276
+147,Rising World,1979,Alfonso Cuarón,Horror|Adventure|Action,Horror,1.7,3.36,1.04,tt9776615
+148,New Experiment,1963,George Lucas,Western|Film-Noir|War|Drama,Western,4.1,3.23,0.59,tt6913102
+149,My Chronicles Bridge,2013,John Carpenter,Horror|Comedy,Horror,85.0,3.35,0.85,tt5894356
+150,Life,1973,Pedro Almodóvar,Children|Fantasy,Children,7.0,3.29,0.37,tt949015
+151,Secret Code World,2001,Michael Mann,Documentary|Crime|Thriller,Documentary,249.0,3.29,0.56,tt5276450
+152,My Mountain,1990,Chloé Zhao,Adventure|Western|Film-Noir,Adventure,42.1,3.23,0.62,tt7995137
+153,The Love Ice,2006,Federico Fellini,Mystery|Adventure,Mystery,146.9,3.34,0.47,tt9381540
+154,Secret Window King,1995,Richard Linklater,Children|Comedy|Western,Children,34.5,3.29,0.76,tt5788907
+155,Hidden Project Legend,2011,Tim Burton,Adventure,Adventure,42.9,3.4,0.67,tt8048107
+156,Last Legend,1977,Pedro Almodóvar,Horror|Crime|Mystery|Film-Noir,Horror,11.2,3.25,0.4,tt5743410
+157,Infinite Castle Queen,1998,John Carpenter,Musical|Horror|Children|Documentary,Musical,48.8,3.23,0.58,tt547065
+158,Great Matrix,1989,Quentin Tarantino,Crime|War|Mystery,Crime,16.1,3.27,0.65,tt629665
+159,Flying War Bridge,2000,Ingmar Bergman,Documentary|Romance,Documentary,130.4,3.29,0.64,tt8012226
+160,Mission,1977,Sam Raimi,Horror|Thriller,Horror,8.1,3.29,0.47,tt3005518
+161,Broken Sun,1993,Richard Linklater,Drama|Fantasy,Drama,46.9,3.36,0.53,tt5093143
+162,Journey Journey,2022,Pedro Almodóvar,Western|Fantasy,Western,79.1,3.23,0.48,tt9213230
+163,Secret Resurrection Experiment,1978,Barry Jenkins,Animation,Animation,5.5,3.33,0.61,tt4402415
+164,Sky Castle,1994,Ang Lee,Comedy|Children|Drama,Comedy,23.2,3.38,0.9,tt9009397
+165,Old Dream Sun,2020,James Cameron,Comedy|Action|Crime,Comedy,107.7,3.41,1.17,tt8080915
+166,New Project,2001,Barry Jenkins,Animation|Drama|Adventure,Animation,229.2,3.38,0.52,tt3049245
+167,Day,2010,George Lucas,Film-Noir|Adventure,Film-Noir,12.2,3.26,0.56,tt1900206
+168,Sun Matrix,2023,Wes Anderson,Sci-Fi|Fantasy|Documentary|Mystery,Sci-Fi,37.0,3.28,0.37,tt7799307
+169,Journey Mission,2003,Barry Jenkins,Documentary|Crime|Mystery,Documentary,208.5,3.27,0.56,tt1555218
+170,Our City,2021,Pedro Almodóvar,Action|Fantasy|Mystery|Children,Action,117.2,3.32,0.49,tt5630194
+171,Running Queen Matrix,2006,Jordan Peele,Children,Children,121.7,3.27,0.36,tt8530894
+172,Journey,1975,Terrence Malick,Film-Noir|Musical|Drama|Children,Film-Noir,14.4,3.25,0.49,tt7733275
+173,Legend Chronicles,2020,John Woo,Documentary|Drama|Animation|Fantasy,Documentary,117.2,3.31,0.75,tt1410346
+174,War King,2024,Greta Gerwig,Comedy|Crime|Horror,Comedy,215.1,3.35,0.66,tt3546065
+175,Door Window,2017,Quentin Tarantino,War|Romance,War,119.6,3.29,0.32,tt7857420
+176,Rain,2010,Alex Garland,Documentary|Animation|Adventure|Western,Documentary,92.7,3.27,0.3,tt1110921
+177,Heart,2020,Christopher Nolan,Crime|Comedy,Crime,193.8,3.4,1.18,tt7152503
+178,Finding Ocean Ocean,2008,Ridley Scott,Western|Comedy|Musical,Western,38.5,3.26,0.77,tt6694429
+179,Running Storm,1962,Lars von Trier,Western|Romance,Western,8.2,3.26,0.69,tt4252562
+180,Last Shadow Quest,1974,Christopher Nolan,Romance|Action|Drama|Children,Romance,1.5,3.38,0.82,tt7590038
+181,Flying Dream Day,2011,François Truffaut,Documentary|Adventure,Documentary,43.6,3.3,0.9,tt4028578
+182,Quest,2001,Jordan Peele,Comedy|War,Comedy,63.1,3.33,0.52,tt1122699
+183,Shattered Mission,2014,Ang Lee,Musical|Mystery,Musical,198.6,3.23,0.37,tt7084768
+184,Dark Ocean Castle,2020,Jordan Peele,Film-Noir|Comedy|Sci-Fi|Thriller,Film-Noir,23.8,3.31,0.57,tt7087842
+185,Last Ocean Sky,2002,Ridley Scott,Musical|Animation|Documentary|Action,Musical,74.4,3.28,0.66,tt763497
+186,Road,1987,John Carpenter,Horror|Film-Noir,Horror,76.8,3.19,0.19,tt3288068
+187,War,2021,Jordan Peele,Documentary|Mystery|Drama,Documentary,142.5,3.3,0.77,tt6486444
+188,Rising Moon Star,2023,Stanley Kubrick,Thriller,Thriller,192.8,3.33,0.53,tt3507913
+189,Final Day,1988,Paul Thomas Anderson,Western,Western,75.1,3.15,0.32,tt7105797
+190,New Sun Queen,1991,George Lucas,Horror|Fantasy|Thriller,Horror,77.5,3.29,0.67,tt8330828
+191,Running Revelation Life,2022,Bong Joon-ho,Western|Adventure|War|Romance,Western,213.2,3.28,0.81,tt913936
+192,Forest Signal,1989,David Fincher,Action|Documentary|Sci-Fi,Action,33.0,3.33,0.73,tt8206820
+193,Night King,2012,Martin Scorsese,Fantasy,Fantasy,138.6,3.3,0.47,tt8525786
+194,Protocol,1982,James Cameron,War|Comedy|Drama|Children,War,51.5,3.34,0.51,tt6046534
+195,Secret Mind Mountain,2018,Michael Mann,Drama|Film-Noir,Drama,174.2,3.27,0.74,tt631577
+196,Secret Ocean,1967,Terrence Malick,Crime,Crime,1.7,3.35,0.94,tt5657798
+197,Searching Love,1965,Taika Waititi,Thriller|Fantasy,Thriller,1.2,3.31,0.36,tt4803878
+198,Queen,1982,Pedro Almodóvar,Documentary,Documentary,49.0,3.2,0.5,tt6782298
+199,Rain Fire,2009,John Woo,Comedy|Animation,Comedy,130.2,3.39,1.14,tt1000876
+200,Old Heart Experiment,2010,Pedro Almodóvar,Fantasy,Fantasy,198.1,3.3,0.57,tt3927527
+201,Secret River Hero,2008,Ridley Scott,Film-Noir|Drama|Animation,Film-Noir,29.7,3.29,0.38,tt2688336
+202,Wind Mind,1960,Lars von Trier,Fantasy|Children,Fantasy,2.4,3.29,0.4,tt7630347
+203,Infinite Forest Mind,2005,Ang Lee,Horror,Horror,217.3,3.25,0.26,tt7042580
+204,My Quest,1991,Michael Mann,Mystery|Crime|Comedy,Mystery,25.2,3.36,0.55,tt2548380
+205,Final Shadow Gate,1969,Akira Kurosawa,Drama|Thriller,Drama,9.1,3.38,0.52,tt1894698
+206,The Mountain Code,2008,Michael Haneke,Romance|Comedy,Romance,82.1,3.41,0.91,tt3469728
+207,First Mountain,1997,Terrence Malick,Drama|Horror,Drama,33.2,3.34,0.89,tt6692357
+208,Leaving Queen Castle,1983,Ang Lee,Sci-Fi,Sci-Fi,75.7,3.35,0.5,tt4987726
+209,Heart,2012,George Lucas,Film-Noir,Film-Noir,68.1,3.12,0.29,tt7198909
+210,Heart,2021,Tony Scott,War|Romance,War,140.5,3.29,0.74,tt6131903
+211,Awakening,1970,James Cameron,Musical|Crime|Adventure,Musical,8.7,3.31,0.71,tt6804473
+212,Sun,2015,James Cameron,Fantasy,Fantasy,63.3,3.3,0.75,tt9461576
+213,Shattered Storm Mountain,2019,Tony Scott,Comedy|Musical|Action,Comedy,125.9,3.35,0.56,tt1540404
+214,Running Time Sun,2018,Chloé Zhao,Musical|Thriller|Children,Musical,115.2,3.26,0.62,tt5450413
+215,A Awakening,1962,Michael Haneke,Crime|Drama|Western,Crime,8.5,3.31,0.51,tt7253291
+216,Storm,1983,Bong Joon-ho,Romance|Mystery|Action,Romance,60.3,3.36,0.99,tt7642617
+217,Secret Story,1986,Damien Chazelle,Animation|Children|Crime,Animation,32.4,3.32,0.44,tt2011847
+218,Searching Door,2000,John McTiernan,Mystery|Children,Mystery,93.5,3.27,0.74,tt2994531
+219,Journey,1970,Wes Anderson,Drama|Film-Noir,Drama,2.2,3.27,0.48,tt2471602
+220,Final Legend Ocean,2014,Bong Joon-ho,Western|Crime,Western,143.2,3.25,0.49,tt2453785
+221,Waiting Bridge,2005,Martin Scorsese,Documentary|Mystery,Documentary,241.3,3.24,0.48,tt8404216
+222,Eternal Forest,2016,George Lucas,Action|Drama,Action,80.1,3.42,0.66,tt9119575
+223,Walking Wall,2023,Ang Lee,Children|Fantasy|Musical,Children,140.1,3.25,0.63,tt7504902
+224,Final Love,1991,Lars von Trier,Adventure|Sci-Fi|Fantasy|Crime,Adventure,69.7,3.35,0.41,tt2069410
+225,Fire Mission,2004,Richard Linklater,Crime|Comedy|Documentary,Crime,205.2,3.33,0.87,tt9664260
+226,Great Legend,2001,Barry Jenkins,Fantasy|War,Fantasy,246.5,3.25,0.59,tt1697613
+227,Walking Revelation Dream,1995,Wes Anderson,Comedy|Drama|Western,Comedy,58.4,3.34,0.91,tt6688425
+228,Shattered Signal Forest,2008,François Truffaut,Animation,Animation,106.7,3.33,0.81,tt6291986
+229,Eternal Wind,1971,Stanley Kubrick,Musical|Animation|Mystery,Musical,3.7,3.26,0.48,tt3654277
+230,Lost Light Queen,1976,Michael Mann,Horror|Adventure|War|Thriller,Horror,9.6,3.29,0.79,tt373155
+231,Searching World Story,2014,Greta Gerwig,Comedy|Film-Noir|Crime|Romance|Western,Comedy,32.4,3.29,0.5,tt1482787
+232,Finding Matrix Mountain,1999,Taika Waititi,Animation|Children,Animation,5.1,3.3,0.59,tt2326333
+233,Infinite Protocol Story,2003,Denis Villeneuve,Romance|Comedy|Thriller|Adventure|Children,Romance,101.9,3.37,0.9,tt1818442
+234,Hidden Rain Experiment,1977,Paul Thomas Anderson,Action,Action,9.3,3.42,0.56,tt5991952
+235,Signal,2012,Richard Linklater,Documentary|Animation|Children,Documentary,43.6,3.27,0.33,tt6542986
+236,Final Wind,1991,Damien Chazelle,Drama|Film-Noir|Action,Drama,68.6,3.33,0.75,tt5160836
+237,Forgotten Window Mountain,1997,Quentin Tarantino,Drama|Thriller|Mystery,Drama,13.5,3.34,0.68,tt1291383
+238,The Star,1976,Hayao Miyazaki,Romance|Musical|Crime|Mystery,Romance,7.3,3.29,0.87,tt1324599
+239,My Story Day,1967,Federico Fellini,War|Romance|Western,War,10.7,3.24,0.28,tt9102063
+240,Last Shadow Mind,1986,Paul Thomas Anderson,Mystery|Animation|Film-Noir,Mystery,57.4,3.24,0.59,tt4103671
+241,My River Code,1967,Lars von Trier,Crime|Children|Action,Crime,10.8,3.35,0.84,tt2848655
+242,Hidden Garden,1993,Alfonso Cuarón,Fantasy|Children,Fantasy,62.9,3.29,0.3,tt7302871
+243,My Ice,1969,George Lucas,Musical|Adventure,Musical,7.7,3.29,0.61,tt6268777
+244,Walking Love,1974,Taika Waititi,Action|Adventure|Western,Action,4.0,3.33,0.63,tt6525329
+245,City,1964,Ang Lee,Romance|Drama|Horror|Children,Romance,6.5,3.33,0.81,tt4650953
+246,Queen Window,1966,Bong Joon-ho,War|Adventure,War,14.3,3.3,0.34,tt7902985
+247,Experiment,2001,Ridley Scott,Action|Musical|Documentary,Action,80.0,3.27,0.69,tt4169884
+248,Shattered Door,1985,John Woo,Drama|Comedy|Action,Drama,74.9,3.43,0.45,tt9185620
+249,Waiting Chronicles,2002,Martin Scorsese,Mystery|Film-Noir|Children,Mystery,59.2,3.23,0.67,tt7143341
+250,A Time,1971,Christopher Nolan,War|Romance|Musical|Drama,War,14.6,3.29,0.34,tt1703516
+251,Rising Resurrection Hero,1967,Jean-Luc Godard,Comedy|Drama|Film-Noir,Comedy,4.3,3.33,0.54,tt6692651
+252,Mission Bridge,1994,Taika Waititi,Documentary,Documentary,15.2,3.2,0.51,tt1928260
+253,First Bridge Forest,1975,John Woo,Documentary|Sci-Fi,Documentary,5.0,3.27,0.42,tt2111815
+254,Standing Protocol Journey,1965,Chloé Zhao,Horror|Comedy|Animation|Musical,Horror,4.1,3.3,0.51,tt8714423
+255,Dark Ice,1982,Steven Spielberg,Sci-Fi|Drama|Children|War|Adventure,Sci-Fi,65.3,3.33,0.42,tt300603
+256,Walking Storm Resurrection,2011,Akira Kurosawa,Animation|Fantasy|Western,Animation,15.2,3.26,0.29,tt7539543
+257,Mind,2002,Denis Villeneuve,Sci-Fi,Sci-Fi,22.2,3.35,1.0,tt7367158
+258,Mountain,2008,Jean-Luc Godard,Documentary|Crime,Documentary,76.0,3.27,0.52,tt2593621
+259,Forgotten Code Light,2023,Ingmar Bergman,Thriller|Adventure|Animation|Comedy,Thriller,101.9,3.38,0.69,tt8921696
+260,Standing Castle,2008,Andrei Tarkovsky,Thriller|Musical,Thriller,229.0,3.25,0.5,tt6615956
+261,The Wind,1963,Damien Chazelle,Thriller,Thriller,8.2,3.33,0.82,tt4005100
+262,Love Fire,1994,John Woo,Adventure|Drama|Mystery|Crime,Adventure,75.1,3.36,1.08,tt3014404
+263,Shattered Wind,2005,Tony Scott,Musical,Musical,237.4,3.17,0.37,tt9547399
+264,Awakening,2023,John Woo,Thriller|Adventure,Thriller,31.7,3.36,0.53,tt3771004
+265,Eternal Story Code,1985,Wes Anderson,Crime|Horror,Crime,9.5,3.3,0.39,tt2476537
+266,Garden,1969,Akira Kurosawa,Mystery|Children|Horror,Mystery,4.9,3.27,0.34,tt2742476
+267,River,2022,Pedro Almodóvar,Western|Musical,Western,63.6,3.16,0.35,tt3041912
+268,Running Chronicles City,1960,Michael Mann,Adventure|Crime,Adventure,9.2,3.38,1.07,tt3806007
+269,Love,1978,Michael Haneke,Drama|Musical|Horror,Drama,2.9,3.28,0.79,tt1588575
+270,Algorithm,2002,François Truffaut,Documentary,Documentary,69.9,3.2,0.23,tt4406005
+271,Quest Ocean,2016,Ingmar Bergman,Romance|Thriller|Mystery|Crime|Fantasy,Romance,100.1,3.33,0.86,tt9798161
+272,Protocol Bridge,1969,Christopher Nolan,Horror|Fantasy,Horror,14.3,3.27,0.32,tt2953891
+273,World,1971,Michael Haneke,Thriller|Action|Romance,Thriller,14.2,3.38,0.5,tt7384673
+274,Our Sun Road,2012,Ang Lee,Western|Fantasy|Film-Noir,Western,81.4,3.19,0.23,tt6691805
+275,Waiting Door Star,1960,Jean-Luc Godard,Thriller,Thriller,3.4,3.33,0.34,tt2966088
+276,Mind,1974,Lars von Trier,Thriller|Western|Fantasy,Thriller,1.8,3.26,0.54,tt3201792
+277,Secret Star Day,1993,François Truffaut,Drama|Fantasy,Drama,47.3,3.36,0.47,tt1722400
+278,Hidden Awakening,1989,Ang Lee,Mystery,Mystery,66.4,3.27,0.51,tt9084440
+279,Gate,1990,John Carpenter,Mystery|Adventure,Mystery,42.7,3.34,0.95,tt9687934
+280,Code Project,2017,Bong Joon-ho,Crime|Documentary|War|Animation,Crime,20.2,3.27,0.31,tt7404686
+281,Waiting Signal Legend,1993,Pedro Almodóvar,Animation|Western|Mystery|Fantasy,Animation,34.8,3.26,0.43,tt4733880
+282,Leaving Story,2013,Denis Villeneuve,Comedy|Children,Comedy,232.0,3.36,0.77,tt1794338
+283,Castle,2012,Alex Garland,Thriller|Western,Thriller,19.0,3.24,0.37,tt2513447
+284,Protocol,1964,Federico Fellini,Horror|Drama|Adventure|Musical,Horror,7.4,3.31,0.48,tt6348518
+285,Waiting Revelation Shadow,2022,James Cameron,Drama|Comedy|Film-Noir|Musical|Western,Drama,195.8,3.27,0.44,tt7092286
+286,Mind Sky,2012,George Lucas,Musical|Adventure|Crime,Musical,25.7,3.31,0.75,tt6867679
+287,Searching Garden,1963,Bong Joon-ho,Documentary|Adventure,Documentary,4.1,3.3,0.57,tt6146090
+288,Shadow Wall,2024,Federico Fellini,Children|Action|Drama,Children,99.4,3.38,0.82,tt3079359
+289,Gate,2004,Andrei Tarkovsky,Fantasy|Animation,Fantasy,78.4,3.31,0.55,tt2833132
+290,Experiment,1988,Taika Waititi,Fantasy|Romance|Action,Fantasy,69.8,3.37,1.08,tt249283
+291,Last Matrix Awakening,1961,Taika Waititi,Film-Noir|Fantasy,Film-Noir,6.6,3.21,0.37,tt5950369
+292,New Wall Garden,2010,Tony Scott,War,War,249.9,3.2,0.59,tt6378533
+293,Forgotten Legend Protocol,1973,John Carpenter,Fantasy,Fantasy,9.8,3.3,0.82,tt4481318
+294,Matrix Time,1990,Quentin Tarantino,Mystery|Horror|Comedy|Musical,Mystery,6.9,3.29,0.57,tt5059422
+295,Final Mountain Day,1984,Michael Haneke,Drama|Thriller|Musical,Drama,43.0,3.31,0.83,tt9465848
+296,Our Gate Ice,1983,Michael Haneke,Drama|Musical|Western,Drama,60.8,3.25,0.4,tt5658579
+297,Shattered Light War,2020,Quentin Tarantino,Animation|Thriller|Documentary|Fantasy,Animation,38.8,3.29,0.68,tt8989215
+298,A Time Road,2003,Ingmar Bergman,Sci-Fi|Comedy|Horror|Romance|Musical,Sci-Fi,53.3,3.32,0.37,tt5680596
+299,City Dream,1960,François Truffaut,Crime|Western,Crime,7.6,3.25,0.63,tt1577088
+300,Final Signal River,2021,Hayao Miyazaki,Western,Western,57.9,3.15,0.26,tt336174
+301,Project,1984,Steven Spielberg,Drama|Western|Musical,Drama,28.4,3.25,0.3,tt8544584
+302,First Heart,1998,Barry Jenkins,War|Western,War,30.3,3.17,0.49,tt2344614
+303,Finding Door Road,1981,Federico Fellini,Drama,Drama,59.5,3.42,0.54,tt467643
+304,First War Matrix,1964,Hayao Miyazaki,Fantasy|Adventure|War|Horror,Fantasy,2.1,3.29,0.77,tt909249
+305,Forest,1975,Ang Lee,Comedy|Documentary,Comedy,10.6,3.33,0.73,tt5151895
+306,Our Algorithm,1977,Ingmar Bergman,Children|War|Western|Comedy,Children,2.2,3.27,0.33,tt3432737
+307,Experiment Garden,1985,Andrei Tarkovsky,Film-Noir|Crime|Adventure,Film-Noir,46.1,3.29,0.82,tt8164202
+308,The Story,1974,Michael Mann,Comedy|Animation|War,Comedy,11.0,3.33,0.39,tt4393157
+309,Wall,1997,Alex Garland,Children|Crime,Children,70.6,3.31,0.85,tt6143399
+310,Wind,1974,James Cameron,Adventure|Action|Comedy|Horror,Adventure,9.9,3.38,0.63,tt7443630
+311,Shadow,1971,Akira Kurosawa,Crime|Children|Mystery|Documentary,Crime,14.5,3.27,0.42,tt6571232
+312,Gate,1981,Denis Villeneuve,Adventure,Adventure,78.6,3.4,1.08,tt1840017
+313,Shattered Gate,2016,Bong Joon-ho,Musical|Action|Comedy,Musical,125.9,3.35,0.69,tt7000204
+314,My Ice,1961,Sam Raimi,Drama|Horror|Children,Drama,6.8,3.32,0.78,tt8185438
+315,Falling Matrix Resurrection,1966,Martin Scorsese,Crime|War|Thriller,Crime,12.9,3.29,0.8,tt1356030
+316,Wind Shadow,1966,Tim Burton,Mystery|Western,Mystery,12.3,3.21,0.25,tt7552252
+317,Bridge Door,2017,Pedro Almodóvar,Thriller,Thriller,188.9,3.33,0.34,tt6868594
+318,Broken King Mind,1998,Tim Burton,Sci-Fi|Horror|Musical,Sci-Fi,66.9,3.26,0.68,tt7724573
+319,Walking Code,2006,François Truffaut,Drama,Drama,10.5,3.42,0.73,tt4998671
+320,Hidden Chronicles World,2023,Wes Anderson,Romance|Children|Fantasy|Film-Noir,Romance,57.0,3.27,0.33,tt6691709
+321,Waiting Revelation Sun,1973,Ingmar Bergman,Children,Children,11.7,3.27,0.52,tt9987084
+322,Life,1960,Sam Raimi,Western|Romance|Thriller,Western,13.9,3.28,0.73,tt3072963
+323,City,1976,James Cameron,Horror|War,Horror,13.3,3.23,0.41,tt4264755
+324,Lost Light Life,1977,Ingmar Bergman,War|Film-Noir|Horror,War,10.8,3.19,0.55,tt3746403
+325,Forgotten Journey Moon,1976,Bong Joon-ho,Horror|Children|Musical,Horror,8.7,3.23,0.51,tt7104117
+326,Castle River,1961,Sam Raimi,Mystery,Mystery,2.6,3.27,0.64,tt3453806
+327,Standing World,1992,Paul Thomas Anderson,Film-Noir|Documentary|Adventure|Crime,Film-Noir,66.1,3.27,0.32,tt9526865
+328,Mission,2009,Jordan Peele,Film-Noir|Adventure|Mystery,Film-Noir,103.0,3.27,0.78,tt5345463
+329,Dream Ice,1985,Richard Linklater,Sci-Fi|Drama|Musical|Mystery,Sci-Fi,49.1,3.31,0.76,tt3396204
+330,Road City,1969,Bong Joon-ho,War|Children|Mystery|Action|Documentary,War,4.5,3.27,0.42,tt2799938
+331,Great Story Journey,1979,Christopher Nolan,Horror|Adventure,Horror,11.7,3.33,0.73,tt5152539
+332,Shattered King Revelation,2000,Sam Raimi,Crime|War,Crime,26.4,3.27,0.55,tt7078168
+333,Secret Mind Sky,2002,Michael Haneke,Documentary|War,Documentary,124.0,3.2,0.42,tt247701
+334,Hidden Bridge Matrix,1991,Christopher Nolan,Horror|Mystery|Children,Horror,33.9,3.27,0.55,tt4845083
+335,Infinite Resurrection,2017,George Lucas,Documentary,Documentary,86.9,3.2,0.23,tt1709881
+336,Walking Castle,1968,Chloé Zhao,Documentary|Romance|Children,Documentary,3.5,3.28,0.75,tt7402077
+337,Heart,1979,Steven Spielberg,Horror|Adventure,Horror,1.8,3.33,0.36,tt4326314
+338,Shattered Resurrection Ice,2012,Hayao Miyazaki,Mystery|Romance,Mystery,85.9,3.33,0.58,tt2084841
+339,Rising Quest,1965,David Fincher,War|Children,War,4.7,3.24,0.56,tt1551316
+340,Leaving Bridge Resurrection,1963,John Carpenter,Drama|Comedy,Drama,11.3,3.44,1.13,tt9255737
+341,Rising Time Revelation,2007,Martin Scorsese,Western|Comedy|Children,Western,20.0,3.29,0.63,tt6711593
+342,My Rain Mission,2004,Chloé Zhao,War|Comedy,War,48.6,3.33,0.47,tt4340303
+343,First Algorithm,1966,Ang Lee,Western|Animation,Western,4.7,3.24,0.27,tt1747562
+344,Shattered Door,2005,Wes Anderson,Drama|Children|Film-Noir,Drama,158.7,3.27,0.77,tt5431563
+345,Lost Code,1979,Michael Mann,Horror|Romance|Crime,Horror,0.6,3.33,0.49,tt3816584
+346,Matrix,2006,Wes Anderson,Horror|Thriller|Sci-Fi,Horror,116.9,3.31,0.79,tt8270024
+347,First Matrix,1995,Wes Anderson,Documentary|Fantasy|Animation|Musical,Documentary,10.7,3.25,0.26,tt8609040
+348,Resurrection,2011,Tony Scott,Adventure|Fantasy,Adventure,140.4,3.35,1.05,tt8020589
+349,Time Storm,1997,Wes Anderson,War|Animation,War,34.8,3.26,0.53,tt4107754
+350,Awakening,1981,Tim Burton,Crime,Crime,18.4,3.35,1.01,tt2552813
+351,Gate,1965,Taika Waititi,Drama|Animation|Fantasy,Drama,5.9,3.35,0.38,tt3569093
+352,Standing Star Wall,1965,Christopher Nolan,Horror|Children|Fantasy|Romance|Musical,Horror,4.3,3.27,0.57,tt3016715
+353,Secret Star,1969,Sam Raimi,Drama|War,Drama,6.4,3.31,0.82,tt5888681
+354,Eternal Legend Life,2016,Alfonso Cuarón,War|Fantasy,War,60.8,3.25,0.34,tt6177092
+355,Resurrection Storm,2013,Michael Haneke,Thriller|Western|War,Thriller,60.6,3.23,0.3,tt6993744
+356,A Life,1980,Wes Anderson,Adventure|Comedy|Western,Adventure,17.5,3.33,0.95,tt8767792
+357,Legend,1962,Barry Jenkins,Documentary|Sci-Fi|Thriller|Romance,Documentary,7.5,3.31,0.45,tt6991524
+358,Revelation,1983,Richard Linklater,Fantasy|Crime|Horror,Fantasy,74.2,3.3,0.66,tt1254992
+359,Secret Life Road,2024,Ingmar Bergman,Children|Crime|Thriller|Sci-Fi,Children,157.5,3.33,0.35,tt9015915
+360,Our Mind Life,1960,Jean-Luc Godard,Musical|Adventure|Romance,Musical,3.8,3.32,0.82,tt6496087
+361,Standing Mission,1972,Jean-Luc Godard,Thriller,Thriller,11.6,3.33,0.92,tt1506225
+362,Finding Castle Road,1960,Martin Scorsese,Children|War|Action,Children,5.9,3.3,0.42,tt5399951
+363,Our Time Hero,1992,Alex Garland,Romance|Musical|Fantasy|Horror,Romance,34.8,3.27,0.39,tt9362783
+364,Gate King,2021,Alex Garland,Musical|Mystery|Comedy|Romance|Sci-Fi,Musical,168.2,3.33,0.81,tt7592618
+365,World Window,2011,Michael Haneke,Adventure|Crime|Mystery|Horror,Adventure,11.3,3.32,0.38,tt2538206
+366,Forgotten River Ice,1988,Akira Kurosawa,Adventure,Adventure,59.3,3.4,1.14,tt6821705
+367,Garden Legend,1967,Bong Joon-ho,Sci-Fi|Action|Documentary,Sci-Fi,12.8,3.33,0.93,tt8793169
+368,A Revelation,1989,Richard Linklater,Adventure|Musical,Adventure,22.9,3.29,0.29,tt2741484
+369,Great Experiment Algorithm,2010,Federico Fellini,War|Action|Animation,War,230.6,3.32,0.66,tt9480374
+370,Moon Resurrection,1995,Taika Waititi,Documentary|Sci-Fi|Mystery,Documentary,48.1,3.27,0.42,tt6930585
+371,Broken Heart,2003,Denis Villeneuve,Fantasy|Western|Sci-Fi|Documentary,Fantasy,145.2,3.25,0.63,tt5798561
+372,Wall,1963,John Carpenter,Animation,Animation,6.0,3.33,0.84,tt3797401
+373,Storm,2012,Andrei Tarkovsky,Action|Fantasy|Drama,Action,78.9,3.38,0.69,tt5837688
+374,Leaving City Moon,1987,Michael Mann,Documentary|Thriller,Documentary,60.3,3.26,0.39,tt4161034
+375,Sky Fire,2005,Paul Thomas Anderson,Children|Animation|Thriller,Children,157.3,3.31,0.78,tt9184425
+376,Gate Wind,2023,Michael Mann,Thriller|Crime|Fantasy|Documentary,Thriller,63.3,3.29,0.63,tt1008455
+377,Final Gate,1964,Tim Burton,Crime|Sci-Fi,Crime,14.7,3.35,0.84,tt7818703
+378,The Story,2008,Tony Scott,Musical,Musical,157.1,3.17,0.27,tt9303366
+379,Great Gate,2003,Akira Kurosawa,Romance|Documentary,Romance,110.6,3.29,0.72,tt6224992
+380,Shadow,1976,Michael Mann,Children|Fantasy|Drama,Children,8.6,3.33,0.9,tt3389394
+381,Running Time Story,1982,Ingmar Bergman,War|Horror,War,63.9,3.23,0.36,tt9531118
+382,Dream Chronicles,1980,Quentin Tarantino,Fantasy|Thriller,Fantasy,67.9,3.31,0.37,tt5714605
+383,Hidden King,1992,Andrei Tarkovsky,Children,Children,31.3,3.27,0.65,tt3437963
+384,Rising Matrix,1996,Andrei Tarkovsky,War|Thriller,War,63.1,3.26,0.5,tt1415459
+385,Dark Wall,1978,Alfonso Cuarón,Horror|Romance|Mystery,Horror,12.8,3.3,0.34,tt2817900
+386,Lost Wind,1994,John McTiernan,Fantasy|Sci-Fi|Musical,Fantasy,61.1,3.27,0.56,tt7654590
+387,First Night Fire,1992,Ridley Scott,Mystery|Children,Mystery,12.2,3.27,0.79,tt8038740
+388,The Experiment Project,1970,James Cameron,Comedy|Animation,Comedy,10.0,3.39,1.07,tt5290378
+389,Running Light Life,1976,Sam Raimi,Action|Adventure|Musical|Romance,Action,13.8,3.34,0.94,tt7938205
+390,Castle,2016,Wes Anderson,Western|Crime|Sci-Fi|Horror|Musical,Western,162.6,3.25,0.54,tt8882198
+391,Castle Moon,2021,John Woo,Animation|Sci-Fi,Animation,83.9,3.34,0.62,tt2712506
+392,The Garden,1977,Andrei Tarkovsky,Western|Action,Western,10.5,3.29,0.57,tt8103857
+393,Walking River,1989,Martin Scorsese,Documentary|Romance|War,Documentary,34.6,3.26,0.34,tt6638471
+394,Storm River,1990,Sam Raimi,Fantasy|Film-Noir|Western,Fantasy,36.0,3.19,0.52,tt3160284
+395,Our Signal Bridge,1994,Richard Linklater,Horror|Action,Horror,16.4,3.34,0.99,tt471294
+396,Our Light Journey,2016,Martin Scorsese,Comedy|Action,Comedy,128.5,3.44,0.74,tt5327389
+397,Door,2019,Christopher Nolan,Comedy|Adventure,Comedy,74.0,3.42,0.76,tt9213248
+398,New Ice,1961,Denis Villeneuve,Drama|Mystery|Sci-Fi|Children|Musical,Drama,14.9,3.3,0.42,tt1676392
+399,New Gate Rain,2001,Alfonso Cuarón,Adventure|War|Children,Adventure,70.8,3.29,0.66,tt3434029
+400,A Algorithm War,1990,Terrence Malick,Action|Crime,Action,64.6,3.39,0.84,tt6740561
+401,Story,2020,John McTiernan,Animation|Drama,Animation,47.8,3.38,0.44,tt5777780
+402,Project,1967,Andrei Tarkovsky,Western|Children|Comedy,Western,7.6,3.29,0.48,tt9467565
+403,Project Bridge,1984,Steven Spielberg,Musical|Comedy|Fantasy,Musical,72.4,3.31,0.61,tt7440032
+404,Broken Chronicles Queen,1983,John Woo,Sci-Fi|Fantasy,Sci-Fi,70.1,3.33,0.71,tt9403307
+405,Infinite Time Resurrection,1993,John Woo,Action|War,Action,33.4,3.31,0.43,tt414067
+406,Star,1990,Pedro Almodóvar,Western|Mystery|Documentary,Western,44.3,3.21,0.42,tt9352094
+407,Dark Wind Wind,1974,James Cameron,Animation|Adventure|Comedy,Animation,3.1,3.39,0.42,tt1896087
+408,Our Day,2009,George Lucas,Fantasy|Adventure|Musical,Fantasy,63.0,3.29,0.71,tt319548
+409,Sky,1970,Stanley Kubrick,Adventure|Musical|Romance|Thriller,Adventure,5.9,3.32,0.77,tt4559646
+410,Running Heart,1969,Chloé Zhao,Children|Western|Drama|Fantasy|Documentary,Children,3.2,3.27,0.55,tt4273551
+411,First King,2013,James Cameron,Musical|Sci-Fi|Romance,Musical,221.9,3.3,0.4,tt3126551
+412,Infinite Sun,2016,Andrei Tarkovsky,Western|Horror|Musical|Documentary,Western,193.4,3.19,0.36,tt5526605
+413,Queen,2008,Ang Lee,Fantasy|Musical|Sci-Fi|Drama,Fantasy,240.4,3.31,0.31,tt681546
+414,Legend Life,1998,Martin Scorsese,Drama|Documentary,Drama,69.2,3.31,0.33,tt4729792
+415,Window,1979,James Cameron,Musical,Musical,2.8,3.17,0.27,tt9866952
+416,Great Awakening Queen,2011,Michael Mann,Animation|Horror|Thriller|Western,Animation,127.2,3.26,0.73,tt9767576
+417,Love,1998,Christopher Nolan,Mystery|Animation|Adventure,Mystery,74.1,3.33,0.56,tt7386418
+418,Searching War,1989,John McTiernan,Mystery|Adventure|Film-Noir|Fantasy,Mystery,8.1,3.27,0.57,tt2609536
+419,Flying Storm Protocol,2010,François Truffaut,War|Animation|Drama,War,113.7,3.32,0.81,tt2583236
+420,My Gate,1966,Ang Lee,Animation|Mystery,Animation,7.8,3.3,0.76,tt2287332
+421,Gate,2022,Federico Fellini,Documentary|War|Drama,Documentary,68.2,3.27,0.42,tt7315305
+422,Leaving Queen Algorithm,2012,Jean-Luc Godard,Documentary|Horror,Documentary,92.7,3.23,0.52,tt5214011
+423,Hidden Code,2016,Richard Linklater,Adventure,Adventure,231.8,3.4,0.59,tt6371672
+424,Running Mind Dream,1991,Richard Linklater,Film-Noir|Action|Horror|Musical,Film-Noir,65.3,3.24,0.39,tt8005261
+425,New Mission,1986,John Woo,Fantasy|Thriller|Comedy,Fantasy,57.1,3.36,0.84,tt6418411
+426,Falling Garden World,1967,Barry Jenkins,Fantasy|Adventure,Fantasy,7.2,3.35,1.01,tt1217325
+427,Great Algorithm,2006,James Cameron,Mystery,Mystery,65.5,3.27,0.48,tt1771072
+428,Door,1971,Bong Joon-ho,Sci-Fi|Action,Sci-Fi,1.1,3.39,1.1,tt5215834
+429,Secret Mission Moon,2005,Andrei Tarkovsky,Drama|War|Fantasy,Drama,204.9,3.31,0.69,tt6595644
+430,Resurrection,1995,Taika Waititi,Mystery|Comedy,Mystery,11.6,3.36,0.64,tt3915608
+431,Shattered Time Rain,2002,François Truffaut,Documentary|Comedy|Western,Documentary,217.0,3.27,0.43,tt8887997
+432,River,1978,Michael Mann,Horror|Animation|Children|War,Horror,5.1,3.26,0.72,tt594648
+433,Forest,1998,François Truffaut,Fantasy|Comedy|Documentary,Fantasy,13.0,3.32,0.43,tt4577211
+434,Code Storm,1989,Steven Spielberg,Thriller|Comedy,Thriller,42.7,3.39,0.86,tt6373997
+435,Secret Door World,1984,Taika Waititi,Action,Action,74.4,3.42,1.23,tt3833840
+436,Road,1968,Bong Joon-ho,Sci-Fi|Thriller|Horror|Romance,Sci-Fi,7.1,3.33,0.49,tt6892537
+437,Legend,2008,Pedro Almodóvar,Western|War,Western,163.9,3.17,0.42,tt746123
+438,Ultimate Wall,1965,Jordan Peele,Mystery|Adventure|Western,Mystery,8.0,3.27,0.62,tt927040
+439,Ultimate Mountain,1996,Stanley Kubrick,Film-Noir|Adventure,Film-Noir,56.7,3.26,0.74,tt7877564
+440,Bridge Window,1974,Bong Joon-ho,Western|Comedy|Mystery,Western,6.5,3.29,0.55,tt3101084
+441,Finding Journey,2018,Ridley Scott,Crime|Children,Crime,31.9,3.31,0.75,tt6189179
+442,Flying Ocean,1980,Hayao Miyazaki,Adventure|Crime|Horror,Adventure,47.4,3.33,0.77,tt2618087
+443,Last City,1966,Ingmar Bergman,Sci-Fi|Film-Noir,Sci-Fi,9.6,3.24,0.29,tt2307395
+444,Story,1992,Martin Scorsese,Thriller|Action,Thriller,50.6,3.38,0.75,tt3738539
+445,Eternal Wall Mind,1960,Jordan Peele,Fantasy|Documentary|Adventure|Animation,Fantasy,2.6,3.31,0.71,tt716077
+446,A Algorithm,1998,Michael Haneke,Adventure|Children|Romance|Animation,Adventure,17.1,3.34,0.54,tt9701308
+447,City,2006,Christopher Nolan,Film-Noir,Film-Noir,87.5,3.12,0.35,tt1235258
+448,King Gate,1977,Denis Villeneuve,Fantasy|Horror|Romance,Fantasy,8.1,3.31,0.74,tt1076175
+449,Running Signal,1971,John Carpenter,Film-Noir|Romance|Horror,Film-Noir,4.3,3.25,0.54,tt6036673
+450,Code,2023,George Lucas,Drama|Film-Noir|Documentary|Action,Drama,38.4,3.29,0.57,tt2078465
+451,Sky,2013,Ingmar Bergman,Musical,Musical,144.5,3.17,0.4,tt289536
+452,Chronicles Revelation,1968,Lars von Trier,Western|Horror,Western,11.6,3.2,0.25,tt5691559
+453,Running Queen,1963,Bong Joon-ho,Horror|Thriller,Horror,13.8,3.29,0.75,tt2377572
+454,Rising Wall,2002,Stanley Kubrick,Romance|Adventure|Film-Noir,Romance,145.6,3.3,0.71,tt9414327
+455,New Queen,2005,David Fincher,Fantasy|Action|Horror|Documentary|Thriller,Fantasy,138.2,3.3,0.4,tt6635837
+456,Our Revelation,2000,Christopher Nolan,Animation|Thriller,Animation,220.5,3.33,0.57,tt5177267
+457,Dark City Revelation,1964,Greta Gerwig,Sci-Fi|War|Action|Mystery,Sci-Fi,7.5,3.31,0.63,tt3291222
+458,Eternal Quest,1999,Pedro Almodóvar,Children,Children,66.7,3.27,0.79,tt2326624
+459,A Wall Garden,1974,Martin Scorsese,Adventure|Animation,Adventure,5.3,3.36,1.01,tt1829778
+460,Falling Mission Queen,1999,Terrence Malick,Horror|Documentary|War|Comedy,Horror,25.7,3.27,0.45,tt7500692
+461,Shadow Shadow,1974,Martin Scorsese,Western|War|Children|Thriller|Fantasy,Western,5.6,3.25,0.41,tt2474929
+462,Awakening Fire,1981,David Fincher,Horror|Sci-Fi,Horror,8.8,3.3,0.32,tt946511
+463,A Mind City,2017,Richard Linklater,Horror|Documentary,Horror,181.1,3.23,0.53,tt9050391
+464,Leaving Project,1976,Ridley Scott,Sci-Fi|Children|Western|Comedy,Sci-Fi,10.4,3.31,0.74,tt7908058
+465,Old Time,1993,Akira Kurosawa,Horror|Western,Horror,39.0,3.2,0.21,tt8074787
+466,Eternal Wall,1996,Andrei Tarkovsky,Comedy|War|Children,Comedy,35.4,3.31,0.75,tt1894848
+467,Rising Heart,2019,Federico Fellini,Drama|Western|Crime,Drama,243.7,3.31,0.55,tt5816235
+468,Flying Hero River,2003,John Woo,Crime|Animation|Thriller,Crime,37.4,3.33,0.73,tt5558938
+469,Waiting Bridge Mountain,1968,John McTiernan,Mystery,Mystery,5.2,3.27,0.63,tt1131500
+470,Waiting Life,1960,Paul Thomas Anderson,Sci-Fi|Film-Noir|Mystery,Sci-Fi,9.4,3.25,0.47,tt3550430
+471,Wind Revelation,1998,Jean-Luc Godard,Musical|Animation|Action,Musical,50.9,3.31,0.62,tt2240029
+472,Dream King,1966,Martin Scorsese,Musical|Children|Film-Noir,Musical,13.1,3.19,0.28,tt6714724
+473,Journey Ocean,2015,John Woo,Crime|Thriller,Crime,43.4,3.34,0.71,tt6144627
+474,Time Algorithm,1976,Wes Anderson,Action,Action,2.6,3.42,1.18,tt7427199
+475,Life Matrix,2013,Stanley Kubrick,Romance|Crime|Sci-Fi|Fantasy,Romance,111.8,3.34,0.91,tt6554441
+476,First River,2023,Jordan Peele,Fantasy|Romance|Musical,Fantasy,18.0,3.28,0.3,tt8207893
+477,War,1970,Paul Thomas Anderson,War|Fantasy|Sci-Fi,War,8.0,3.28,0.58,tt1583883
+478,Rising Mission,1969,Terrence Malick,Film-Noir|Adventure|Horror,Film-Noir,8.3,3.26,0.26,tt7717439
+479,Eternal Queen,2013,Andrei Tarkovsky,Film-Noir|Western|Crime|Action|Musical,Film-Noir,231.5,3.25,0.61,tt9557421
+480,Rising Gate,1966,Barry Jenkins,Action|Film-Noir|Thriller|Adventure,Action,2.3,3.32,0.37,tt4761529
+481,Forgotten Shadow Ice,1961,Denis Villeneuve,Comedy|Sci-Fi|Musical,Comedy,12.2,3.33,0.49,tt4062709
+482,Standing Garden,2003,Ridley Scott,Comedy|Thriller|Romance|Mystery|Documentary,Comedy,67.1,3.33,0.61,tt2906547
+483,Running Moon Ice,1974,Quentin Tarantino,Mystery|Thriller,Mystery,4.9,3.3,0.75,tt9034217
+484,Falling Journey Ice,1978,Sam Raimi,Action|Film-Noir|Sci-Fi|Documentary,Action,10.3,3.27,0.8,tt788161
+485,Broken Signal River,1994,Michael Haneke,Children|Fantasy,Children,54.1,3.29,0.51,tt4156679
+486,Hero,2003,Bong Joon-ho,Action|Western,Action,209.6,3.29,0.29,tt1739113
+487,Falling Bridge Quest,1996,Alex Garland,Action|Animation,Action,9.3,3.38,0.82,tt3737715
+488,Signal War,1971,John McTiernan,Crime,Crime,13.5,3.35,0.84,tt4350268
+489,Falling Heart,1995,Jean-Luc Godard,Horror|Fantasy|Crime,Horror,63.6,3.3,0.47,tt1146686
+490,Lost Dream Resurrection,1993,Bong Joon-ho,Thriller|Documentary,Thriller,50.8,3.26,0.36,tt8355351
+491,Broken Experiment Code,1973,François Truffaut,Children|Adventure|Animation,Children,1.5,3.33,0.82,tt7580659
+492,Eternal Time,1960,Christopher Nolan,Fantasy|Comedy|Horror,Fantasy,13.6,3.33,0.72,tt8746691
+493,Experiment,2015,Federico Fellini,Animation|Drama|Action|Documentary,Animation,239.0,3.34,0.91,tt8187731
+494,Broken Moon Rain,2011,Quentin Tarantino,Animation|Musical|Horror,Animation,29.3,3.25,0.48,tt4964699
+495,City,2009,Greta Gerwig,Mystery|Children,Mystery,161.3,3.27,0.47,tt1523756
+496,Bridge,1977,Christopher Nolan,Drama|Thriller,Drama,6.1,3.38,0.97,tt5262867
+497,Waiting Awakening Night,1964,Michael Haneke,Adventure,Adventure,6.4,3.4,0.57,tt8876491
+498,Falling Castle Hero,1989,David Fincher,Comedy,Comedy,41.7,3.45,0.47,tt868424
+499,Rising Life Signal,1966,Lars von Trier,Children|Sci-Fi|Crime|Romance,Children,9.1,3.34,0.89,tt1883941
+500,Forgotten Awakening,1968,Greta Gerwig,Mystery|Horror,Mystery,2.3,3.26,0.62,tt9258427
+501,Waiting Revelation Day,1982,Michael Haneke,Fantasy,Fantasy,15.6,3.3,0.55,tt6306350
+502,Ultimate Fire,1965,Wes Anderson,Mystery,Mystery,11.8,3.27,0.28,tt8269958
+503,The City,1996,Ingmar Bergman,Thriller|Comedy|Documentary,Thriller,15.7,3.33,0.5,tt7656779
+504,First Code,1983,George Lucas,Animation|Film-Noir|Musical,Animation,36.4,3.21,0.44,tt3319595
+505,Infinite Love,2024,Taika Waititi,Documentary|Fantasy,Documentary,22.7,3.25,0.31,tt2603452
+506,Gate,1980,Christopher Nolan,Musical,Musical,26.4,3.17,0.33,tt5708533
+507,Project,1973,Quentin Tarantino,Crime|Western|Action|Drama,Crime,8.0,3.34,0.39,tt4047676
+508,Hero,2013,Greta Gerwig,Horror|Drama|Children,Horror,88.3,3.32,0.38,tt7022203
+509,Ocean,1969,John Carpenter,Adventure|Romance|Comedy,Adventure,3.6,3.41,0.91,tt3087363
+510,Last Wall,2005,Damien Chazelle,Comedy|Adventure,Comedy,176.1,3.42,0.48,tt2390115
+511,Ultimate Wall Project,2003,Taika Waititi,Crime|Western|Drama|Adventure,Crime,108.8,3.33,0.68,tt3731304
+512,Waiting Wall Quest,2014,Jordan Peele,Romance|Drama,Romance,224.0,3.4,0.87,tt2599296
+513,Story,1965,Christopher Nolan,War|Adventure|Romance|Fantasy|Documentary,War,7.4,3.29,0.77,tt1744153
+514,Old Mind,1961,Ingmar Bergman,Comedy|Musical|Film-Noir|Children,Comedy,9.9,3.26,0.3,tt8149422
+515,World,1963,Stanley Kubrick,Comedy|Mystery,Comedy,3.2,3.36,0.99,tt7889590
+516,Story,1969,Hayao Miyazaki,Horror|War|Adventure|Comedy,Horror,6.7,3.33,0.5,tt9200550
+517,New Revelation,2002,Quentin Tarantino,Musical|Adventure|Children,Musical,101.9,3.28,0.55,tt785757
+518,First Matrix,1968,Ang Lee,Documentary|Comedy|Horror,Documentary,4.0,3.3,0.37,tt8127788
+519,Project,1986,Taika Waititi,Fantasy|War,Fantasy,56.0,3.25,0.39,tt1163158
+520,Ultimate Door,1975,John Carpenter,Western|Film-Noir|Sci-Fi,Western,9.5,3.21,0.54,tt1201048
+521,Finding Wall Mountain,1982,Barry Jenkins,Animation|Children|Crime|Comedy|Adventure,Animation,57.3,3.36,0.72,tt3526849
+522,Rising Night Protocol,1976,John Carpenter,Sci-Fi|Action,Sci-Fi,4.7,3.39,0.44,tt3997818
+523,Garden,2012,Tony Scott,Horror|Thriller,Horror,152.4,3.29,0.69,tt9301778
+524,Dark Queen Revelation,1999,Alfonso Cuarón,Drama|Thriller|Musical,Drama,77.8,3.31,0.78,tt893880
+525,Dark Wall,1980,John Woo,Crime|Comedy,Crime,17.1,3.4,0.49,tt5412100
+526,Ultimate Ice Sky,1964,Pedro Almodóvar,Comedy|Musical|Sci-Fi|Fantasy|Animation,Comedy,8.2,3.32,0.4,tt518175
+527,Eternal Experiment Wall,2000,Paul Thomas Anderson,Western,Western,244.1,3.15,0.25,tt5058621
+528,Dark Project,1978,Michael Mann,Sci-Fi|Horror|Children,Sci-Fi,11.1,3.29,0.82,tt2439134
+529,War Mountain,1988,François Truffaut,Horror|Adventure,Horror,50.6,3.33,0.45,tt8932094
+530,Leaving Experiment Night,1970,John Woo,Animation|War|Mystery|Children,Animation,7.6,3.27,0.59,tt8682482
+531,Algorithm Time,2014,Akira Kurosawa,Action|Film-Noir,Action,92.8,3.27,0.44,tt7575525
+532,Mind Bridge,2013,François Truffaut,Romance|Western,Romance,43.5,3.26,0.57,tt1544148
+533,Dark Gate,2002,David Fincher,Mystery|Animation|Action|Documentary,Mystery,163.3,3.31,0.47,tt3034217
+534,Flying Queen,1977,Greta Gerwig,Mystery|Film-Noir,Mystery,8.5,3.2,0.22,tt5166600
+535,Rain,2019,Taika Waititi,Action,Action,47.0,3.42,0.68,tt8027925
+536,Falling Light Door,1991,Steven Spielberg,Fantasy,Fantasy,42.0,3.3,0.88,tt6169317
+537,Shattered River,2020,Denis Villeneuve,Action|Fantasy,Action,49.1,3.36,0.4,tt5463359
+538,Flying Life Dream,1994,Akira Kurosawa,Musical|Adventure,Musical,26.7,3.29,0.59,tt1388937
+539,Walking Signal Love,1981,John Woo,Horror|Film-Noir,Horror,25.4,3.19,0.45,tt6182121
+540,Shattered Moon,1961,Wes Anderson,Musical|Thriller|Romance,Musical,5.4,3.29,0.82,tt1818286
+541,Infinite Storm,1974,Ingmar Bergman,Animation|Children,Animation,12.4,3.3,0.85,tt8144980
+542,Flying Star Bridge,2003,Bong Joon-ho,Action|Children|Drama,Action,40.9,3.38,0.9,tt3901288
+543,New Life,2014,Denis Villeneuve,Thriller,Thriller,191.8,3.33,0.35,tt1908875
+544,Falling Window,2020,Denis Villeneuve,Adventure|Animation|Film-Noir|Horror,Adventure,12.5,3.27,0.33,tt2176911
+545,Sky,1985,Bong Joon-ho,Action|Animation|Comedy,Action,68.4,3.4,1.15,tt9826613
+546,First Window,1990,Tim Burton,Children|Action|Documentary,Children,58.7,3.3,0.88,tt2981880
+547,Castle Quest,1972,Chloé Zhao,Thriller|Musical|Crime|Drama,Thriller,10.3,3.32,0.39,tt6052931
+548,River Storm,2012,Denis Villeneuve,Horror|Children|Sci-Fi,Horror,36.5,3.29,0.37,tt6160776
+549,King,1970,Pedro Almodóvar,Mystery|Film-Noir,Mystery,7.1,3.2,0.49,tt7548343
+550,Final Light,2014,Greta Gerwig,Thriller|Musical|Crime|Action,Thriller,249.7,3.32,0.63,tt1864491
+551,Infinite Algorithm,1975,Paul Thomas Anderson,Children|Crime,Children,1.4,3.31,0.92,tt5781296
+552,Searching Mountain River,2023,Damien Chazelle,Fantasy|Mystery|Musical,Fantasy,124.2,3.25,0.55,tt6885437
+553,Window Experiment,2018,James Cameron,Thriller,Thriller,129.3,3.33,0.73,tt2358353
+554,Running Dream,2023,Steven Spielberg,Mystery|Horror|Comedy|Thriller|Film-Noir,Mystery,159.6,3.29,0.72,tt8823295
+555,Revelation,1997,George Lucas,Fantasy|Horror,Fantasy,65.7,3.27,0.57,tt396459
+556,Day,1975,Hayao Miyazaki,Mystery|Sci-Fi,Mystery,7.2,3.31,0.33,tt9439314
+557,Experiment Journey,1981,George Lucas,Film-Noir|Mystery,Film-Noir,41.6,3.2,0.24,tt8330125
+558,Protocol,2020,John Carpenter,Crime|War|Adventure,Crime,103.9,3.32,0.63,tt6438393
+559,Moon,1996,Pedro Almodóvar,Adventure,Adventure,14.6,3.4,0.69,tt9897340
+560,Finding Signal Love,2014,Andrei Tarkovsky,Romance|Musical|Adventure|Horror|Children,Romance,69.4,3.29,0.68,tt1525085
+561,Heart,1974,Michael Haneke,Western|Horror,Western,1.0,3.2,0.46,tt7187921
+562,Finding Forest Chronicles,2020,Tony Scott,Horror,Horror,100.7,3.25,0.45,tt9705604
+563,Eternal Love,1986,Michael Haneke,Horror|Crime,Horror,51.1,3.3,0.52,tt7414717
+564,Rising Revelation Castle,1987,Barry Jenkins,Film-Noir|Mystery,Film-Noir,65.3,3.2,0.45,tt1642796
+565,Hero Sun,1994,David Fincher,War|Thriller|Romance,War,20.7,3.3,0.78,tt5164152
+566,Dark River,2000,Greta Gerwig,Fantasy|War,Fantasy,118.8,3.25,0.63,tt3129979
+567,Signal,1983,Michael Mann,Sci-Fi|Fantasy,Sci-Fi,75.3,3.33,0.67,tt7376689
+568,Quest,1985,Akira Kurosawa,Drama|Comedy,Drama,61.0,3.44,1.11,tt7404611
+569,Searching Heart,2012,Damien Chazelle,Crime|Fantasy|Drama|Documentary,Crime,67.2,3.32,0.41,tt564798
+570,Waiting Rain King,2015,Jean-Luc Godard,Adventure|Documentary|Crime,Adventure,75.5,3.32,0.34,tt4760240
+571,City,1965,George Lucas,Adventure|Animation|Horror,Adventure,9.2,3.33,0.89,tt6928441
+572,Algorithm,1971,Federico Fellini,Comedy|Drama|Children|Film-Noir,Comedy,11.1,3.32,0.91,tt8856994
+573,Hero,1992,George Lucas,Drama|Children|Horror|Crime,Drama,67.4,3.33,0.8,tt4058384
+574,Sky City,1987,Damien Chazelle,Fantasy|Adventure,Fantasy,41.8,3.35,0.61,tt1995176
+575,Final Gate,1995,Paul Thomas Anderson,Musical|Film-Noir,Musical,6.6,3.15,0.44,tt684005
+576,Algorithm,1966,Jordan Peele,Mystery|Film-Noir,Mystery,9.8,3.2,0.48,tt2147722
+577,Old Bridge Mountain,1992,Lars von Trier,Drama,Drama,27.3,3.42,1.16,tt2788166
+578,Signal Awakening,2012,Christopher Nolan,Animation|Thriller,Animation,123.1,3.33,0.59,tt5682152
+579,Resurrection World,1993,Tim Burton,Romance,Romance,50.2,3.38,0.99,tt5582263
+580,The Project Matrix,1983,Terrence Malick,Comedy|Action,Comedy,35.0,3.44,0.99,tt5363378
+581,Our World Journey,1976,John McTiernan,Horror|Sci-Fi|Thriller,Horror,13.2,3.31,0.39,tt3010495
+582,Resurrection Light,1985,Ridley Scott,Crime|Mystery,Crime,70.7,3.31,0.9,tt9669565
+583,The King,1989,Ridley Scott,Documentary|Fantasy|Crime|Action|Western,Documentary,51.4,3.29,0.63,tt2604019
+584,Hidden World,1975,Martin Scorsese,Romance|Sci-Fi|Thriller,Romance,2.2,3.35,0.85,tt3296800
+585,Resurrection,1996,George Lucas,Romance|Documentary,Romance,50.0,3.29,0.86,tt4847402
+586,Road,2012,Paul Thomas Anderson,Fantasy,Fantasy,66.5,3.3,0.57,tt4266084
+587,Falling Matrix Story,2020,Wes Anderson,Mystery|Documentary|Western|Musical,Mystery,111.6,3.2,0.44,tt1325669
+588,A Dream Fire,2020,Andrei Tarkovsky,Adventure|Action|Fantasy|Thriller|Film-Noir,Adventure,101.4,3.31,0.93,tt6322689
+589,Finding King City,1993,Alfonso Cuarón,Horror|Sci-Fi|Comedy,Horror,11.7,3.35,0.85,tt7363354
+590,Our Wind Life,2023,Damien Chazelle,Romance|Film-Noir|Fantasy,Romance,157.1,3.27,0.67,tt4525123
+591,Final World Door,1979,Ang Lee,Sci-Fi|Adventure|Documentary|Animation,Sci-Fi,1.3,3.32,0.44,tt7989444
+592,Flying Wall Door,1965,François Truffaut,Western|Thriller,Western,7.1,3.24,0.29,tt2583929
+593,My Sky,1983,Alfonso Cuarón,Fantasy|Documentary|Action,Fantasy,44.5,3.31,0.66,tt7086351
+594,Fire,1972,Michael Haneke,Children,Children,6.2,3.27,0.6,tt1879557
+595,Time Wall,2021,Stanley Kubrick,Fantasy|Action|Horror,Fantasy,242.7,3.33,0.75,tt7701790
+596,Running Quest,1976,Chloé Zhao,Film-Noir|Horror|Adventure|Musical,Film-Noir,1.5,3.24,0.69,tt6498678
+597,Great City Experiment,2011,Ridley Scott,Documentary,Documentary,49.1,3.2,0.51,tt4880430
+598,Matrix Rain,2022,Jean-Luc Godard,Film-Noir|Comedy|Musical,Film-Noir,169.7,3.25,0.67,tt8700893
+599,Ultimate Ocean Queen,2014,Ridley Scott,Musical|Crime|Romance,Musical,161.4,3.3,0.36,tt8712440
+600,Ultimate Protocol Protocol,1979,George Lucas,War|Animation|Film-Noir,War,7.3,3.22,0.25,tt8112989
+601,Last Protocol,1991,Sam Raimi,Adventure|Animation,Adventure,73.8,3.36,0.73,tt8667311
+602,Our Wall,1992,Andrei Tarkovsky,Animation|War,Animation,6.2,3.26,0.65,tt7865820
+603,First Mountain Forest,1998,Pedro Almodóvar,Sci-Fi|Western|Fantasy,Sci-Fi,30.6,3.27,0.76,tt3240556
+604,My Mission,1993,James Cameron,Action|Western,Action,34.6,3.29,0.3,tt8104743
+605,Secret Algorithm,2022,Lars von Trier,Musical|Mystery|Film-Noir,Musical,31.0,3.19,0.24,tt3301127
+606,The Chronicles,1963,Chloé Zhao,Comedy|Drama,Comedy,6.8,3.44,0.99,tt9135915
+607,Dark Experiment Gate,2014,Steven Spielberg,Comedy,Comedy,187.3,3.45,0.85,tt8237735
+608,Searching Bridge,1985,Barry Jenkins,Mystery|Adventure|Horror,Mystery,5.6,3.31,0.7,tt7344199
+609,Door,1997,Christopher Nolan,Thriller|War,Thriller,49.3,3.26,0.58,tt8285628
+610,A Garden Queen,2000,Ang Lee,Romance,Romance,223.4,3.38,0.46,tt5917736
+611,Final Night Quest,1984,John Carpenter,Drama|War,Drama,21.5,3.31,0.88,tt5790043
+612,Journey,1976,Barry Jenkins,Mystery|Romance|Musical,Mystery,12.0,3.27,0.71,tt2818341
+613,Light,1971,John Carpenter,Documentary,Documentary,2.8,3.2,0.4,tt7079059
+614,Door Sky,1966,Steven Spielberg,Fantasy|Musical,Fantasy,10.3,3.24,0.32,tt8546974
+615,My Sun Code,1989,Denis Villeneuve,Thriller|Fantasy|Horror,Thriller,63.9,3.29,0.74,tt9445284
+616,Last Chronicles,1973,Quentin Tarantino,Sci-Fi|Western|Children|Adventure,Sci-Fi,11.8,3.29,0.65,tt1809062
+617,Day,1981,Terrence Malick,Documentary,Documentary,73.3,3.2,0.26,tt5001010
+618,Project,1972,Paul Thomas Anderson,Horror|Comedy|Children,Horror,12.8,3.33,0.61,tt7075124
+619,Story Awakening,2020,Michael Haneke,Crime|Animation,Crime,73.8,3.34,0.82,tt7062689
+620,Falling Fire Project,2013,Taika Waititi,Romance,Romance,109.2,3.38,0.68,tt7796599
+621,Garden,2006,Steven Spielberg,Action|War,Action,236.5,3.31,0.37,tt5381544
+622,Walking World Mountain,1964,Paul Thomas Anderson,Adventure|War|Film-Noir|Documentary,Adventure,6.3,3.23,0.55,tt9388041
+623,Quest,2004,Martin Scorsese,War|Comedy|Mystery|Drama,War,164.5,3.34,0.94,tt7517942
+624,Awakening,2011,Greta Gerwig,Animation|Adventure|Horror|Documentary,Animation,184.0,3.29,0.73,tt2214023
+625,Broken Light Window,1999,Sam Raimi,Crime|Action,Crime,7.1,3.39,1.0,tt4440101
+626,Walking Rain,2024,Denis Villeneuve,Musical|Fantasy|Western,Musical,39.7,3.21,0.52,tt2192954
+627,Shattered Mission Sun,1990,Tony Scott,Western|Drama|Musical,Western,27.4,3.25,0.58,tt9709414
+628,Journey Mission,1991,James Cameron,Documentary|Musical,Documentary,39.1,3.19,0.24,tt7241928
+629,Mind River,1976,John Carpenter,Animation|Musical,Animation,10.3,3.25,0.45,tt9477934
+630,Secret Ice,2014,François Truffaut,Thriller|Romance|Crime,Thriller,44.6,3.35,0.44,tt7779146
+631,Flying Window,1975,Chloé Zhao,Adventure|Crime,Adventure,14.2,3.38,0.65,tt2092563
+632,Forest Star,1997,Christopher Nolan,Children|Musical|Film-Noir,Children,79.3,3.19,0.31,tt8252477
+633,Last Time,2013,Quentin Tarantino,Film-Noir|Western|Documentary|Animation,Film-Noir,206.6,3.2,0.4,tt2152321
+634,My Day Queen,1999,Michael Mann,Horror|Mystery,Horror,40.6,3.26,0.64,tt2328175
+635,Window,2017,François Truffaut,Horror,Horror,31.4,3.25,0.56,tt6972422
+636,Finding Mountain Day,2016,Damien Chazelle,Crime|Action|Film-Noir,Crime,144.7,3.3,0.37,tt9484383
+637,Forgotten Castle,1966,Michael Mann,Thriller|War|Action,Thriller,2.2,3.32,0.91,tt3115593
+638,Shadow,1991,Tony Scott,Western|Horror,Western,35.1,3.2,0.22,tt490292
+639,First Forest Garden,2000,Hayao Miyazaki,Children|Western,Children,140.0,3.21,0.33,tt3164676
+640,My Time Forest,1981,Quentin Tarantino,Horror|Crime|Action,Horror,58.5,3.34,0.55,tt1756653
+641,Final Wind Resurrection,1975,Quentin Tarantino,Drama|Thriller,Drama,7.9,3.38,0.75,tt2030745
+642,Lost Wall,1968,John Carpenter,Drama,Drama,13.7,3.42,0.44,tt9395840
+643,Protocol Project,1976,Lars von Trier,Sci-Fi|Animation|Documentary,Sci-Fi,11.9,3.29,0.37,tt9167074
+644,Revelation River,2017,Christopher Nolan,Sci-Fi,Sci-Fi,240.7,3.35,0.78,tt2908198
+645,Leaving Gate Ice,2008,Andrei Tarkovsky,Documentary|War|Film-Noir|Action,Documentary,48.7,3.24,0.49,tt1273318
+646,Secret Chronicles Life,1995,Jean-Luc Godard,War|Horror,War,71.3,3.23,0.65,tt4484902
+647,Journey,1991,Pedro Almodóvar,Sci-Fi|Horror,Sci-Fi,6.2,3.3,0.72,tt134351
+648,Story,1982,Ingmar Bergman,Thriller|Mystery|Animation,Thriller,64.0,3.31,0.71,tt1400622
+649,Finding Resurrection,1975,Andrei Tarkovsky,Mystery|Musical|Western|Animation|Romance,Mystery,11.6,3.26,0.62,tt241455
+650,Hidden Road Storm,1962,Damien Chazelle,Musical|Documentary|Animation,Musical,12.3,3.23,0.53,tt3810242
+651,Eternal Star Door,1986,Martin Scorsese,Mystery|Children,Mystery,70.2,3.27,0.59,tt8388134
+652,New Algorithm,1982,David Fincher,Animation|Comedy|Fantasy,Animation,75.0,3.36,0.97,tt8875825
+653,Shadow Protocol,1962,John Woo,Western|Sci-Fi|Action,Western,14.1,3.31,0.7,tt970113
+654,Wind,2012,Damien Chazelle,War,War,122.0,3.2,0.34,tt829216
+655,Storm Forest,2017,Pedro Almodóvar,Documentary,Documentary,90.3,3.2,0.55,tt525670
+656,Storm,2014,David Fincher,Documentary|Crime|Horror|Comedy,Documentary,25.1,3.31,0.7,tt567627
+657,Standing Night,2002,Alex Garland,Thriller|Drama,Thriller,240.1,3.38,1.0,tt5696685
+658,Old Heart,2016,James Cameron,Children|Animation|Adventure,Children,230.0,3.33,0.58,tt1190992
+659,Dream,2016,Quentin Tarantino,Romance|Animation,Romance,34.4,3.35,0.39,tt975823
+660,Secret Mountain Project,2012,Taika Waititi,Action|Sci-Fi|Mystery|Drama,Action,200.8,3.37,1.02,tt1799161
+661,Falling Revelation Garden,2002,Tony Scott,Children|Action,Children,152.8,3.35,0.4,tt3348312
+662,Life,1992,Andrei Tarkovsky,Sci-Fi|Crime,Sci-Fi,23.2,3.35,0.91,tt1114873
+663,Shattered River,2005,Lars von Trier,Western|Comedy|War,Western,122.7,3.27,0.59,tt4983242
+664,The Garden,1978,Quentin Tarantino,Western|Adventure,Western,6.6,3.27,0.38,tt3461682
+665,Road,2003,Greta Gerwig,Sci-Fi|Horror|War,Sci-Fi,157.9,3.27,0.49,tt2822606
+666,Finding Revelation,2023,Taika Waititi,Drama|Western|Sci-Fi|Film-Noir,Drama,61.2,3.26,0.51,tt5661900
+667,Ocean City,1960,Akira Kurosawa,Musical,Musical,0.9,3.17,0.22,tt4975059
+668,Rising Hero,2006,Christopher Nolan,Documentary|Western|Film-Noir|Animation|Children,Documentary,222.5,3.21,0.52,tt5801191
+669,Fire Night,1982,Alex Garland,Action|Comedy|Mystery|Horror,Action,64.1,3.35,0.43,tt3627197
+670,Old Star,1981,Sam Raimi,Romance|Animation|Children|War|Sci-Fi,Romance,64.6,3.31,0.42,tt6445068
+671,Wind,1991,Christopher Nolan,Documentary|Film-Noir|Comedy,Documentary,29.6,3.26,0.29,tt4798850
+672,Window,2022,Chloé Zhao,Thriller|Animation|Crime,Thriller,132.1,3.33,0.83,tt8642262
+673,Infinite Wall Journey,2007,Sam Raimi,Thriller|Western|Fantasy,Thriller,149.5,3.26,0.59,tt9897602
+674,Sky Road,2017,Jordan Peele,Film-Noir|Romance,Film-Noir,223.3,3.25,0.54,tt6376479
+675,My Life,1997,François Truffaut,Drama|Adventure|Sci-Fi,Drama,43.4,3.39,0.66,tt7669061
+676,Final Star,2000,Damien Chazelle,Crime|Sci-Fi,Crime,66.1,3.35,0.8,tt6124579
+677,Light,1970,Damien Chazelle,Children|Western|Animation|Crime,Children,1.1,3.27,0.39,tt3399177
+678,Ice Resurrection,1995,Greta Gerwig,Comedy|Fantasy|Action,Comedy,62.8,3.39,0.61,tt5915525
+679,Mountain,1961,John Carpenter,Comedy|Mystery|Drama,Comedy,3.8,3.38,0.96,tt8059753
+680,Shattered Revelation,2019,Stanley Kubrick,Animation|Horror,Animation,213.0,3.29,0.53,tt7107639
+681,Ultimate King Life,1976,Lars von Trier,Action|Thriller|Musical|Crime,Action,3.8,3.32,0.59,tt6867404
+682,Chronicles,2001,Tony Scott,Adventure,Adventure,231.3,3.4,0.52,tt5640684
+683,Standing Legend,2010,Hayao Miyazaki,Mystery|Animation,Mystery,138.3,3.3,0.41,tt1922649
+684,Ultimate Signal,1971,Alfonso Cuarón,Western,Western,3.1,3.15,0.4,tt8297571
+685,New Heart,2009,Barry Jenkins,Film-Noir|War,Film-Noir,26.8,3.16,0.18,tt8799518
+686,Lost Forest War,1976,John Woo,Animation|Mystery,Animation,14.3,3.3,0.82,tt2279901
+687,Rain,2020,Alfonso Cuarón,Film-Noir|Documentary|Sci-Fi,Film-Noir,76.1,3.23,0.23,tt2493974
+688,Waiting Mountain,1991,Sam Raimi,Thriller|Sci-Fi,Thriller,39.7,3.34,0.36,tt1628449
+689,Finding Wall Journey,1998,Federico Fellini,Crime|Romance|Drama,Crime,18.5,3.38,0.86,tt7349042
+690,Leaving Algorithm Queen,1972,Federico Fellini,Adventure|Drama|Crime,Adventure,4.5,3.39,0.88,tt4997094
+691,Heart,1987,George Lucas,Western|Children,Western,79.6,3.21,0.25,tt1865375
+692,Walking Wind World,1992,Chloé Zhao,Sci-Fi|Action|Animation,Sci-Fi,52.9,3.37,0.86,tt7849462
+693,Running Mountain,2010,Christopher Nolan,Children,Children,180.2,3.27,0.35,tt7888747
+694,My Mind,1991,François Truffaut,Fantasy,Fantasy,68.1,3.3,0.4,tt403099
+695,City Castle,2010,Alfonso Cuarón,Action,Action,172.6,3.42,0.56,tt6107702
+696,Flying Day,1987,François Truffaut,War|Children|Mystery,War,56.8,3.25,0.47,tt178278
+697,Secret Experiment Fire,2007,Jordan Peele,Action|Romance,Action,16.7,3.4,0.41,tt3323772
+698,Heart Love,1981,Alfonso Cuarón,War,War,13.1,3.2,0.33,tt9529703
+699,Code Castle,2010,Jean-Luc Godard,Documentary,Documentary,35.4,3.2,0.33,tt351567
+700,Lost Story Wall,1988,David Fincher,Fantasy|Musical|Adventure,Fantasy,10.0,3.29,0.42,tt5158905
+701,Door,1973,John Woo,Crime|Fantasy|Children,Crime,9.2,3.31,0.91,tt6619046
+702,Experiment,2002,Bong Joon-ho,Horror|Thriller|Animation,Horror,90.4,3.3,0.67,tt9915290
+703,Infinite Signal,2024,Tony Scott,Action|Drama|Western,Action,157.9,3.33,0.93,tt5281620
+704,Final Project Mind,1967,Wes Anderson,Film-Noir|Documentary,Film-Noir,2.7,3.16,0.23,tt735969
+705,Running Legend,2016,Michael Haneke,Horror,Horror,164.5,3.25,0.63,tt8838796
+706,Forest,1996,Steven Spielberg,Horror|Western,Horror,23.2,3.2,0.42,tt4266421
+707,Chronicles,2008,Sam Raimi,Sci-Fi|Action,Sci-Fi,25.5,3.39,0.77,tt3329034
+708,Last Sky City,1986,Jordan Peele,Romance|Sci-Fi|Film-Noir,Romance,17.3,3.28,0.4,tt7213821
+709,Old Rain Bridge,1985,Damien Chazelle,Thriller|Animation|Musical|Documentary,Thriller,33.3,3.26,0.5,tt7191683
+710,Running River,2021,Steven Spielberg,Romance|Animation|Film-Noir,Romance,152.8,3.27,0.36,tt3047745
+711,Ultimate Rain Ocean,2021,David Fincher,Thriller|Documentary,Thriller,47.1,3.26,0.36,tt315323
+712,Quest,2022,Federico Fellini,Mystery|Musical|Western|Drama,Mystery,83.9,3.26,0.76,tt1295114
+713,A War Queen,1980,Greta Gerwig,Fantasy|Musical|Thriller,Fantasy,52.6,3.27,0.46,tt1068122
+714,River,1991,John Carpenter,Musical,Musical,52.3,3.17,0.41,tt2581086
+715,Ultimate Protocol Fire,1980,Martin Scorsese,Animation,Animation,53.3,3.33,0.92,tt6771743
+716,Mind,1984,Jean-Luc Godard,Romance|Fantasy,Romance,56.9,3.34,0.68,tt9045633
+717,Ocean,2012,Ridley Scott,Musical,Musical,205.4,3.17,0.27,tt3615255
+718,Mountain,1960,Alfonso Cuarón,Action|Children|Animation|Mystery,Action,10.6,3.33,0.67,tt4937546
+719,World City,1977,Greta Gerwig,War|Children,War,7.0,3.24,0.62,tt3214489
+720,Running City,1984,Alex Garland,Romance|Sci-Fi|Children|Western|Horror,Romance,17.5,3.28,0.44,tt6437233
+721,My Sun Fire,2021,George Lucas,Children|Action|Adventure,Children,73.9,3.37,1.07,tt9871813
+722,Day Garden,1960,Hayao Miyazaki,Fantasy|Thriller|War,Fantasy,11.5,3.27,0.61,tt5746375
+723,Finding Sun,1990,Akira Kurosawa,Mystery|Adventure|Musical,Mystery,70.5,3.28,0.74,tt151752
+724,Flying Mountain,1977,Steven Spielberg,War|Fantasy|Drama,War,5.8,3.31,0.69,tt8072523
+725,Falling Road Signal,2001,Steven Spielberg,Adventure|Horror|Sci-Fi,Adventure,66.1,3.33,0.66,tt1465149
+726,Leaving Gate,1972,Hayao Miyazaki,Documentary|Comedy,Documentary,13.1,3.33,0.89,tt8566397
+727,Eternal Revelation Protocol,2019,Alfonso Cuarón,Children|Thriller|Drama|Western,Children,60.8,3.29,0.74,tt1600416
+728,Flying Night Wind,2009,Damien Chazelle,Fantasy|Thriller,Fantasy,238.4,3.31,0.73,tt2377614
+729,Signal,1971,Michael Haneke,Animation|Horror|Mystery|Sci-Fi,Animation,10.9,3.3,0.74,tt6503032
+730,Revelation,2015,Taika Waititi,Children|Film-Noir,Children,31.0,3.2,0.24,tt3256740
+731,War,1976,Pedro Almodóvar,Action|Film-Noir|Adventure|War|Fantasy,Action,3.3,3.29,0.52,tt7208481
+732,Hidden Awakening,1976,Sam Raimi,Drama|Children|Mystery,Drama,0.6,3.33,0.88,tt5400362
+733,Dark Storm Wall,1978,John McTiernan,Adventure|Horror,Adventure,5.0,3.33,0.97,tt2171382
+734,Searching Journey,1987,George Lucas,Mystery|Adventure,Mystery,78.6,3.34,0.56,tt3633501
+735,Awakening Mission,1966,Bong Joon-ho,Mystery|Film-Noir|Crime|Action,Mystery,8.4,3.29,0.49,tt8042696
+736,Project Heart,1996,Barry Jenkins,Documentary|Mystery|Children,Documentary,14.8,3.25,0.63,tt9837222
+737,Dream,1998,Stanley Kubrick,Comedy|Sci-Fi|Thriller,Comedy,26.8,3.38,0.48,tt3759722
+738,Road,1961,Akira Kurosawa,Children|Comedy|Mystery,Children,14.3,3.33,0.62,tt2922312
+739,Love Gate,1982,Quentin Tarantino,War,War,53.8,3.2,0.44,tt2592562
+740,Mountain War,1990,Federico Fellini,Crime|Mystery,Crime,63.2,3.31,0.93,tt1603425
+741,Resurrection,1995,Terrence Malick,Musical|Action|Children,Musical,13.7,3.29,0.36,tt8652160
+742,Shattered Queen,2021,Damien Chazelle,Children|Crime|Mystery,Children,126.2,3.3,0.69,tt7375548
+743,Last Love Journey,1983,Federico Fellini,Action|Mystery|Thriller|Adventure,Action,43.9,3.36,0.77,tt2181873
+744,Sky,1975,Bong Joon-ho,Crime|Action|Sci-Fi|Mystery,Crime,5.1,3.35,0.38,tt9748258
+745,First Mind,1964,Ridley Scott,War|Film-Noir|Musical|Fantasy|Animation,War,6.6,3.23,0.65,tt101435
+746,A Garden,1997,John Woo,Thriller|Horror,Thriller,44.2,3.29,0.85,tt6007545
+747,Window Love,1965,Jordan Peele,Comedy,Comedy,4.8,3.45,1.2,tt2351636
+748,Sky,1995,Wes Anderson,Romance|Animation|Fantasy,Romance,24.6,3.33,0.77,tt2840044
+749,My Ice,1978,John Woo,Fantasy|Documentary,Fantasy,10.9,3.25,0.53,tt8680328
+750,Forest,2000,Jean-Luc Godard,Drama|Animation,Drama,74.8,3.38,0.77,tt9300101
+751,Lost Signal Sun,1994,Paul Thomas Anderson,Drama|Fantasy|Action|Adventure,Drama,33.3,3.39,1.14,tt6452396
+752,Revelation,1982,Sam Raimi,Film-Noir|Thriller|Children,Film-Noir,44.7,3.24,0.58,tt4831119
+753,Forgotten Love,1981,Pedro Almodóvar,Mystery|Crime|Musical|Western,Mystery,60.6,3.24,0.7,tt9020146
+754,Finding Mountain Life,1993,Martin Scorsese,Comedy|Western|War,Comedy,33.4,3.27,0.66,tt986921
+755,Signal,1991,John McTiernan,Sci-Fi|Crime,Sci-Fi,37.9,3.35,0.6,tt7962907
+756,Great River,1989,Lars von Trier,Animation|Film-Noir|Romance,Animation,62.8,3.27,0.74,tt1433367
+757,Old Mind Dream,1970,Barry Jenkins,Thriller|Action|Romance,Thriller,10.3,3.38,1.07,tt2388888
+758,Infinite Protocol,1975,Federico Fellini,Documentary,Documentary,13.7,3.2,0.5,tt7229962
+759,Mission Mission,1965,John McTiernan,Crime|War,Crime,13.6,3.27,0.37,tt6258092
+760,Window Dream,2014,George Lucas,Musical|Children,Musical,91.1,3.23,0.53,tt9144926
+761,War Gate,1997,Alex Garland,Mystery|Documentary,Mystery,74.2,3.24,0.68,tt8749141
+762,Day,2022,Quentin Tarantino,Sci-Fi|Horror,Sci-Fi,81.6,3.3,0.36,tt5967356
+763,City,1961,James Cameron,Documentary|Animation,Documentary,8.2,3.26,0.73,tt6990722
+764,Eternal Story Algorithm,1992,Taika Waititi,Musical|Film-Noir,Musical,32.3,3.15,0.42,tt9099758
+765,Love,2016,Alfonso Cuarón,Romance,Romance,11.4,3.38,1.04,tt3429683
+766,Dark Day Forest,2002,Christopher Nolan,Documentary|Thriller,Documentary,240.3,3.26,0.78,tt2093004
+767,Broken Door,1976,Pedro Almodóvar,Mystery|War|Western,Mystery,2.4,3.21,0.61,tt454875
+768,Hidden Window Protocol,1990,Quentin Tarantino,Horror|Romance|Action,Horror,37.6,3.35,0.55,tt8252539
+769,Final Fire,1983,Jordan Peele,Children|Fantasy,Children,79.6,3.29,0.43,tt7300092
+770,Flying Revelation,2024,Richard Linklater,Comedy|Drama,Comedy,38.9,3.44,0.79,tt4694635
+771,Time,1985,Ridley Scott,Mystery|Romance|Film-Noir|Musical,Mystery,52.5,3.24,0.35,tt5740128
+772,A Window Dream,1998,Denis Villeneuve,Fantasy|Musical,Fantasy,58.4,3.24,0.35,tt897863
+773,The Dream,2001,Chloé Zhao,Fantasy|Children,Fantasy,113.4,3.29,0.43,tt8342417
+774,Dark War Story,1976,Michael Haneke,Musical|War,Musical,9.3,3.19,0.28,tt4729621
+775,Secret Mind,1976,Terrence Malick,Children|Adventure|Documentary,Children,3.3,3.29,0.55,tt1754861
+776,Broken Code Quest,2020,Greta Gerwig,Comedy|Adventure|Western,Comedy,56.0,3.33,0.7,tt4336674
+777,Project,2004,Akira Kurosawa,Children|Romance,Children,26.3,3.33,0.6,tt8553526
+778,World,1976,Barry Jenkins,Adventure,Adventure,12.0,3.4,0.96,tt6768839
+779,Broken Window,1981,François Truffaut,Mystery|Western|War,Mystery,50.5,3.21,0.29,tt160407
+780,New Hero,2018,Tim Burton,War|Fantasy|Film-Noir,War,214.6,3.21,0.33,tt4604928
+781,First Storm Fire,1997,Christopher Nolan,Fantasy|Comedy|Western,Fantasy,70.5,3.3,0.33,tt4277662
+782,Sky,1960,Andrei Tarkovsky,Musical|Horror|Animation,Musical,14.2,3.25,0.69,tt4529825
+783,Forest,1997,Pedro Almodóvar,Action|Musical|Drama|War|Comedy,Action,18.3,3.33,0.99,tt9115886
+784,Experiment,1973,Hayao Miyazaki,Fantasy|Documentary|Sci-Fi|Children,Fantasy,5.2,3.28,0.4,tt6734775
+785,Old Quest,2007,Paul Thomas Anderson,Animation|Thriller|Crime|Drama,Animation,54.4,3.36,0.97,tt3268543
+786,Running City,1962,Lars von Trier,Crime|Mystery,Crime,10.5,3.31,0.43,tt2507905
+787,Old Wall,2011,James Cameron,Comedy|Action|Children,Comedy,100.7,3.38,0.4,tt327365
+788,Matrix,1976,Jordan Peele,Fantasy|Comedy|Action,Fantasy,12.0,3.39,0.4,tt1884071
+789,Waiting Sun,1970,Greta Gerwig,Sci-Fi,Sci-Fi,12.3,3.35,0.57,tt8134749
+790,A Castle,1975,Steven Spielberg,Children|Film-Noir|Western|Fantasy,Children,13.4,3.21,0.39,tt120307
+791,Night Ocean,1978,Andrei Tarkovsky,Drama|Mystery|Children,Drama,7.6,3.33,0.97,tt3866861
+792,Dark Moon Sun,1975,Akira Kurosawa,Animation|Adventure|Comedy|Western,Animation,6.7,3.33,0.55,tt3142807
+793,Time,1998,Richard Linklater,Musical|Children|Fantasy|Sci-Fi,Musical,42.4,3.27,0.48,tt4552689
+794,Journey,1960,Paul Thomas Anderson,Comedy|Horror|Western,Comedy,6.2,3.28,0.69,tt8126757
+795,War,1995,Paul Thomas Anderson,Comedy,Comedy,18.6,3.45,0.8,tt5457229
+796,Eternal Chronicles,2002,Wes Anderson,Drama|Mystery|Romance|Fantasy,Drama,129.3,3.34,0.71,tt9033438
+797,Old Ocean Journey,2013,Sam Raimi,Drama|Animation|Western,Drama,96.8,3.3,0.42,tt387807
+798,Eternal Life,1967,Andrei Tarkovsky,Comedy|Film-Noir,Comedy,7.2,3.29,0.77,tt9352641
+799,Forest Resurrection,1988,Quentin Tarantino,Children|Comedy|Mystery,Children,60.0,3.33,0.8,tt7225430
+800,Flying Love,1969,John Carpenter,Crime|Action|Comedy|Western,Crime,2.5,3.34,0.51,tt309341
+801,Waiting Forest City,2020,Wes Anderson,Film-Noir|Thriller|Romance,Film-Noir,183.4,3.27,0.52,tt321617
+802,Last Dream,1964,John McTiernan,War|Crime|Action,War,6.2,3.33,0.6,tt7721830
+803,Waiting Ice,2024,Lars von Trier,Romance|Crime|Fantasy,Romance,243.5,3.34,0.7,tt2199389
+804,Mountain,1988,Federico Fellini,Western|Animation,Western,66.2,3.24,0.46,tt5354450
+805,Mountain,1981,Quentin Tarantino,Romance|Documentary|Fantasy|Adventure,Romance,12.8,3.32,0.55,tt5728280
+806,Dark World,1968,Chloé Zhao,Film-Noir|Documentary|War,Film-Noir,9.8,3.17,0.19,tt4615889
+807,Shattered Queen Revelation,2021,Christopher Nolan,Animation,Animation,236.4,3.33,0.33,tt6083579
+808,Mountain,2000,Federico Fellini,Comedy|Children|Horror,Comedy,107.7,3.33,0.81,tt1794547
+809,Walking Time Revelation,2008,John Carpenter,Adventure|Film-Noir|Crime,Adventure,46.4,3.29,0.56,tt1665160
+810,Storm,1978,Alfonso Cuarón,War|Western|Horror|Drama|Mystery,War,2.4,3.26,0.41,tt7329326
+811,Flying Experiment,1990,Chloé Zhao,Animation|Comedy|Thriller|Adventure|Mystery,Animation,6.1,3.35,0.9,tt5293258
+812,Standing Revelation,2023,James Cameron,Crime|Film-Noir,Crime,48.8,3.24,0.37,tt6195636
+813,My City,2018,Alex Garland,Fantasy|Sci-Fi|Comedy|Adventure|Film-Noir,Fantasy,127.2,3.33,0.56,tt4908770
+814,Searching Code,1976,François Truffaut,Horror|Musical,Horror,1.7,3.21,0.39,tt7651295
+815,Finding Protocol Matrix,1967,Jordan Peele,Western|Action|Comedy,Western,12.9,3.34,0.54,tt2754252
+816,Searching Heart Wall,1971,Andrei Tarkovsky,Western|Sci-Fi,Western,2.1,3.25,0.34,tt1917783
+817,Mountain,1985,Federico Fellini,Horror|Western,Horror,79.7,3.2,0.39,tt8089636
+818,Ultimate Day,2020,Paul Thomas Anderson,Horror|Adventure|Mystery,Horror,25.0,3.31,0.81,tt7316043
+819,Sky Night,2014,Damien Chazelle,Crime|Animation,Crime,44.0,3.34,0.52,tt1470851
+820,Flying Bridge,1987,Alex Garland,Adventure|Animation,Adventure,72.1,3.36,0.67,tt5081239
+821,Hidden Forest Castle,1980,Jean-Luc Godard,Mystery|Action,Mystery,47.1,3.35,0.98,tt3431283
+822,Falling Hero,2001,Pedro Almodóvar,Sci-Fi,Sci-Fi,234.1,3.35,0.7,tt5408442
+823,Falling Forest Quest,1960,François Truffaut,Comedy|Sci-Fi|Children|Action,Comedy,3.7,3.38,1.11,tt7149385
+824,Experiment Ocean,1987,Andrei Tarkovsky,Documentary|Action,Documentary,32.8,3.31,0.54,tt5165787
+825,Window,1975,George Lucas,Sci-Fi|Romance|War,Sci-Fi,5.6,3.31,0.82,tt7244563
+826,Walking Sun City,2018,Jean-Luc Godard,Western|Crime,Western,140.3,3.25,0.44,tt7439925
+827,Chronicles,1972,Ridley Scott,Children|Animation|Action|Film-Noir,Children,14.0,3.29,0.35,tt9239115
+828,Ultimate Window,1964,Barry Jenkins,Documentary|Drama|Sci-Fi|Fantasy,Documentary,6.0,3.32,0.44,tt7978148
+829,Moon,2019,Ingmar Bergman,Mystery|Action|Musical|Western,Mystery,63.7,3.26,0.4,tt4537558
+830,Finding Revelation,1990,Martin Scorsese,Romance|Adventure|Action|Thriller,Romance,16.5,3.38,0.67,tt8806758
+831,Legend World,2015,Jordan Peele,Mystery|Documentary|Western,Mystery,208.9,3.21,0.54,tt9794774
+832,Rising Ocean,1982,Federico Fellini,War|Crime|Romance|Children,War,12.5,3.3,0.78,tt8560029
+833,Shattered Revelation Project,1993,Ang Lee,Horror|Documentary,Horror,12.0,3.23,0.24,tt293577
+834,Hero Code,1970,Michael Mann,Comedy|Sci-Fi,Comedy,9.7,3.4,1.02,tt3229876
+835,Finding Storm Castle,1991,Hayao Miyazaki,Adventure|Fantasy|Animation,Adventure,75.1,3.34,0.77,tt9819956
+836,War,1975,James Cameron,Fantasy,Fantasy,13.5,3.3,0.36,tt8392055
+837,Sky Door,1962,Ingmar Bergman,Animation,Animation,3.5,3.33,0.6,tt5361082
+838,Bridge,1983,Lars von Trier,Crime,Crime,54.5,3.35,0.79,tt627651
+839,Lost Moon Code,1960,Alfonso Cuarón,Fantasy|Children|Documentary,Fantasy,9.3,3.26,0.54,tt8790512
+840,Last Sky,1974,Chloé Zhao,Comedy,Comedy,3.7,3.45,1.1,tt2223664
+841,Eternal Road,2004,Ang Lee,Sci-Fi|Thriller|Romance,Sci-Fi,133.0,3.35,0.63,tt3338912
+842,New Protocol,1995,Federico Fellini,Film-Noir,Film-Noir,17.4,3.12,0.18,tt8284459
+843,Ultimate River,1994,Pedro Almodóvar,Mystery|Romance|Documentary,Mystery,47.5,3.28,0.5,tt1178208
+844,Finding Day,1992,Tony Scott,War|Musical,War,34.9,3.19,0.23,tt5513691
+845,First Moon Sky,2007,Akira Kurosawa,Horror,Horror,39.4,3.25,0.41,tt282888
+846,Sky,2001,Taika Waititi,Mystery|Film-Noir|Documentary,Mystery,136.5,3.2,0.24,tt4764879
+847,Awakening,1969,Michael Mann,Romance|Western|Horror|War,Romance,5.1,3.24,0.34,tt8386841
+848,Great Forest Bridge,1981,John McTiernan,Mystery|Drama,Mystery,48.2,3.35,0.55,tt9759628
+849,Wall Mountain,1964,John Woo,Adventure|Horror|Action|Western,Adventure,7.3,3.31,0.81,tt7063867
+850,Shadow Moon,2011,Ridley Scott,Horror|Thriller|Adventure,Horror,104.4,3.33,0.78,tt7726616
+851,Rising War,1973,Steven Spielberg,Action|Comedy,Action,2.0,3.44,0.72,tt7409538
+852,My Road,2007,John Woo,Adventure|Fantasy|Western|Thriller|Action,Adventure,237.3,3.32,0.37,tt5625223
+853,Revelation,1994,Alfonso Cuarón,Sci-Fi|Children|Comedy|Crime,Sci-Fi,69.6,3.36,0.89,tt7033921
+854,Algorithm Garden,1990,Michael Mann,Thriller|Fantasy,Thriller,29.1,3.31,0.77,tt3888807
+855,Walking Light,2005,Ang Lee,Drama|Documentary|Animation|Adventure,Drama,243.2,3.34,0.38,tt320253
+856,Wall,1984,George Lucas,Documentary,Documentary,66.0,3.2,0.5,tt8722269
+857,Project,2018,Paul Thomas Anderson,Children|Comedy|Drama|Sci-Fi,Children,97.3,3.38,1.11,tt8714497
+858,Secret Road River,1981,Lars von Trier,Children|Comedy|Sci-Fi|Thriller|Adventure,Children,60.9,3.36,0.53,tt7831726
+859,The Gate,2017,Andrei Tarkovsky,Western|Animation,Western,95.1,3.24,0.34,tt6759346
+860,Infinite Sun Shadow,2007,James Cameron,Mystery,Mystery,185.7,3.27,0.51,tt5032600
+861,First Legend Legend,2023,Sam Raimi,Adventure|Drama,Adventure,240.2,3.41,0.59,tt991503
+862,Queen Heart,1972,Damien Chazelle,Mystery|Western,Mystery,6.2,3.21,0.31,tt4600772
+863,First Revelation Signal,1996,John McTiernan,Action|Children,Action,18.9,3.35,0.99,tt8098677
+864,Chronicles Wind,1968,Alfonso Cuarón,Sci-Fi|Comedy,Sci-Fi,14.5,3.4,0.93,tt7279349
+865,First Ice,1981,Martin Scorsese,Thriller|Action|Western,Thriller,70.5,3.3,0.58,tt857936
+866,Queen,1997,Taika Waititi,Crime|Comedy|Children,Crime,12.5,3.36,0.93,tt5731731
+867,Running Moon,1992,George Lucas,Sci-Fi|Action,Sci-Fi,67.1,3.39,0.62,tt5699209
+868,Experiment,2021,Denis Villeneuve,War|Action,War,45.5,3.31,0.57,tt3795275
+869,Time Night,1991,Michael Mann,Romance|Musical|Documentary,Romance,60.8,3.25,0.35,tt6438067
+870,Shadow,2017,Sam Raimi,Musical|Horror,Musical,103.8,3.21,0.39,tt4734657
+871,A Hero,2003,Richard Linklater,Sci-Fi,Sci-Fi,146.0,3.35,0.9,tt5921657
+872,The Door,1978,Stanley Kubrick,War|Film-Noir|Crime,War,4.9,3.23,0.35,tt5044694
+873,A Sky Hero,1975,Quentin Tarantino,Action|Romance,Action,5.6,3.4,1.07,tt937217
+874,Hidden Light,2024,Ang Lee,Animation|Fantasy,Animation,44.2,3.31,0.77,tt7348609
+875,My Light Gate,2005,Jordan Peele,Mystery|Romance|Western|Sci-Fi,Mystery,33.6,3.29,0.44,tt5167099
+876,First Queen Wind,1977,Greta Gerwig,Romance|Documentary,Romance,4.9,3.29,0.34,tt9607062
+877,Wall,2008,Jean-Luc Godard,War,War,116.1,3.2,0.33,tt6098844
+878,Final Wall Forest,2019,Steven Spielberg,Action|Romance|Animation|Mystery,Action,43.7,3.35,0.98,tt4170918
+879,Hidden Life,1997,Quentin Tarantino,Mystery|Comedy|Western,Mystery,55.3,3.29,0.56,tt8790736
+880,A Mind Matrix,1973,Michael Haneke,Film-Noir|Thriller|Horror,Film-Noir,13.0,3.23,0.29,tt9908253
+881,Mission,1986,Sam Raimi,Thriller,Thriller,15.2,3.33,0.91,tt2696701
+882,Dark Quest,1960,George Lucas,Documentary|Children|Animation,Documentary,0.5,3.27,0.59,tt2130620
+883,Old Sky Night,2024,François Truffaut,Children|Film-Noir,Children,107.1,3.2,0.59,tt4041435
+884,Castle Code,2016,Richard Linklater,Comedy,Comedy,162.7,3.45,0.62,tt4137972
+885,Running Chronicles,2020,John Carpenter,Children|Thriller,Children,98.2,3.3,0.47,tt6572998
+886,Love,2014,Paul Thomas Anderson,Sci-Fi,Sci-Fi,38.8,3.35,0.62,tt9839812
+887,Rising Matrix,2016,Christopher Nolan,Musical|Comedy|Sci-Fi|Thriller,Musical,183.5,3.33,0.5,tt2756077
+888,Searching Window Journey,2009,Tim Burton,Comedy,Comedy,94.4,3.45,1.1,tt5792359
+889,Searching Revelation Revelation,1998,Federico Fellini,Thriller,Thriller,33.2,3.33,0.63,tt3126182
+890,Leaving Window,1993,Wes Anderson,Musical|Mystery|Animation,Musical,8.4,3.26,0.7,tt2770591
+891,Falling Love Protocol,2020,Pedro Almodóvar,Drama|Children|Crime,Drama,184.8,3.35,0.62,tt7147372
+892,Dream,1974,Christopher Nolan,Animation|Sci-Fi|Musical|Film-Noir,Animation,9.7,3.24,0.26,tt3020363
+893,Flying Bridge Signal,1985,Greta Gerwig,Sci-Fi|Film-Noir,Sci-Fi,21.9,3.24,0.59,tt7382368
+894,Awakening,1971,Tony Scott,Children,Children,3.5,3.27,0.72,tt187850
+895,Final Queen,1969,Michael Haneke,War|Thriller,War,3.3,3.26,0.37,tt8047918
+896,Hidden Code,1977,David Fincher,Mystery|Animation,Mystery,8.8,3.3,0.38,tt8777962
+897,Our Door Legend,2002,Steven Spielberg,Film-Noir|Fantasy,Film-Noir,103.7,3.21,0.36,tt2748501
+898,Heart,1990,Sam Raimi,War|Film-Noir|Mystery|Western,War,9.2,3.19,0.45,tt1960164
+899,Leaving Ice,1964,Michael Haneke,Documentary|Horror,Documentary,13.4,3.23,0.25,tt3526466
+900,Running Sun,1967,Jordan Peele,Adventure|Musical,Adventure,14.7,3.29,0.83,tt1452134
+901,Gate,1994,Christopher Nolan,Thriller,Thriller,43.1,3.33,0.75,tt7339629
+902,Standing Storm Dream,1963,Greta Gerwig,Mystery|Action|Thriller,Mystery,1.3,3.34,0.86,tt2201134
+903,Final King Bridge,1975,Richard Linklater,Musical|Western|Documentary|Crime|Thriller,Musical,13.8,3.24,0.35,tt1643349
+904,Old Forest,1965,Martin Scorsese,Drama|Adventure|Animation|Action,Drama,2.3,3.39,0.54,tt833490
+905,Forgotten Matrix,1997,Wes Anderson,Thriller|Children|Animation,Thriller,10.7,3.31,0.89,tt3553773
+906,Running Resurrection Storm,2016,Lars von Trier,Western|Film-Noir|Drama|Fantasy,Western,224.3,3.25,0.41,tt9183506
+907,A Moon,2022,Damien Chazelle,Comedy,Comedy,211.9,3.45,0.92,tt5216030
+908,Sky Quest,1978,Christopher Nolan,Sci-Fi|Western|Children|Action|Drama,Sci-Fi,12.6,3.33,0.5,tt9969032
+909,Waiting Mind Code,2009,George Lucas,Mystery,Mystery,102.3,3.27,0.3,tt3551578
+910,Falling River,1999,Christopher Nolan,Musical|Action|Horror,Musical,74.2,3.28,0.8,tt3733007
+911,Sun,2015,Jean-Luc Godard,Adventure|Children|Mystery,Adventure,238.6,3.32,0.91,tt4922081
+912,Castle,1993,Alfonso Cuarón,Sci-Fi|Drama|Comedy|Western|Action,Sci-Fi,26.1,3.36,0.85,tt4703547
+913,Old Experiment,2003,Michael Mann,Fantasy|Musical,Fantasy,74.5,3.24,0.36,tt307016
+914,Shattered Algorithm Ice,1982,François Truffaut,Sci-Fi|Action,Sci-Fi,40.0,3.39,1.14,tt8156551
+915,King Dream,1970,Damien Chazelle,Western|Horror|Animation|Drama,Western,3.1,3.29,0.73,tt4732933
+916,Eternal Life City,1978,Richard Linklater,Drama|Children|Adventure,Drama,3.2,3.37,0.74,tt7487157
+917,A King,1967,Alex Garland,Action|Musical|Adventure|Film-Noir|Children,Action,5.6,3.28,0.32,tt7545941
+918,My Fire Queen,2007,Ingmar Bergman,Romance,Romance,220.2,3.38,0.48,tt5578441
+919,Star Forest,2007,John Carpenter,Film-Noir|Action|Crime|Thriller,Film-Noir,20.7,3.31,0.88,tt528411
+920,New Awakening Journey,2004,Chloé Zhao,Adventure|Comedy,Adventure,101.5,3.42,1.27,tt1416088
+921,Storm,2013,John Woo,War|Adventure|Thriller,War,168.2,3.31,0.63,tt5417360
+922,Waiting Queen Fire,2002,Jordan Peele,Musical|Drama|Sci-Fi,Musical,85.6,3.32,0.93,tt4144088
+923,Finding Forest Moon,2024,David Fincher,Thriller|Drama|Sci-Fi|Mystery,Thriller,110.5,3.34,0.74,tt2201870
+924,Fire,2012,Tony Scott,Fantasy|Film-Noir|Horror,Fantasy,85.3,3.23,0.26,tt7163586
+925,Last Queen Experiment,1985,Bong Joon-ho,Action|Crime|Children|Documentary,Action,24.8,3.31,0.66,tt7982947
+926,Life,2015,Steven Spielberg,Animation|Comedy|Mystery,Animation,227.0,3.35,0.6,tt6849767
+927,Fire,1975,Michael Haneke,Horror|Children|Adventure|Thriller,Horror,11.2,3.31,0.53,tt7631214
+928,Signal,2015,Barry Jenkins,Comedy|Crime|Animation,Comedy,46.5,3.38,0.38,tt6305454
+929,Wall Bridge,1982,Tim Burton,Fantasy|Children|Drama,Fantasy,27.3,3.33,0.56,tt9564553
+930,Infinite Hero,2014,Barry Jenkins,Horror|Crime,Horror,238.8,3.3,0.33,tt3634635
+931,Great Queen,2000,James Cameron,Crime|Children,Crime,79.1,3.31,0.62,tt3851945
+932,Light,1993,John McTiernan,Drama|Fantasy|Comedy,Drama,12.2,3.39,0.82,tt8634539
+933,Night,1965,John Woo,Documentary|Action|Thriller,Documentary,12.6,3.32,0.33,tt3508139
+934,Shattered River,1976,Stanley Kubrick,Children|Western,Children,6.9,3.21,0.4,tt4513356
+935,Last Shadow,1974,Andrei Tarkovsky,Drama|Animation|Horror|War,Drama,7.9,3.3,0.47,tt8704096
+936,Heart,2000,Christopher Nolan,War|Horror,War,55.7,3.23,0.48,tt697875
+937,Signal Life,2008,Taika Waititi,Fantasy|Thriller|Comedy,Fantasy,126.3,3.36,0.49,tt8433686
+938,New Signal,1987,Martin Scorsese,Thriller|Documentary,Thriller,58.2,3.26,0.28,tt4513646
+939,Signal,2004,John Carpenter,Crime|Film-Noir|Drama,Crime,220.0,3.3,0.7,tt8324559
+940,Mountain,2021,Barry Jenkins,Children,Children,241.1,3.27,0.77,tt4919613
+941,Ultimate Wind River,1974,Bong Joon-ho,Horror|Children,Horror,5.5,3.26,0.47,tt2248454
+942,Gate,2022,John McTiernan,Drama|Action,Drama,79.8,3.42,0.86,tt6961979
+943,Walking Wind Wind,2012,Federico Fellini,Romance|Mystery|Fantasy|Sci-Fi,Romance,23.1,3.33,0.64,tt3773341
+944,Waiting Day Forest,1988,Michael Mann,Western|Documentary|Children|Film-Noir,Western,50.8,3.19,0.24,tt9155792
+945,Running Night,1971,Michael Haneke,Western|Animation|Adventure|Fantasy,Western,3.6,3.29,0.61,tt2733903
+946,Mountain,1989,Barry Jenkins,Musical|Horror|Romance|Children,Musical,46.5,3.27,0.4,tt328856
+947,The Project,1973,Tim Burton,Thriller|Adventure,Thriller,2.8,3.36,0.58,tt3958847
+948,Chronicles Shadow,1975,Hayao Miyazaki,Comedy|Fantasy|Animation,Comedy,1.6,3.36,0.72,tt7068920
+949,Running Castle,1979,James Cameron,Mystery|Documentary|Film-Noir,Mystery,11.9,3.2,0.37,tt493122
+950,Ultimate Road Matrix,2020,Hayao Miyazaki,Animation|Drama,Animation,242.1,3.38,0.8,tt8209259
+951,Flying Castle,2008,Steven Spielberg,Mystery|Musical|Children|Drama|Thriller,Mystery,148.7,3.29,0.31,tt3994252
+952,Eternal Queen Rain,2002,Paul Thomas Anderson,Animation|Children|Crime|War,Animation,217.6,3.29,0.57,tt4293784
+953,Secret Code,1989,Quentin Tarantino,Fantasy|Romance|Film-Noir,Fantasy,60.5,3.27,0.71,tt712531
+954,Shattered Legend Story,1994,Chloé Zhao,Thriller|Western|Horror,Thriller,77.0,3.24,0.36,tt7840538
+955,Window,1970,James Cameron,Animation|Mystery,Animation,2.3,3.3,0.31,tt8823129
+956,World War,1964,Jean-Luc Godard,War|Thriller,War,2.5,3.26,0.72,tt7115348
+957,Dark War Light,1994,Sam Raimi,Musical|Crime,Musical,15.6,3.26,0.54,tt3530300
+958,Journey Legend,1992,John Carpenter,Horror|Comedy,Horror,17.3,3.35,0.85,tt8050226
+959,Final City Heart,1960,Lars von Trier,Documentary|Children|Sci-Fi,Documentary,5.3,3.27,0.31,tt7963382
+960,My Moon,1988,Andrei Tarkovsky,Documentary|Fantasy|Film-Noir,Documentary,66.6,3.21,0.57,tt9905752
+961,Star,2011,Alex Garland,Documentary|Animation|Comedy,Documentary,34.7,3.33,0.47,tt3091801
+962,Our Life,2009,Michael Haneke,Fantasy|Thriller|Documentary,Fantasy,50.3,3.27,0.71,tt3731318
+963,Standing Code World,2020,Martin Scorsese,Adventure|Comedy,Adventure,132.8,3.42,0.8,tt8013629
+964,Infinite Project King,2010,Hayao Miyazaki,Thriller|Musical|Film-Noir,Thriller,211.3,3.21,0.34,tt1411972
+965,Sky,1995,Paul Thomas Anderson,Western|Sci-Fi|Thriller|Musical,Western,64.2,3.25,0.59,tt9460094
+966,Matrix Night,2006,Stanley Kubrick,Musical|Romance|Documentary,Musical,158.1,3.25,0.69,tt3304180
+967,First Mission,1985,François Truffaut,Documentary|Action,Documentary,49.0,3.31,0.52,tt6288568
+968,Window,1994,Christopher Nolan,Thriller|Mystery|Adventure,Thriller,79.7,3.33,0.8,tt4699873
+969,Queen,2020,John McTiernan,Thriller|Crime|Western,Thriller,190.0,3.27,0.63,tt9253436
+970,Day Code,1979,Bong Joon-ho,Comedy|Animation|Romance|Thriller,Comedy,12.8,3.37,0.41,tt1145647
+971,Searching Castle Road,1962,Michael Haneke,Horror|Crime|Musical|Fantasy,Horror,0.7,3.27,0.63,tt7085675
+972,Algorithm Road,2024,Paul Thomas Anderson,Animation|Crime|Sci-Fi,Animation,20.7,3.34,0.76,tt8580309
+973,Rising Mission,1960,Lars von Trier,Musical|Children,Musical,5.5,3.23,0.48,tt1544438
+974,Ultimate Mind Mind,1983,Ridley Scott,Action|Crime,Action,64.2,3.39,0.56,tt6383563
+975,Finding Quest,1999,Greta Gerwig,Comedy|Film-Noir|Adventure,Comedy,33.4,3.33,0.51,tt4780229
+976,Lost Forest Road,1994,Greta Gerwig,Film-Noir|Fantasy,Film-Noir,57.3,3.21,0.32,tt8318917
+977,Hidden Moon,2017,Terrence Malick,Crime|Adventure|Mystery,Crime,47.4,3.34,0.73,tt7378852
+978,Standing Protocol,1986,Michael Haneke,War|Fantasy|Animation,War,43.5,3.27,0.39,tt3761709
+979,A War,1983,John Carpenter,Horror,Horror,32.9,3.25,0.44,tt9971559
+980,Wind,2005,Martin Scorsese,Thriller|Horror,Thriller,90.8,3.29,0.81,tt3239210
+981,Rain Castle,1983,Steven Spielberg,Sci-Fi|Romance,Sci-Fi,59.8,3.36,0.71,tt4186740
+982,Hidden Legend Protocol,2011,Lars von Trier,Drama,Drama,193.2,3.42,1.19,tt8605390
+983,Final Experiment Queen,2011,Tony Scott,War,War,49.9,3.2,0.32,tt8892694
+984,Shattered Project Algorithm,2002,Quentin Tarantino,Film-Noir|Comedy|Musical|Drama|Documentary,Film-Noir,49.7,3.27,0.28,tt2574488
+985,First Rain City,1990,Chloé Zhao,Drama|Comedy,Drama,56.4,3.44,1.18,tt6379004
+986,First Moon King,2010,Chloé Zhao,Mystery|Sci-Fi|Drama|Western,Mystery,230.1,3.3,0.53,tt5441139
+987,Life Wind,1996,Jean-Luc Godard,Western|Animation|Musical,Western,41.6,3.22,0.54,tt9938645
+988,Finding Legend Fire,2007,Akira Kurosawa,Action|Mystery,Action,229.5,3.35,0.8,tt2416596
+989,A Sky Mind,2003,Hayao Miyazaki,Romance|Comedy|Film-Noir,Romance,84.7,3.32,0.74,tt8164003
+990,Final City Protocol,1973,Stanley Kubrick,Musical|Children|Mystery|Thriller,Musical,12.2,3.26,0.35,tt2259890
+991,Secret Protocol Door,2011,Jean-Luc Godard,Film-Noir|Romance|Fantasy,Film-Noir,188.1,3.27,0.33,tt7654276
+992,Walking Gate,2006,Denis Villeneuve,Romance|Mystery|Animation,Romance,46.1,3.33,0.54,tt4425779
+993,Waiting Code,2018,Jean-Luc Godard,Film-Noir,Film-Noir,19.6,3.12,0.34,tt7821725
+994,Finding Legend,1992,Jean-Luc Godard,Film-Noir|Action,Film-Noir,45.7,3.27,0.37,tt6087542
+995,Ultimate Wind Day,1974,Andrei Tarkovsky,Western|Mystery|Drama,Western,3.0,3.28,0.59,tt2214845
+996,Signal,1995,Andrei Tarkovsky,Drama|War|Sci-Fi|Action|Adventure,Drama,29.5,3.36,0.39,tt1796557
+997,Running Mind Signal,1998,Jean-Luc Godard,Crime|Fantasy,Crime,59.1,3.33,0.81,tt1430152
+998,River,1984,Michael Mann,Film-Noir|War,Film-Noir,45.4,3.16,0.42,tt919251
+999,Eternal Sky,2015,Damien Chazelle,Crime|Fantasy|Adventure,Crime,155.1,3.35,0.99,tt4880038
+1000,Final Sky Forest,1976,Damien Chazelle,Horror|Children,Horror,3.7,3.26,0.27,tt5546032
+1001,Forgotten Light,2018,Tony Scott,Horror|Mystery,Horror,124.1,3.26,0.56,tt5853758
+1002,Hidden Resurrection Wall,2023,Chloé Zhao,Crime|Mystery|Fantasy,Crime,106.7,3.31,0.72,tt9685046
+1003,Signal,2004,Ridley Scott,War|Musical,War,83.0,3.19,0.47,tt7674899
+1004,Night Hero,1981,Richard Linklater,Romance|Western,Romance,79.7,3.26,0.27,tt4862844
+1005,Eternal Fire Castle,1976,Hayao Miyazaki,Children|Western|Mystery,Children,3.7,3.23,0.7,tt9675512
+1006,Searching World,2011,Ang Lee,Documentary|Romance,Documentary,226.1,3.29,0.45,tt6193060
+1007,Algorithm,2000,Tim Burton,Mystery|Drama|Western,Mystery,128.8,3.28,0.55,tt7640619
+1008,Searching City Story,2002,Stanley Kubrick,Children|Mystery|Romance,Children,243.8,3.31,0.56,tt587227
+1009,Life,2024,Ridley Scott,Romance|Action|Horror,Romance,156.4,3.35,0.47,tt8017395
+1010,Star Legend,2009,Ang Lee,Documentary|Crime|Sci-Fi,Documentary,98.6,3.3,0.82,tt3039552
+1011,Flying Road Light,1968,Steven Spielberg,Sci-Fi|Western,Sci-Fi,4.1,3.25,0.55,tt4158134
+1012,Wall,1974,John McTiernan,Crime|Drama|Sci-Fi|Musical,Crime,14.5,3.33,0.33,tt642282
+1013,Forest,2020,Hayao Miyazaki,Romance,Romance,239.8,3.38,1.04,tt9115093
+1014,Walking Legend,1963,François Truffaut,Adventure|Film-Noir,Adventure,12.3,3.26,0.7,tt769519
+1015,Flying Window,2016,Jean-Luc Godard,Children|Comedy|Fantasy,Children,191.9,3.34,0.74,tt1975419
+1016,Star,2003,Paul Thomas Anderson,Thriller|Documentary|Fantasy|Adventure,Thriller,89.2,3.31,0.73,tt7788025
+1017,Door,1993,Michael Haneke,Sci-Fi|Horror,Sci-Fi,64.1,3.3,0.72,tt9633337
+1018,A Project Garden,1996,Steven Spielberg,Musical|Western,Musical,58.5,3.16,0.26,tt2755874
+1019,Dark Gate,1997,Paul Thomas Anderson,Comedy|Western|Film-Noir,Comedy,69.4,3.24,0.37,tt3923830
+1020,New Hero Hero,1961,Alex Garland,War|Western,War,6.4,3.17,0.39,tt2959007
+1021,Matrix Window,2000,Sam Raimi,Thriller|Crime,Thriller,219.0,3.34,0.66,tt8220146
+1022,Story,1968,Michael Haneke,Documentary|Drama,Documentary,2.7,3.31,0.69,tt2106411
+1023,Moon,1961,Sam Raimi,Documentary|Musical|Adventure|Western,Documentary,9.6,3.23,0.67,tt8613036
+1024,Broken Castle,1970,Quentin Tarantino,War|Drama,War,4.0,3.31,0.81,tt3164939
+1025,Matrix,1989,Stanley Kubrick,Fantasy|Western,Fantasy,11.9,3.23,0.31,tt1168187
+1026,Life,1967,Chloé Zhao,Thriller|Sci-Fi,Thriller,1.9,3.34,0.93,tt957027
+1027,Rising Heart War,2016,Ridley Scott,Children|Documentary,Children,153.6,3.24,0.38,tt261102
+1028,Searching War,2016,Greta Gerwig,Sci-Fi|Action|Fantasy,Sci-Fi,191.1,3.36,0.79,tt8364542
+1029,Sun,1996,Lars von Trier,Western|Drama,Western,30.6,3.29,0.68,tt8539984
+1030,Ultimate War,1983,George Lucas,War,War,40.3,3.2,0.27,tt1199905
+1031,Protocol Bridge,2003,Terrence Malick,Crime|Documentary|Children,Crime,193.1,3.27,0.39,tt8518465
+1032,Walking Garden Protocol,1998,Richard Linklater,Comedy|Horror,Comedy,16.7,3.35,0.89,tt2981944
+1033,Code,2001,Sam Raimi,Romance|Fantasy|Drama|Sci-Fi|Comedy,Romance,123.3,3.38,1.03,tt5193866
+1034,Dark Sun,2000,François Truffaut,Mystery|Romance,Mystery,11.4,3.33,0.94,tt1027904
+1035,Moon,1977,Stanley Kubrick,Action|Documentary|War,Action,10.1,3.27,0.42,tt6365873
+1036,Final Revelation King,1985,Chloé Zhao,Sci-Fi|Fantasy|Children,Sci-Fi,10.6,3.31,0.41,tt8147740
+1037,Hero,1965,Hayao Miyazaki,Thriller|Drama|Fantasy,Thriller,14.8,3.35,0.76,tt1095171
+1038,Rising Sun Star,2016,Barry Jenkins,Comedy,Comedy,221.4,3.45,0.52,tt7042032
+1039,Time,1985,Ang Lee,Drama,Drama,29.6,3.42,0.89,tt4474141
+1040,Waiting Light,1977,David Fincher,Horror|Musical|Sci-Fi|War,Horror,13.3,3.24,0.33,tt7957213
+1041,Hidden Sun Journey,1993,Alex Garland,Action|Comedy|Children,Action,53.2,3.38,0.71,tt8259725
+1042,Garden Window,2007,Steven Spielberg,Adventure|War|Horror,Adventure,199.6,3.28,0.56,tt9743803
+1043,My Mission Mind,1974,John Woo,War|Animation,War,8.8,3.26,0.51,tt3302560
+1044,Experiment,1995,Stanley Kubrick,Comedy|Horror,Comedy,10.5,3.35,0.8,tt5801061
+1045,Walking Chronicles,2015,Steven Spielberg,Film-Noir|Action,Film-Noir,159.7,3.27,0.49,tt243242
+1046,Final Time Storm,2001,John Woo,Documentary|Musical,Documentary,224.4,3.19,0.46,tt9778039
+1047,Walking Time City,1972,Steven Spielberg,Adventure|Comedy|Musical,Adventure,14.3,3.34,0.57,tt5390464
+1048,Algorithm Rain,1980,Jean-Luc Godard,Drama|Documentary|Musical|Action|Animation,Drama,70.8,3.31,0.9,tt2165444
+1049,Ocean Mission,1986,Hayao Miyazaki,Sci-Fi,Sci-Fi,34.9,3.35,0.49,tt6483812
+1050,Our Mind,2024,Tony Scott,Children|Crime|Documentary,Children,38.9,3.27,0.54,tt6112792
+1051,Wind,1986,Ridley Scott,Musical|Thriller|Fantasy,Musical,43.2,3.27,0.77,tt370875
+1052,Standing Forest Love,2005,Akira Kurosawa,Animation|Romance|Film-Noir|Children,Animation,249.9,3.27,0.32,tt6637849
+1053,Night,1995,Pedro Almodóvar,Drama,Drama,18.3,3.42,0.43,tt8801033
+1054,Flying Gate,1967,John McTiernan,Film-Noir|Musical|Romance|Thriller,Film-Noir,2.8,3.25,0.34,tt8800658
+1055,Mission,1983,Akira Kurosawa,Children|Crime|Action|Drama,Children,20.3,3.37,0.67,tt6360990
+1056,Ice,1963,Steven Spielberg,Thriller|Adventure,Thriller,11.2,3.36,0.47,tt6939304
+1057,Secret Project,1981,Alfonso Cuarón,Musical,Musical,72.3,3.17,0.21,tt1212761
+1058,Eternal Wall,2016,Wes Anderson,Action|Film-Noir|Thriller|Drama,Action,225.9,3.33,0.49,tt5516968
+1059,Star,1972,John Carpenter,Documentary|Comedy,Documentary,3.7,3.33,0.41,tt2492356
+1060,My Mission Mountain,1996,Richard Linklater,Drama,Drama,23.8,3.42,1.05,tt5151756
+1061,Ultimate Algorithm,1994,Wes Anderson,Musical|Comedy,Musical,48.5,3.31,0.9,tt674205
+1062,Awakening Dream,1985,Bong Joon-ho,Adventure,Adventure,67.7,3.4,0.59,tt6756588
+1063,Shattered Gate Moon,1984,Terrence Malick,Mystery|Sci-Fi|Documentary|Drama,Mystery,51.6,3.31,0.65,tt2076676
+1064,Matrix,2003,Michael Haneke,Crime|Fantasy|Horror|Mystery|Romance,Crime,127.0,3.31,0.65,tt1719058
+1065,Sun,1993,David Fincher,Romance|Action|Comedy,Romance,12.1,3.42,1.23,tt1964568
+1066,Flying Light Moon,1999,François Truffaut,Animation|War,Animation,18.7,3.26,0.69,tt8671557
+1067,Waiting Protocol Night,1985,Andrei Tarkovsky,Comedy|War|Adventure,Comedy,65.0,3.35,0.6,tt3965865
+1068,Garden World,1972,Alfonso Cuarón,Drama|Comedy|Romance,Drama,12.9,3.42,0.65,tt6825530
+1069,Finding Garden,2020,Stanley Kubrick,Film-Noir|Action,Film-Noir,28.0,3.27,0.66,tt5327870
+1070,Running Code,1968,Quentin Tarantino,Comedy|Western|Thriller,Comedy,12.4,3.31,0.78,tt4167855
+1071,First Matrix Hero,1984,Jordan Peele,Animation|Drama|Fantasy|Western,Animation,71.9,3.3,0.37,tt9930269
+1072,Time Time,1995,Pedro Almodóvar,Children,Children,44.0,3.27,0.56,tt8003903
+1073,Ultimate Rain,2018,Paul Thomas Anderson,Horror,Horror,220.1,3.25,0.72,tt787389
+1074,Finding Ice Wall,2014,Tony Scott,Thriller|Film-Noir,Thriller,63.9,3.23,0.27,tt6182569
+1075,Searching Algorithm Chronicles,2015,Ingmar Bergman,Children,Children,217.6,3.27,0.43,tt4728257
+1076,Signal,2013,Alex Garland,Animation|Action|Children|Musical|Mystery,Animation,126.5,3.29,0.64,tt3814276
+1077,Falling Shadow Experiment,2022,Ang Lee,Mystery|War|Western,Mystery,20.1,3.21,0.25,tt1753843
+1078,Our Project Hero,2013,Federico Fellini,Adventure|Musical|Sci-Fi,Adventure,214.5,3.31,0.66,tt8870547
+1079,Secret Resurrection,2015,Steven Spielberg,Crime|Action,Crime,161.3,3.39,0.64,tt5003591
+1080,Awakening Wall,1992,Andrei Tarkovsky,Musical|Western|Drama|Comedy,Musical,38.5,3.3,0.33,tt7787397
+1081,Signal Revelation,1980,Chloé Zhao,Western|Horror|Mystery,Western,61.5,3.23,0.58,tt2986654
+1082,Mind Code,1989,Pedro Almodóvar,Children|Animation|Mystery|Crime,Children,51.6,3.31,0.7,tt6520579
+1083,Searching Journey Sun,2016,Akira Kurosawa,Crime|Horror|Action,Crime,36.8,3.34,0.74,tt8591272
+1084,King King,1982,Federico Fellini,Animation|Documentary|Western,Animation,11.8,3.23,0.49,tt6888683
+1085,Time,2005,Federico Fellini,Mystery,Mystery,34.9,3.27,0.8,tt5031029
+1086,Mind Storm,2016,Christopher Nolan,Comedy|Fantasy,Comedy,16.3,3.38,0.54,tt3773793
+1087,Old Bridge,1987,Paul Thomas Anderson,Drama,Drama,77.3,3.42,1.15,tt8207980
+1088,Forest,1984,Ingmar Bergman,War|Mystery,War,52.0,3.24,0.66,tt6594523
+1089,Journey,2006,Alex Garland,Musical|Drama,Musical,86.8,3.3,0.51,tt2356414
+1090,Waiting Chronicles Castle,1976,James Cameron,War|Thriller|Horror|Adventure|Mystery,War,12.5,3.29,0.42,tt5944222
+1091,Matrix,1988,Stanley Kubrick,Adventure|Sci-Fi,Adventure,51.4,3.38,0.75,tt7417957
+1092,First Night,1967,Andrei Tarkovsky,Comedy|Animation,Comedy,10.4,3.39,0.44,tt4732027
+1093,Finding Quest Legend,2022,Jean-Luc Godard,Comedy|Mystery|Documentary,Comedy,168.8,3.31,0.5,tt5211364
+1094,Shattered Awakening,2012,Paul Thomas Anderson,Horror|Action|Adventure,Horror,180.9,3.36,0.62,tt2107953
+1095,Heart,2012,Alfonso Cuarón,Drama|Crime|War,Drama,17.1,3.33,0.93,tt2104878
+1096,Our Mountain,2009,Ingmar Bergman,Thriller|Comedy,Thriller,213.3,3.39,0.53,tt5320992
+1097,Flying River,2023,Ridley Scott,Mystery|Documentary,Mystery,64.4,3.24,0.71,tt1468490
+1098,Walking Love,1962,John McTiernan,Western,Western,1.4,3.15,0.26,tt2927180
+1099,Infinite Story Ocean,1999,Steven Spielberg,Musical|Animation|Crime|Children,Musical,52.7,3.28,0.56,tt9079400
+1100,Hidden Love,1979,John McTiernan,Crime|Sci-Fi,Crime,10.7,3.35,0.97,tt3077821
+1101,Waiting Resurrection Code,1964,John Woo,Children|Film-Noir|War|Adventure,Children,5.6,3.25,0.34,tt8798799
+1102,Our Door Time,2003,Stanley Kubrick,Western|Mystery|Sci-Fi|Adventure,Western,170.5,3.29,0.33,tt4230922
+1103,Old Resurrection Revelation,2011,Christopher Nolan,Thriller|Children,Thriller,213.5,3.3,0.35,tt5477987
+1104,Queen,2010,John Woo,Film-Noir|Horror|Comedy,Film-Noir,117.5,3.27,0.38,tt7252449
+1105,Secret Mind Door,1973,Pedro Almodóvar,Mystery|Film-Noir|Thriller,Mystery,14.9,3.24,0.61,tt1024685
+1106,A Road,1999,Tony Scott,Western|Crime|Horror,Western,60.4,3.25,0.52,tt892011
+1107,Ocean Castle,1966,Jean-Luc Godard,War|Crime|Musical,War,10.4,3.24,0.26,tt3698598
+1108,First Storm,1969,Chloé Zhao,Action|Adventure,Action,13.9,3.41,0.58,tt2051710
+1109,Story,2002,Bong Joon-ho,Drama|Musical|Mystery|Action|Animation,Drama,44.0,3.33,0.49,tt4431630
+1110,River,1999,Chloé Zhao,Fantasy|Romance|Action|Documentary,Fantasy,66.8,3.33,0.57,tt3279223
+1111,Door Story,2010,Christopher Nolan,Sci-Fi|Comedy|Drama,Sci-Fi,26.9,3.41,0.5,tt2766299
+1112,Door Castle,2001,Alfonso Cuarón,Fantasy|Mystery|Film-Noir|Western,Fantasy,78.7,3.21,0.58,tt4487228
+1113,Our Mountain,1985,Ridley Scott,Thriller|Documentary|Comedy,Thriller,43.9,3.33,0.35,tt8133263
+1114,Old Day,1983,Ridley Scott,Animation|Drama|Romance,Animation,51.1,3.38,0.7,tt2495093
+1115,Walking Day,2024,Greta Gerwig,Horror|Adventure|Action,Horror,237.7,3.36,0.6,tt4307762
+1116,Moon,1967,Federico Fellini,Film-Noir|War,Film-Noir,1.4,3.16,0.22,tt3360468
+1117,Running Bridge Bridge,1968,Jordan Peele,Film-Noir|Crime|Comedy,Film-Noir,8.4,3.31,0.5,tt1968408
+1118,Forest,1962,Richard Linklater,Horror|Musical|Adventure,Horror,2.6,3.27,0.33,tt4020197
+1119,The Queen Ocean,1975,Taika Waititi,Adventure|Animation|Action,Adventure,9.9,3.38,1.08,tt9688042
+1120,Light,2009,François Truffaut,Drama|Thriller|Fantasy|Crime,Drama,245.2,3.35,0.8,tt8138452
+1121,Time,2006,Taika Waititi,Crime,Crime,241.1,3.35,0.62,tt4415283
+1122,Star,2015,Lars von Trier,Sci-Fi,Sci-Fi,108.5,3.35,0.97,tt3908186
+1123,Life,2005,Chloé Zhao,Romance|Western|Sci-Fi|Musical,Romance,118.6,3.26,0.76,tt7876527
+1124,Lost Algorithm Quest,1986,Jordan Peele,Documentary|Western,Documentary,76.1,3.17,0.43,tt6197090
+1125,King,2012,Akira Kurosawa,Documentary|Mystery|Comedy,Documentary,122.9,3.31,0.64,tt7688667
+1126,Waiting Experiment,2012,Quentin Tarantino,Horror|Crime,Horror,168.3,3.3,0.86,tt7344130
+1127,Ultimate Night,2009,Michael Mann,Fantasy|Comedy|Mystery,Fantasy,148.0,3.34,0.89,tt2628045
+1128,Ultimate Fire,1976,George Lucas,War|Adventure,War,10.3,3.3,0.77,tt1538647
+1129,Leaving Dream Mind,2000,Andrei Tarkovsky,Comedy|Documentary,Comedy,83.8,3.33,0.37,tt5393212
+1130,Waiting Bridge Journey,1982,Barry Jenkins,Western|Crime,Western,72.6,3.25,0.33,tt7065663
+1131,Leaving Code King,2020,Damien Chazelle,Drama|Children|Comedy,Drama,228.2,3.38,0.46,tt760659
+1132,Secret Gate World,1962,Tony Scott,Musical|Sci-Fi|Crime,Musical,7.0,3.29,0.3,tt8350481
+1133,Queen Sun,1970,Akira Kurosawa,Comedy,Comedy,9.5,3.45,1.06,tt2607958
+1134,Leaving Revelation,1985,Terrence Malick,Animation|Musical,Animation,50.2,3.25,0.65,tt367689
+1135,Hero,1981,Akira Kurosawa,Documentary|War|Fantasy|Thriller,Documentary,72.8,3.26,0.27,tt5444676
+1136,Dream,1999,Alex Garland,Romance|Horror,Romance,8.0,3.31,0.78,tt7785433
+1137,Sun,1976,Richard Linklater,Action,Action,4.9,3.42,0.59,tt7987321
+1138,A Chronicles,2008,Michael Haneke,War|Romance,War,107.7,3.29,0.48,tt5908928
+1139,King Light,1994,Ridley Scott,Animation|Horror|Children|Action,Animation,65.8,3.32,0.83,tt1895994
+1140,First Star Queen,1990,Ridley Scott,Action|Western|Horror|Romance,Action,73.2,3.3,0.34,tt9877005
+1141,Wall,2002,James Cameron,Adventure|Comedy|Documentary,Adventure,230.3,3.35,1.0,tt3213428
+1142,My Story Protocol,1989,Chloé Zhao,Animation,Animation,34.0,3.33,0.73,tt3331939
+1143,New Journey,1983,John Carpenter,Adventure|Sci-Fi,Adventure,18.9,3.38,0.38,tt3050288
+1144,Ice Castle,1984,Denis Villeneuve,Animation|Documentary|Crime,Animation,68.6,3.29,0.73,tt3920432
+1145,Rising Hero Forest,2024,Terrence Malick,Romance|Fantasy,Romance,207.9,3.34,0.83,tt9001166
+1146,Finding Protocol Project,1980,David Fincher,Thriller,Thriller,30.8,3.33,0.8,tt7315793
+1147,Walking Journey Mission,1971,Pedro Almodóvar,Musical|Animation|Fantasy,Musical,11.0,3.27,0.44,tt6108131
+1148,Gate Rain,2022,Pedro Almodóvar,Documentary|Drama|Crime,Documentary,20.2,3.33,0.55,tt7900479
+1149,Wind,2011,Stanley Kubrick,Sci-Fi|Western|Comedy|Animation,Sci-Fi,187.1,3.32,0.56,tt510703
+1150,Revelation Signal,1979,Federico Fellini,Romance|Crime,Romance,2.7,3.36,1.05,tt3740551
+1151,Secret Gate Sun,1985,Steven Spielberg,Crime|Film-Noir,Crime,67.2,3.24,0.64,tt4758522
+1152,Eternal Legend,2015,Jean-Luc Godard,Crime|Thriller|Adventure|Western,Crime,240.7,3.31,0.35,tt5523780
+1153,Legend Fire,2023,Chloé Zhao,Action|Film-Noir,Action,161.6,3.27,0.46,tt5311203
+1154,River,1976,Sam Raimi,Musical|Comedy,Musical,5.9,3.31,0.92,tt1159061
+1155,Hidden Forest Wind,1989,Pedro Almodóvar,Thriller|Fantasy|Horror,Thriller,48.3,3.29,0.48,tt3361117
+1156,Wind,1989,Tony Scott,Drama|Thriller|War,Drama,71.8,3.32,0.52,tt1703610
+1157,Last Code Garden,2022,Stanley Kubrick,Fantasy|Animation|Sci-Fi,Fantasy,103.5,3.33,0.45,tt4734040
+1158,Star,1967,John Carpenter,Action|Horror,Action,5.7,3.34,0.76,tt9526746
+1159,Great Wind Wind,1985,Greta Gerwig,Children|Film-Noir|Adventure|Musical|Western,Children,44.3,3.23,0.45,tt4264549
+1160,River,1961,Lars von Trier,Comedy|Film-Noir,Comedy,0.9,3.29,0.66,tt7170308
+1161,Ultimate Experiment,1978,François Truffaut,Western|Crime|Sci-Fi,Western,11.5,3.28,0.34,tt4689441
+1162,New Journey,1996,Alfonso Cuarón,Horror|Action|Children,Horror,8.9,3.32,0.52,tt8104435
+1163,Lost Quest Night,2015,Pedro Almodóvar,Horror|Adventure,Horror,164.5,3.33,0.54,tt9638344
+1164,Infinite Dream,1976,George Lucas,Animation,Animation,2.5,3.33,0.39,tt2841090
+1165,Fire Star,2005,Michael Haneke,Horror,Horror,190.2,3.25,0.5,tt9245451
+1166,Final Matrix,1979,Ang Lee,Documentary|Sci-Fi|Crime|Adventure,Documentary,11.6,3.33,0.89,tt3915074
+1167,Rising Protocol,1966,Taika Waititi,Adventure|Drama,Adventure,11.5,3.41,1.2,tt2409771
+1168,Lost Ocean,2010,Steven Spielberg,Film-Noir|Thriller|Action,Film-Noir,170.7,3.29,0.7,tt9327990
+1169,New Hero Storm,2022,Martin Scorsese,Animation|Musical,Animation,132.2,3.25,0.66,tt6763599
+1170,Broken Story,1996,Damien Chazelle,War|Mystery|Crime,War,67.6,3.27,0.69,tt4399635
+1171,Lost Ice Matrix,1996,François Truffaut,War,War,62.8,3.2,0.28,tt1990683
+1172,Standing Love,1986,Greta Gerwig,Film-Noir|Documentary|Western,Film-Noir,32.1,3.16,0.18,tt3955572
+1173,Finding Ice Night,1999,Martin Scorsese,Crime|Horror,Crime,20.5,3.3,0.87,tt6619151
+1174,Wall,1981,George Lucas,Film-Noir|Drama,Film-Noir,10.8,3.27,0.33,tt104542
+1175,Code Story,1995,Martin Scorsese,Mystery|Crime,Mystery,12.3,3.31,0.54,tt3300848
+1176,Mission,1969,Damien Chazelle,Action|Film-Noir,Action,11.7,3.27,0.77,tt5167560
+1177,Ultimate Awakening,1975,Terrence Malick,Action|Thriller|Crime,Action,0.7,3.37,0.43,tt4039337
+1178,Finding Hero,1994,Damien Chazelle,Thriller,Thriller,9.7,3.33,0.77,tt3715080
+1179,Falling Ocean Door,2015,Stanley Kubrick,Action|Adventure,Action,167.6,3.41,1.2,tt4811426
+1180,Quest,1994,Steven Spielberg,Documentary|Drama|Sci-Fi,Documentary,65.8,3.33,0.97,tt840262
+1181,River,2022,Taika Waititi,Adventure|Film-Noir|Musical,Adventure,31.2,3.23,0.4,tt8026818
+1182,Hidden Algorithm,1978,Pedro Almodóvar,Musical|Romance|Crime,Musical,8.9,3.3,0.52,tt5929027
+1183,Time,2023,John Woo,Romance|Animation,Romance,154.5,3.35,0.97,tt5683525
+1184,Matrix,1981,Christopher Nolan,Comedy|Horror,Comedy,45.5,3.35,0.93,tt2774757
+1185,Queen Resurrection,1986,Federico Fellini,Romance,Romance,71.1,3.38,1.12,tt9226750
+1186,Our Queen King,1981,Taika Waititi,Horror|Thriller|Children,Horror,29.4,3.28,0.76,tt6363305
+1187,Secret Garden,2010,Taika Waititi,Romance|Children|Drama,Romance,163.7,3.36,0.68,tt3259672
+1188,Revelation,1973,George Lucas,Animation,Animation,10.6,3.33,0.52,tt6913560
+1189,New Castle,1984,Steven Spielberg,Film-Noir,Film-Noir,14.1,3.12,0.17,tt1296822
+1190,Ultimate War Moon,2011,Martin Scorsese,Film-Noir|Horror|Mystery,Film-Noir,100.0,3.22,0.35,tt9993369
+1191,Signal,1965,George Lucas,Thriller|Horror|Musical|Action|Comedy,Thriller,10.7,3.33,0.88,tt6538345
+1192,Experiment Chronicles,2004,George Lucas,Mystery|Adventure|Thriller|Western|War,Mystery,124.0,3.27,0.56,tt1491916
+1193,Waiting Journey,1972,Stanley Kubrick,Horror|Drama,Horror,9.3,3.34,0.65,tt5516901
+1194,Walking Journey,1987,Richard Linklater,Action|Comedy,Action,49.5,3.44,1.03,tt573717
+1195,Bridge City,2019,Damien Chazelle,Mystery|Adventure|Fantasy,Mystery,150.6,3.33,0.78,tt8339274
+1196,Ultimate Light,1965,Barry Jenkins,Romance|Children|Comedy,Romance,14.5,3.37,0.42,tt8189070
+1197,The Ocean,1982,Hayao Miyazaki,Crime,Crime,21.8,3.35,0.96,tt9890676
+1198,Storm,1974,James Cameron,Comedy|Action,Comedy,6.9,3.44,0.76,tt7313757
+1199,Infinite Chronicles Castle,1973,Ingmar Bergman,Fantasy|Romance,Fantasy,8.6,3.34,0.62,tt1193460
+1200,Finding Algorithm Mountain,2024,Jordan Peele,Comedy|Children|Action|Animation,Comedy,30.7,3.37,0.51,tt3397008
+1201,Broken Star,2021,David Fincher,Crime|Romance|Children|Fantasy|Action,Crime,65.7,3.35,0.45,tt2334973
+1202,Mountain Dream,1961,Denis Villeneuve,Fantasy|War|Action,Fantasy,4.9,3.31,0.81,tt5460810
+1203,Gate,1984,John Carpenter,Documentary|Children,Documentary,17.9,3.24,0.5,tt9183232
+1204,Heart Life,1978,David Fincher,Animation|Crime,Animation,4.1,3.34,0.85,tt6168696
+1205,Resurrection Dream,2015,Christopher Nolan,Mystery|Action|Documentary|Horror,Mystery,184.4,3.29,0.5,tt7646867
+1206,Storm,1976,John Carpenter,War|Romance|Crime,War,4.0,3.31,0.63,tt8440515
+1207,River,2013,David Fincher,Comedy|Adventure|Musical,Comedy,76.6,3.34,0.53,tt5829127
+1208,Broken Legend Rain,2020,Tim Burton,Western|Comedy,Western,122.6,3.3,0.35,tt8315392
+1209,Castle,1968,Alex Garland,Fantasy|Film-Noir|Drama,Fantasy,5.0,3.28,0.8,tt4116713
+1210,Hidden Rain Sun,2012,Damien Chazelle,Romance|Documentary,Romance,194.4,3.29,0.8,tt2436691
+1211,Chronicles Protocol,2006,John Woo,Documentary|Sci-Fi|Crime,Documentary,38.1,3.3,0.73,tt4989906
+1212,Sky,2003,Bong Joon-ho,Thriller|Musical|Drama|Documentary,Thriller,126.2,3.28,0.43,tt9632636
+1213,Lost Time Heart,1992,Denis Villeneuve,Western|Mystery|Action|Adventure|Children,Western,65.9,3.31,0.46,tt8405654
+1214,Broken Hero,2013,Greta Gerwig,Romance|Thriller,Romance,152.9,3.35,0.68,tt6590848
+1215,Last City Project,1966,Christopher Nolan,Fantasy|Children|Western|Animation,Fantasy,11.9,3.26,0.75,tt7201189
+1216,Finding Algorithm,1961,Denis Villeneuve,Fantasy|Film-Noir,Fantasy,6.7,3.21,0.31,tt9673366
+1217,King Fire,1979,Steven Spielberg,Horror|Drama|Crime,Horror,12.2,3.34,0.91,tt3508143
+1218,The World Mission,1994,George Lucas,Drama,Drama,68.4,3.42,0.61,tt7809241
+1219,City,1995,James Cameron,Film-Noir,Film-Noir,37.6,3.12,0.34,tt6587804
+1220,Old Love,2012,François Truffaut,Mystery|Western,Mystery,15.5,3.21,0.54,tt3541489
+1221,Door,2003,Pedro Almodóvar,War,War,157.8,3.2,0.54,tt3547207
+1222,Flying Heart,2008,Alfonso Cuarón,Documentary|Western|Horror,Documentary,94.8,3.2,0.31,tt4976781
+1223,Ocean,2020,Steven Spielberg,Drama|Animation|Sci-Fi,Drama,181.1,3.37,0.38,tt9690804
+1224,Secret Night Quest,2017,Jean-Luc Godard,Fantasy,Fantasy,93.6,3.3,0.46,tt4459712
+1225,First Storm,1985,Christopher Nolan,Musical|Adventure|Drama|War|Western,Musical,73.7,3.27,0.32,tt9374848
+1226,My Garden,2017,Paul Thomas Anderson,Romance|Fantasy,Romance,219.0,3.34,0.46,tt6969672
+1227,Infinite Heart Mind,1966,Michael Mann,Crime|Film-Noir|Thriller,Crime,14.2,3.27,0.74,tt4063537
+1228,New Legend,1968,James Cameron,Crime|Children,Crime,11.8,3.31,0.66,tt6289628
+1229,Time,1983,Jordan Peele,Horror|Crime|Fantasy,Horror,43.5,3.3,0.31,tt8564268
+1230,Mountain Dream,2020,Paul Thomas Anderson,Drama|Musical|Fantasy|Western,Drama,69.0,3.26,0.35,tt1943416
+1231,World,1965,David Fincher,Comedy|Action|Film-Noir|Drama|Fantasy,Comedy,12.1,3.35,0.81,tt6727284
+1232,Running Mountain,2019,Sam Raimi,Mystery|Fantasy,Mystery,135.6,3.29,0.52,tt8541498
+1233,Life,1986,David Fincher,Musical|Film-Noir|Children,Musical,50.3,3.19,0.35,tt6407297
+1234,The Wind Project,1962,Chloé Zhao,Comedy|Sci-Fi,Comedy,13.0,3.4,1.03,tt2446211
+1235,Rain Time,1962,Taika Waititi,Fantasy|Thriller|Mystery|Drama,Fantasy,10.8,3.33,0.58,tt3534168
+1236,Final Dream Time,1972,Barry Jenkins,Musical|Sci-Fi,Musical,13.7,3.26,0.73,tt7370949
+1237,Dark Moon,2021,Christopher Nolan,Thriller|Animation|Musical|Crime,Thriller,56.4,3.29,0.84,tt2884101
+1238,Our Time,1994,Quentin Tarantino,Documentary,Documentary,52.3,3.2,0.35,tt7622210
+1239,Standing Code Code,2001,Barry Jenkins,War|Children,War,222.0,3.24,0.6,tt7371382
+1240,Day,2024,David Fincher,Comedy|Mystery|Horror|Thriller|Musical,Comedy,115.6,3.29,0.72,tt4581292
+1241,Walking Road Ocean,1995,Federico Fellini,Adventure|Film-Noir,Adventure,5.9,3.26,0.33,tt7119182
+1242,Final Awakening,1979,Jean-Luc Godard,Fantasy|Documentary|Action,Fantasy,14.9,3.31,0.41,tt728491
+1243,Eternal Revelation Wall,1981,George Lucas,Sci-Fi,Sci-Fi,65.9,3.35,0.59,tt6343076
+1244,Ice,2002,Terrence Malick,War|Comedy|Fantasy,War,203.5,3.32,0.81,tt4215393
+1245,The River Sun,1998,George Lucas,Mystery|Adventure|Film-Noir|Western|Romance,Mystery,24.3,3.27,0.7,tt9411591
+1246,Standing Storm,1991,Stanley Kubrick,Children|War|Musical|Documentary,Children,60.7,3.21,0.39,tt5656834
+1247,Old World,1968,Pedro Almodóvar,Adventure|Romance|Mystery|War,Adventure,6.8,3.31,0.57,tt613307
+1248,Hidden War Door,2022,Federico Fellini,Mystery|Romance|Drama,Mystery,78.8,3.36,0.8,tt2866469
+1249,Forgotten Wind,1970,James Cameron,Action,Action,2.7,3.42,0.79,tt1648789
+1250,Revelation,1979,Quentin Tarantino,Crime,Crime,1.0,3.35,0.55,tt6253328
+1251,Resurrection,1971,Christopher Nolan,Film-Noir|Horror,Film-Noir,1.9,3.19,0.56,tt1481533
+1252,Code Road,1981,Federico Fellini,Thriller|Children|Fantasy|Film-Noir,Thriller,26.9,3.26,0.69,tt1302646
+1253,Light Wall,1993,Alfonso Cuarón,War|Children|Thriller,War,50.5,3.27,0.63,tt637436
+1254,Lost Algorithm Gate,2017,Andrei Tarkovsky,Film-Noir|Western|Mystery|Documentary|Thriller,Film-Noir,233.3,3.21,0.56,tt5289630
+1255,Sky Time,1979,Christopher Nolan,Children,Children,2.6,3.27,0.82,tt2215770
+1256,My Light,2000,Tony Scott,Thriller|Romance,Thriller,108.4,3.35,1.0,tt9363040
+1257,Rain,1986,John Carpenter,Musical|Crime|Mystery,Musical,19.4,3.27,0.3,tt626460
+1258,Awakening City,2023,Stanley Kubrick,Mystery|Horror|Sci-Fi,Mystery,41.9,3.29,0.48,tt7185830
+1259,Project,1983,Martin Scorsese,Crime|Fantasy|Romance|Adventure,Crime,41.5,3.36,1.06,tt2585842
+1260,Last Fire,2023,Damien Chazelle,Crime|Romance|Adventure|Mystery,Crime,12.2,3.35,0.6,tt5853964
+1261,Star Love,2021,Tim Burton,Comedy|Horror,Comedy,173.3,3.35,0.95,tt8572177
+1262,Secret Garden,1985,Jean-Luc Godard,Adventure|Sci-Fi|Film-Noir,Adventure,45.4,3.29,0.73,tt846815
+1263,The Forest,1968,John Carpenter,Romance|Sci-Fi|Drama|War,Romance,5.1,3.34,0.74,tt7637522
+1264,Finding Matrix,1989,Tony Scott,Fantasy|Action,Fantasy,44.8,3.36,0.39,tt7637163
+1265,The River Heart,1995,John Woo,Western|Romance|Action|Fantasy,Western,70.1,3.31,0.77,tt5237252
+1266,Algorithm Hero,1987,John Woo,Film-Noir|Children|Drama,Film-Noir,74.4,3.27,0.49,tt5612781
+1267,Rising Road River,1970,Michael Haneke,Thriller|Action|Children,Thriller,2.4,3.34,0.85,tt4431763
+1268,Dark Algorithm World,2014,Chloé Zhao,Musical|Children|Film-Noir,Musical,84.3,3.19,0.4,tt9305334
+1269,Heart,1975,Martin Scorsese,Animation|Fantasy|Crime|Adventure|Mystery,Animation,7.0,3.33,0.41,tt9068963
+1270,Our Gate,1995,Ridley Scott,Animation|Musical,Animation,18.2,3.25,0.65,tt9248690
+1271,Quest Code,1971,David Fincher,Horror|Crime,Horror,8.1,3.3,0.71,tt3357639
+1272,Leaving Project,1963,Michael Haneke,Romance|Children|Mystery|War,Romance,2.9,3.28,0.63,tt8210494
+1273,Mission,1989,George Lucas,Sci-Fi|Mystery|Horror,Sci-Fi,53.2,3.29,0.41,tt804049
+1274,New Story,1962,Akira Kurosawa,Romance|Action|Horror,Romance,13.0,3.35,0.41,tt1710232
+1275,Broken Experiment Life,2020,George Lucas,Western|Horror|Children,Western,160.0,3.23,0.24,tt5419500
+1276,Broken Resurrection Day,1973,Quentin Tarantino,Comedy|Fantasy|Mystery|Animation,Comedy,4.6,3.34,0.91,tt1348178
+1277,Star Rain,1998,Ingmar Bergman,Film-Noir,Film-Noir,29.6,3.12,0.3,tt2405604
+1278,Legend,1972,Akira Kurosawa,Fantasy,Fantasy,11.6,3.3,0.49,tt2175794
+1279,New Hero,1989,Quentin Tarantino,Western|Animation,Western,65.9,3.24,0.5,tt9786524
+1280,Castle King,1998,James Cameron,Adventure|Film-Noir|Romance|Western,Adventure,54.3,3.26,0.4,tt973312
+1281,Our Hero Gate,1965,John Carpenter,Mystery|Children|Fantasy|Animation,Mystery,9.1,3.29,0.62,tt4253632
+1282,First City,1973,Terrence Malick,Thriller|Documentary|Comedy|Animation,Thriller,11.2,3.33,0.86,tt8651086
+1283,Final Story,1994,Michael Mann,Documentary|Thriller|Drama,Documentary,9.5,3.32,0.45,tt6616960
+1284,Infinite Light Mountain,2012,Tony Scott,Drama|Children,Drama,179.7,3.35,0.53,tt8449638
+1285,Our Mountain,1992,Wes Anderson,Children|Drama|Comedy,Children,58.3,3.38,0.56,tt4294236
+1286,Quest Mountain,1977,Chloé Zhao,Children|Action,Children,10.0,3.35,0.85,tt330853
+1287,Lost Sky Time,1975,Akira Kurosawa,Romance|Mystery,Romance,10.1,3.33,0.77,tt7539215
+1288,Signal Ocean,2005,Greta Gerwig,Drama|Thriller|War|Comedy,Drama,115.0,3.35,0.53,tt7369456
+1289,A Revelation,1967,Stanley Kubrick,Documentary|Romance|Children,Documentary,13.3,3.28,0.36,tt4786347
+1290,Walking Story Project,1968,Tony Scott,Film-Noir|Drama,Film-Noir,7.0,3.27,0.65,tt4724061
+1291,Ocean Gate,1988,François Truffaut,Action|Drama|Thriller|Documentary,Action,21.4,3.34,1.0,tt8651308
+1292,Time Quest,2007,Sam Raimi,Children|Fantasy,Children,216.9,3.29,0.58,tt5304580
+1293,Night Love,1990,Barry Jenkins,Drama|War,Drama,74.1,3.31,0.7,tt8963869
+1294,The Wind,2013,Michael Mann,Thriller|Documentary,Thriller,55.0,3.26,0.65,tt7227778
+1295,Standing Shadow,2011,John McTiernan,Musical|Children|Mystery,Musical,123.2,3.24,0.34,tt4208472
+1296,Searching Sun Project,1990,John Woo,Drama|Romance,Drama,76.8,3.4,0.41,tt1379569
+1297,Finding Life Day,1986,Stanley Kubrick,Animation|Children,Animation,56.1,3.3,0.89,tt7503469
+1298,Storm,1987,Akira Kurosawa,Fantasy,Fantasy,5.9,3.3,0.65,tt2117920
+1299,Matrix,2017,Chloé Zhao,Drama,Drama,156.8,3.42,0.5,tt4299616
+1300,Castle,1990,Christopher Nolan,Fantasy|Crime,Fantasy,54.3,3.33,0.78,tt206646
+1301,Door,1987,Ingmar Bergman,Children|Animation|Drama|Sci-Fi,Children,48.2,3.34,0.34,tt5954557
+1302,Project,1981,Steven Spielberg,Action|Fantasy|Documentary,Action,17.9,3.31,0.41,tt858400
+1303,Road,1985,Wes Anderson,Adventure|Sci-Fi,Adventure,21.9,3.38,0.48,tt2077634
+1304,Quest Signal,1998,Jean-Luc Godard,Animation|Crime,Animation,40.5,3.34,0.34,tt6383665
+1305,First Protocol,2013,James Cameron,Crime,Crime,60.8,3.35,0.46,tt1919316
+1306,Flying Resurrection Journey,2002,François Truffaut,Western|Documentary,Western,238.9,3.17,0.32,tt7567132
+1307,Great Legend Quest,1962,Greta Gerwig,Mystery|Sci-Fi,Mystery,13.9,3.31,0.86,tt2035210
+1308,Life,1989,John Woo,Children|Thriller|Mystery|Sci-Fi,Children,53.7,3.31,0.74,tt2368584
+1309,First Castle,1976,Jordan Peele,War|Animation|Drama|Fantasy,War,8.5,3.31,0.52,tt9118868
+1310,Great Sun,1982,Christopher Nolan,Documentary|Comedy,Documentary,65.2,3.33,0.47,tt1599599
+1311,Forgotten Bridge Quest,1970,Pedro Almodóvar,Fantasy|Horror,Fantasy,0.9,3.27,0.7,tt558383
+1312,Chronicles Awakening,1963,Ridley Scott,Animation|Western,Animation,10.5,3.24,0.47,tt1748539
+1313,Finding Castle,1967,Terrence Malick,Action|Comedy|Musical,Action,5.0,3.35,0.82,tt8556053
+1314,Project World,1970,John Woo,Western|Thriller|Film-Noir|Drama,Western,8.1,3.26,0.65,tt2626267
+1315,Walking Light,1965,Pedro Almodóvar,Adventure|War,Adventure,6.8,3.3,0.32,tt919619
+1316,Great Fire Signal,2003,Ridley Scott,War|Fantasy,War,137.2,3.25,0.45,tt9545597
+1317,Final Time,1989,Pedro Almodóvar,Adventure|Musical,Adventure,28.3,3.29,0.39,tt9777520
+1318,A King,2020,Quentin Tarantino,Drama|Romance,Drama,154.5,3.4,0.89,tt7817916
+1319,Revelation,1983,Wes Anderson,Fantasy,Fantasy,65.1,3.3,0.86,tt6671242
+1320,Infinite War,1960,Alex Garland,Fantasy|Crime|Thriller,Fantasy,7.7,3.33,0.93,tt8751395
+1321,Flying Project Matrix,1968,Federico Fellini,Comedy|Animation,Comedy,2.6,3.39,0.7,tt5051813
+1322,Garden,1999,Ingmar Bergman,Action|Drama,Action,71.0,3.42,1.07,tt2289600
+1323,Running Garden Love,1999,Alex Garland,Adventure,Adventure,66.7,3.4,0.63,tt6641115
+1324,Walking Star,1965,Bong Joon-ho,Drama|Musical,Drama,5.4,3.3,0.71,tt5029701
+1325,Searching Quest Mind,2020,Hayao Miyazaki,Fantasy|Film-Noir,Fantasy,133.1,3.21,0.62,tt8997879
+1326,Leaving Night,1973,Akira Kurosawa,War|Western,War,3.1,3.17,0.52,tt5662506
+1327,Life,1967,Michael Haneke,Adventure,Adventure,14.9,3.4,0.63,tt3533287
+1328,Sky,2005,Greta Gerwig,Fantasy|Horror|Children|Documentary,Fantasy,184.8,3.26,0.67,tt1814223
+1329,Flying Legend Wall,1975,John Woo,Documentary,Documentary,4.0,3.2,0.24,tt3421723
+1330,Last Mountain,1988,Christopher Nolan,Adventure|Animation|War|Sci-Fi,Adventure,61.3,3.32,0.8,tt8432679
+1331,Wind,1972,Stanley Kubrick,Romance|War|Action|Thriller|Animation,Romance,3.5,3.33,0.35,tt593220
+1332,Lost Experiment King,1976,John McTiernan,Action|Drama|Mystery,Action,5.3,3.38,0.85,tt8444176
+1333,Dark Resurrection,1975,Ingmar Bergman,Documentary|Mystery|Musical|Film-Noir,Documentary,12.0,3.19,0.25,tt1072156
+1334,Forgotten Heart,1996,James Cameron,Drama|Western|Mystery,Drama,44.7,3.28,0.48,tt542518
+1335,Walking Forest Resurrection,1980,Chloé Zhao,War|Comedy|Animation,War,23.0,3.33,0.5,tt5765576
+1336,My Ice,1997,Wes Anderson,Romance|Adventure|Musical,Romance,52.3,3.32,0.81,tt5762173
+1337,Leaving Mountain Revelation,1965,Sam Raimi,Children|Comedy|Romance,Children,11.8,3.37,0.38,tt807302
+1338,Dream,1986,Akira Kurosawa,Animation|Action,Animation,34.0,3.38,0.89,tt1319358
+1339,Running Sky City,1987,Alex Garland,Musical|Adventure|Romance|Fantasy,Musical,46.3,3.31,0.59,tt1924919
+1340,Searching Door King,1978,Richard Linklater,War|Fantasy,War,4.7,3.25,0.73,tt2043280
+1341,Finding King Garden,2017,Greta Gerwig,Drama|Thriller,Drama,217.1,3.38,1.06,tt8968569
+1342,A Sky Star,1975,Quentin Tarantino,Musical,Musical,7.0,3.17,0.42,tt896771
+1343,Shattered Hero,1997,Barry Jenkins,Action|Sci-Fi|Fantasy,Action,48.7,3.36,0.48,tt9709777
+1344,Signal,2008,Barry Jenkins,Sci-Fi|Animation|Film-Noir|War,Sci-Fi,138.5,3.25,0.43,tt6544109
+1345,Queen Sun,1973,Barry Jenkins,War,War,13.4,3.2,0.43,tt3362346
+1346,Road Experiment,1988,Barry Jenkins,Romance|Mystery|Adventure,Romance,35.6,3.35,0.84,tt9460152
+1347,Secret Signal Project,2013,Steven Spielberg,Crime|Documentary|Film-Noir,Crime,144.8,3.23,0.67,tt3927056
+1348,Old Wind,2006,Jordan Peele,War|Comedy|Action|Romance,War,206.5,3.36,0.57,tt151543
+1349,Forest,1975,Paul Thomas Anderson,Romance|Horror|Action|Fantasy,Romance,12.2,3.34,0.87,tt6915424
+1350,Hidden Castle,2015,Damien Chazelle,Western,Western,101.8,3.15,0.26,tt6927067
+1351,Sky Gate,2014,James Cameron,Comedy|Documentary|Horror,Comedy,147.2,3.3,0.89,tt2116385
+1352,New Experiment Castle,1979,Jordan Peele,Film-Noir|War|Fantasy,Film-Noir,9.6,3.21,0.23,tt594157
+1353,World,1988,Martin Scorsese,War,War,37.6,3.2,0.36,tt6631140
+1354,A War,2009,Tim Burton,Animation|Documentary,Animation,205.4,3.26,0.44,tt527572
+1355,My Ocean,1995,Ridley Scott,Animation|Horror,Animation,9.1,3.29,0.52,tt3072741
+1356,Garden Hero,2016,Ingmar Bergman,Adventure|Musical|Drama,Adventure,163.0,3.33,0.51,tt8409231
+1357,Forgotten Light Dream,2017,Wes Anderson,Romance|Comedy|War,Romance,92.7,3.34,0.72,tt1644670
+1358,Door,2020,Hayao Miyazaki,Crime|Animation|Fantasy|Action,Crime,105.3,3.35,0.72,tt9051249
+1359,New Road Storm,1971,Wes Anderson,Horror|Musical|Crime|Children|Thriller,Horror,13.8,3.27,0.5,tt7938194
+1360,My Wall World,1973,Ridley Scott,Action|Mystery|Children,Action,3.7,3.33,0.6,tt8711651
+1361,Wind Door,2004,Hayao Miyazaki,Documentary,Documentary,117.4,3.2,0.56,tt9246750
+1362,Great Hero World,2001,Quentin Tarantino,Mystery,Mystery,80.6,3.27,0.3,tt1685719
+1363,Dark Dream Sky,1992,James Cameron,Western|Children,Western,74.6,3.21,0.6,tt8482875
+1364,World,1969,Martin Scorsese,Animation|Thriller|Crime|Adventure,Animation,9.6,3.35,0.53,tt7144211
+1365,Broken Sun,2022,John McTiernan,Romance|Drama,Romance,219.9,3.4,0.83,tt2029135
+1366,City,2000,Ingmar Bergman,Drama,Drama,147.4,3.42,0.81,tt484511
+1367,Flying Hero,2014,Federico Fellini,Children|Sci-Fi|Thriller,Children,178.0,3.32,0.57,tt8429290
+1368,Secret Garden,1978,Martin Scorsese,Action|Mystery,Action,8.3,3.35,0.41,tt2967901
+1369,Rising Moon World,1971,Federico Fellini,Musical|Action|Horror,Musical,8.3,3.28,0.54,tt1859945
+1370,Mountain,1969,Sam Raimi,Crime|Animation|Comedy,Crime,5.2,3.38,0.67,tt7762586
+1371,Day,1994,Jordan Peele,Western|Film-Noir,Western,63.8,3.14,0.38,tt2756453
+1372,Leaving Day,1964,John McTiernan,Drama|Romance|Fantasy,Drama,7.9,3.37,0.58,tt2280839
+1373,Forgotten Sun,1968,Ridley Scott,Sci-Fi|War,Sci-Fi,7.1,3.27,0.72,tt700615
+1374,Bridge City,1990,John Woo,Mystery|Thriller,Mystery,19.7,3.3,0.76,tt3233330
+1375,Forgotten Bridge Experiment,1969,Richard Linklater,Sci-Fi,Sci-Fi,7.7,3.35,0.72,tt6550410
+1376,Searching Code,2015,Tim Burton,Comedy|Western,Comedy,86.8,3.3,0.65,tt8386387
+1377,Day,2000,Sam Raimi,Crime,Crime,173.8,3.35,0.9,tt6285439
+1378,Great Night,2006,Hayao Miyazaki,Horror|Sci-Fi,Horror,146.6,3.3,0.32,tt2194224
+1379,Finding Castle Mission,2003,Akira Kurosawa,Crime|War,Crime,104.4,3.27,0.6,tt3390133
+1380,Waiting Resurrection,1983,Terrence Malick,Comedy|Fantasy,Comedy,64.2,3.38,1.0,tt3827849
+1381,Road,1973,Michael Haneke,Fantasy|Animation,Fantasy,10.4,3.31,0.88,tt3230658
+1382,Lost Quest,2021,Bong Joon-ho,Horror|Mystery|Crime|Film-Noir,Horror,51.2,3.25,0.72,tt3818705
+1383,Storm Legend,2007,James Cameron,War|Children,War,144.4,3.24,0.42,tt6237176
+1384,Rising Door,2009,Ang Lee,Horror|Thriller,Horror,195.5,3.29,0.45,tt4490715
+1385,New Rain,1975,Tim Burton,Animation|Children|Thriller|Film-Noir,Animation,7.5,3.26,0.29,tt8850032
+1386,Sun,1994,Christopher Nolan,Musical,Musical,20.8,3.17,0.28,tt5556722
+1387,Our Wind,1985,James Cameron,Crime|Musical,Crime,51.5,3.26,0.38,tt7137768
+1388,Searching Garden Awakening,2014,François Truffaut,Adventure|Action|Fantasy|Romance,Adventure,45.9,3.38,1.02,tt1930473
+1389,Walking Revelation Experiment,2005,Bong Joon-ho,War|Children,War,177.1,3.24,0.49,tt9520165
+1390,Running Life,1960,Damien Chazelle,Drama|War,Drama,8.1,3.31,0.85,tt5943777
+1391,Finding Life,2014,Ingmar Bergman,Horror,Horror,217.4,3.25,0.54,tt7071145
+1392,Bridge,1995,Lars von Trier,Comedy|Thriller|Horror|Fantasy,Comedy,30.3,3.33,0.82,tt4791140
+1393,Lost Quest,2006,Pedro Almodóvar,Film-Noir|Crime|Comedy,Film-Noir,83.1,3.31,0.69,tt2090747
+1394,Awakening,2002,Steven Spielberg,Action,Action,221.8,3.42,0.46,tt5247942
+1395,Old Hero,1989,David Fincher,Comedy|Children|Horror|Romance|Crime,Comedy,10.2,3.34,0.34,tt5803075
+1396,Infinite Sky,2014,Ang Lee,Children|Film-Noir|War,Children,78.2,3.2,0.41,tt6526807
+1397,Forgotten Journey Door,1988,Jean-Luc Godard,Sci-Fi|Film-Noir,Sci-Fi,53.2,3.24,0.31,tt206793
+1398,Searching Window,1981,Akira Kurosawa,Animation|War,Animation,21.4,3.26,0.69,tt9216147
+1399,Love,1984,David Fincher,Comedy,Comedy,70.9,3.45,1.03,tt5214860
+1400,Dream Story,1971,Sam Raimi,Fantasy|Thriller,Fantasy,2.8,3.31,0.76,tt7870973
+1401,Broken World,2011,Sam Raimi,Sci-Fi|Crime|War,Sci-Fi,226.0,3.3,0.59,tt5482950
+1402,Hidden King,2021,Wes Anderson,Adventure|Horror,Adventure,44.2,3.33,0.38,tt7709696
+1403,Falling King Love,2010,Quentin Tarantino,Crime|Sci-Fi|Children,Crime,164.9,3.33,0.44,tt7769985
+1404,Road,1987,Michael Mann,Crime|Action|Horror,Crime,18.6,3.34,0.45,tt9610577
+1405,Sky,1981,James Cameron,Horror|Animation|Film-Noir,Horror,22.7,3.23,0.49,tt4067051
+1406,Wind,1991,Michael Mann,Western|Documentary|Horror|Fantasy,Western,75.5,3.23,0.35,tt2149446
+1407,Rising Wall,2023,Taika Waititi,Mystery|Film-Noir,Mystery,69.3,3.2,0.21,tt5680507
+1408,Great Queen,2023,Richard Linklater,Children|Crime|Sci-Fi,Children,154.9,3.33,0.88,tt9868798
+1409,First Queen Heart,1980,Quentin Tarantino,Sci-Fi|War,Sci-Fi,73.3,3.27,0.67,tt3694303
+1410,Finding Resurrection Hero,1991,Wes Anderson,Children,Children,15.1,3.27,0.48,tt1010845
+1411,First Day,1993,Ang Lee,Sci-Fi|War,Sci-Fi,42.8,3.27,0.75,tt7454627
+1412,New Chronicles,2007,Tim Burton,Drama|Mystery,Drama,231.8,3.35,0.91,tt778433
+1413,Great Rain Ocean,1970,Michael Mann,Horror|Children|Sci-Fi|Adventure,Horror,5.5,3.32,0.87,tt3624077
+1414,Queen,1971,Steven Spielberg,Crime|Musical|Action,Crime,1.8,3.32,0.44,tt4750378
+1415,Mission,1967,Richard Linklater,Action|Romance|Thriller|Adventure,Action,3.6,3.38,0.83,tt1659093
+1416,War Dream,1979,Paul Thomas Anderson,Crime,Crime,2.2,3.35,0.83,tt7823303
+1417,Walking Algorithm War,1971,Denis Villeneuve,Mystery,Mystery,2.0,3.27,0.78,tt802145
+1418,Running Day Quest,2003,Sam Raimi,Drama|Documentary|War,Drama,18.9,3.27,0.59,tt7338505
+1419,New Castle City,2018,Lars von Trier,Children|Comedy|Film-Noir,Children,52.3,3.28,0.33,tt481001
+1420,Protocol Garden,1977,Michael Haneke,Horror|Comedy|War|Film-Noir,Horror,4.7,3.26,0.32,tt3348973
+1421,Star,2004,Hayao Miyazaki,Animation|Action|Documentary|Musical,Animation,170.1,3.28,0.62,tt2250894
+1422,Hero,1962,James Cameron,Sci-Fi|Children,Sci-Fi,2.6,3.31,0.43,tt6123290
+1423,Broken Star Project,1976,Chloé Zhao,Fantasy|Animation|Comedy|Action,Fantasy,2.5,3.38,0.74,tt1002872
+1424,Hidden Code Storm,2023,Damien Chazelle,Adventure,Adventure,116.3,3.4,0.98,tt1532331
+1425,Searching Hero Storm,1976,Wes Anderson,War|Children|Horror|Crime,War,4.3,3.27,0.73,tt227128
+1426,Flying Light Dream,1975,Steven Spielberg,Mystery|Thriller|Sci-Fi,Mystery,5.8,3.32,0.88,tt5271733
+1427,Star,2004,Akira Kurosawa,Crime|Drama,Crime,70.3,3.39,1.04,tt2396115
+1428,Ice,1960,Denis Villeneuve,Adventure,Adventure,11.7,3.4,1.04,tt8726559
+1429,New Night,2012,Ang Lee,Sci-Fi|Mystery,Sci-Fi,76.3,3.31,0.9,tt8303793
+1430,Infinite Day,1972,Akira Kurosawa,Comedy|Action,Comedy,13.1,3.44,0.53,tt5849870
+1431,Wall Window,1965,Ingmar Bergman,Drama|Adventure,Drama,7.2,3.41,0.6,tt1437271
+1432,Resurrection,2006,Sam Raimi,Thriller|Film-Noir|Documentary|Mystery|Western,Thriller,52.0,3.21,0.52,tt515909
+1433,Final City Garden,2005,François Truffaut,Romance|Fantasy,Romance,129.1,3.34,0.48,tt9516344
+1434,New Algorithm,1985,John McTiernan,Sci-Fi|Fantasy,Sci-Fi,67.9,3.33,0.9,tt7428436
+1435,Mind Heart,1990,Wes Anderson,Thriller|Action|Adventure,Thriller,9.3,3.38,0.59,tt7059256
+1436,Dark Sun,1963,David Fincher,Adventure|Sci-Fi|Thriller,Adventure,10.2,3.36,0.45,tt4333170
+1437,Running Matrix Fire,1968,Michael Mann,Fantasy|Action|Horror,Fantasy,4.1,3.33,0.97,tt1203585
+1438,First Day Legend,2024,Christopher Nolan,Film-Noir|Thriller|Mystery|War,Film-Noir,155.5,3.23,0.69,tt3852739
+1439,Road,2016,Denis Villeneuve,Mystery|Film-Noir|Children|Documentary,Mystery,227.9,3.22,0.64,tt2590407
+1440,Dark Dream Queen,1994,Jordan Peele,Crime|Horror,Crime,37.8,3.3,0.43,tt8746777
+1441,Legend Queen,1974,Richard Linklater,Action|Animation,Action,10.8,3.38,1.06,tt2870635
+1442,Algorithm Sky,2019,Quentin Tarantino,Western|Crime|Children,Western,31.4,3.26,0.29,tt2756814
+1443,Algorithm Awakening,1993,James Cameron,Western|Animation|Drama|Crime,Western,56.3,3.31,0.78,tt9689226
+1444,Infinite Experiment,1978,Denis Villeneuve,Sci-Fi,Sci-Fi,14.5,3.35,0.86,tt9117784
+1445,Shattered Light,1963,David Fincher,Mystery|Fantasy|Film-Noir|War|Animation,Mystery,2.8,3.25,0.3,tt6073542
+1446,Running Storm,2016,Tim Burton,Action|Crime,Action,24.8,3.39,0.41,tt9161290
+1447,Eternal Wind Mind,1983,Greta Gerwig,Animation|Film-Noir,Animation,49.7,3.23,0.27,tt1509831
+1448,Window,1994,Alfonso Cuarón,Romance|War|Comedy,Romance,39.8,3.34,0.86,tt9807229
+1449,Algorithm,2021,Terrence Malick,Adventure,Adventure,151.3,3.4,0.58,tt2078268
+1450,Standing Mind,2014,Denis Villeneuve,Adventure|Thriller,Adventure,225.9,3.36,0.83,tt3070058
+1451,Falling Awakening,1988,Michael Haneke,Musical|Children|Sci-Fi,Musical,48.6,3.27,0.72,tt6779985
+1452,Rising Day,2013,Terrence Malick,Mystery|Western,Mystery,141.2,3.21,0.52,tt7302597
+1453,Ultimate Window Heart,2016,Martin Scorsese,Horror|Children,Horror,102.6,3.26,0.35,tt6065497
+1454,Old Resurrection,1995,John Woo,Action|War|Drama,Action,24.9,3.35,0.63,tt8518954
+1455,A River Ice,2010,John Carpenter,War|Sci-Fi,War,154.5,3.27,0.31,tt470018
+1456,Heart Heart,1987,Denis Villeneuve,Drama|Musical|Crime,Drama,79.9,3.32,0.87,tt6934693
+1457,New Gate,1960,Michael Haneke,Drama|Adventure,Drama,13.8,3.41,0.68,tt8673888
+1458,Lost Experiment,1962,Alfonso Cuarón,Fantasy|Film-Noir,Fantasy,7.7,3.21,0.32,tt1733454
+1459,Rising Day,1997,Damien Chazelle,Romance,Romance,35.2,3.38,0.42,tt8224192
+1460,Mission Garden,1976,Alex Garland,Western|Adventure|Action,Western,13.1,3.33,0.63,tt9346812
+1461,Great Mind Forest,1973,Taika Waititi,Crime|Mystery|War|Comedy,Crime,8.4,3.32,0.71,tt9132916
+1462,Fire,2010,Richard Linklater,Film-Noir|War|Mystery,Film-Noir,146.1,3.2,0.48,tt1614913
+1463,Shattered Ice,1966,Denis Villeneuve,Comedy,Comedy,11.0,3.45,1.06,tt1082944
+1464,Experiment,2006,Jordan Peele,Mystery|Adventure|Musical,Mystery,37.2,3.28,0.55,tt7188074
+1465,Dream Legend,2010,Chloé Zhao,Drama|Romance,Drama,244.2,3.4,0.92,tt1777861
+1466,Great Wind Dream,2008,George Lucas,Action,Action,152.6,3.42,0.98,tt5152169
+1467,Rain,1992,Bong Joon-ho,Mystery,Mystery,79.9,3.27,0.65,tt4696482
+1468,Mission,2015,Jean-Luc Godard,Adventure|Horror,Adventure,199.4,3.33,0.5,tt340838
+1469,Rain Star,2022,François Truffaut,Action|Sci-Fi,Action,197.8,3.39,0.63,tt5450795
+1470,Road,1963,Jean-Luc Godard,Musical,Musical,4.2,3.17,0.32,tt6496488
+1471,Signal Forest,2003,Barry Jenkins,Mystery,Mystery,161.8,3.27,0.61,tt5922087
+1472,A Story,2014,Alfonso Cuarón,Children|Crime|Comedy|Thriller,Children,53.5,3.35,0.88,tt7682065
+1473,Finding Gate,2020,Lars von Trier,Horror|Animation,Horror,103.6,3.29,0.35,tt3067512
+1474,Our Mind Window,1992,John Woo,Mystery|Adventure|Action,Mystery,62.0,3.37,1.08,tt351893
+1475,Shattered Garden,2021,George Lucas,Comedy|Documentary|Animation|Thriller|Film-Noir,Comedy,152.9,3.29,0.82,tt7550565
+1476,Story,1994,François Truffaut,Romance,Romance,64.4,3.38,1.01,tt7230118
+1477,Running War,1966,Chloé Zhao,Drama|Thriller|Horror,Drama,3.8,3.33,0.56,tt9977455
+1478,Project,2019,Ang Lee,Crime|Musical,Crime,246.0,3.26,0.76,tt3033134
+1479,Our Algorithm,1989,Tim Burton,Fantasy|Musical,Fantasy,64.8,3.24,0.7,tt4602245
+1480,Falling River Matrix,2007,Barry Jenkins,Horror|Comedy|Documentary,Horror,212.9,3.3,0.35,tt2447865
+1481,Time,2017,Barry Jenkins,Thriller|Animation|Sci-Fi,Thriller,115.2,3.33,0.85,tt3560803
+1482,Dark Matrix,1981,George Lucas,Documentary|Mystery,Documentary,56.4,3.24,0.63,tt8064694
+1483,The Matrix,1968,John McTiernan,Drama|Adventure|Fantasy,Drama,5.3,3.38,0.85,tt657005
+1484,Standing Storm Castle,2024,Paul Thomas Anderson,Drama|Horror,Drama,213.5,3.34,0.93,tt298227
+1485,Leaving Chronicles,1973,Tim Burton,Mystery,Mystery,6.9,3.27,0.55,tt8726652
+1486,River City,1995,Alex Garland,Musical|Fantasy,Musical,24.6,3.24,0.26,tt9021066
+1487,Broken Star,2020,John McTiernan,Sci-Fi|Children|Action,Sci-Fi,164.0,3.35,0.81,tt5477073
+1488,Forgotten War Wall,2024,Tim Burton,Western|Mystery|Romance,Western,247.2,3.27,0.55,tt2700528
+1489,Project,1967,Lars von Trier,Horror|Thriller|Comedy|Romance|Drama,Horror,2.0,3.37,0.98,tt2407375
+1490,Old Day,2008,Alex Garland,Comedy|Documentary,Comedy,209.6,3.33,0.75,tt7641869
+1491,Old Fire,1973,Paul Thomas Anderson,Western|Thriller|Action|Documentary|Romance,Western,2.8,3.29,0.82,tt3624729
+1492,Garden,1966,Michael Mann,Documentary|Crime|Comedy,Documentary,2.3,3.33,0.88,tt350028
+1493,First Story Chronicles,2009,Stanley Kubrick,Children|Adventure,Children,228.4,3.34,0.68,tt9463505
+1494,Protocol,2009,Denis Villeneuve,Animation,Animation,206.3,3.33,0.45,tt6537684
+1495,Light Quest,1990,Ang Lee,Horror|Drama,Horror,53.1,3.34,0.39,tt8661996
+1496,Revelation,2013,Ang Lee,Documentary|Horror|Film-Noir,Documentary,108.1,3.19,0.57,tt5408180
+1497,Revelation Story,1985,Steven Spielberg,Mystery|Crime,Mystery,5.3,3.31,0.82,tt4779965
+1498,Mission,2016,David Fincher,Adventure|Romance,Adventure,113.9,3.39,1.08,tt6642007
+1499,My Heart Matrix,2010,Akira Kurosawa,Animation|Western,Animation,179.0,3.24,0.66,tt3871441
+1500,Story,2001,James Cameron,Fantasy|Thriller,Fantasy,20.1,3.31,0.7,tt6262007
+1501,Project Forest,1985,Barry Jenkins,Mystery|Western|Crime,Mystery,34.1,3.26,0.5,tt358815
+1502,Broken River,1975,John Carpenter,Thriller|Animation|Musical,Thriller,0.9,3.27,0.72,tt7293303
+1503,Ultimate Heart,2008,Steven Spielberg,Drama|Comedy|Action,Drama,236.4,3.43,0.55,tt6114744
+1504,Rising Garden,1983,Hayao Miyazaki,Animation,Animation,46.5,3.33,0.33,tt9690522
+1505,Last Heart,2006,Michael Haneke,Children|Sci-Fi|Thriller,Children,119.7,3.32,0.76,tt2414748
+1506,Secret Legend Heart,1972,John Woo,Western|Comedy|Fantasy,Western,1.8,3.3,0.73,tt6858079
+1507,River World,1978,John McTiernan,Horror|War|Animation|Drama,Horror,1.3,3.3,0.72,tt4534785
+1508,Star Life,1973,Ang Lee,Film-Noir|Musical,Film-Noir,7.5,3.15,0.4,tt5451268
+1509,Infinite Life Queen,1978,Wes Anderson,Musical|Thriller|Action|Western,Musical,8.8,3.27,0.77,tt935187
+1510,Secret Storm,2003,Ingmar Bergman,Adventure|Sci-Fi,Adventure,51.2,3.38,1.0,tt4771550
+1511,Gate,2024,Alfonso Cuarón,Horror|Fantasy|Action|Thriller,Horror,31.4,3.33,0.66,tt8768957
+1512,Flying Ice,1990,Ridley Scott,Romance,Romance,10.4,3.38,1.08,tt9197360
+1513,Revelation,1960,John Carpenter,Musical,Musical,14.2,3.17,0.4,tt1089886
+1514,Shattered Star,1982,Stanley Kubrick,Children|Animation|Horror|War,Children,37.1,3.26,0.65,tt831815
+1515,Storm,2016,Quentin Tarantino,Comedy|Documentary|Adventure|Action,Comedy,121.0,3.37,0.97,tt5366537
+1516,Story,1992,Ridley Scott,Film-Noir|Horror|Western|Children,Film-Noir,65.8,3.2,0.26,tt9620851
+1517,Final Hero,1987,Ingmar Bergman,Fantasy|Western,Fantasy,76.7,3.23,0.57,tt7036029
+1518,Mind,1978,John Carpenter,Film-Noir|Animation,Film-Noir,3.6,3.23,0.57,tt1286539
+1519,Lost Day Experiment,2011,Taika Waititi,Animation|Sci-Fi|Film-Noir,Animation,61.2,3.27,0.74,tt6138842
+1520,Infinite Project,1990,Michael Haneke,Comedy|Romance|Adventure|Documentary,Comedy,69.7,3.36,1.05,tt7405164
+1521,Final Bridge King,1988,Alex Garland,Western|War|Documentary|Fantasy,Western,27.8,3.21,0.29,tt3922713
+1522,Standing Signal,1998,Federico Fellini,Western|Adventure|Horror|Crime,Western,9.0,3.29,0.76,tt4742259
+1523,Mountain Code,2002,Andrei Tarkovsky,Mystery,Mystery,48.3,3.27,0.59,tt263295
+1524,Broken Sun,2001,James Cameron,Film-Noir,Film-Noir,185.3,3.12,0.29,tt1806522
+1525,Love,1972,Stanley Kubrick,Mystery|Children|Action,Mystery,2.6,3.33,0.85,tt7568968
+1526,Dream,1982,Alfonso Cuarón,Mystery|Musical|Drama,Mystery,28.6,3.29,0.83,tt4597120
+1527,Mind,1960,Ridley Scott,Crime|Sci-Fi|Horror,Crime,11.9,3.32,0.89,tt6095244
+1528,Dream Forest,1966,Ridley Scott,Horror|Documentary,Horror,13.0,3.23,0.64,tt5922105
+1529,Matrix,1993,François Truffaut,Horror|Adventure|Sci-Fi,Horror,26.2,3.33,0.97,tt8359636
+1530,Ultimate Journey Life,2019,John McTiernan,Musical|Western|Action,Musical,229.2,3.25,0.58,tt1203317
+1531,Secret Light,1987,Lars von Trier,Action|Documentary|Children,Action,5.2,3.3,0.51,tt627353
+1532,River Code,1996,David Fincher,Film-Noir,Film-Noir,52.0,3.12,0.35,tt3814163
+1533,Sun,1982,John Woo,Drama|Musical,Drama,56.5,3.3,0.5,tt866796
+1534,My Day Door,1961,Steven Spielberg,Romance|Adventure,Romance,1.6,3.39,0.69,tt7469095
+1535,A Experiment,1990,John Carpenter,Comedy|Documentary|War,Comedy,47.8,3.28,0.45,tt9848454
+1536,Star,1962,Martin Scorsese,Sci-Fi|Mystery,Sci-Fi,11.5,3.31,0.84,tt5706514
+1537,New World,1961,David Fincher,Mystery|Horror,Mystery,4.2,3.26,0.73,tt3181050
+1538,Ultimate Castle Hero,1967,Terrence Malick,Comedy|Drama,Comedy,11.9,3.44,0.71,tt1698011
+1539,Running Revelation Day,2013,Christopher Nolan,Action|Romance,Action,132.5,3.4,0.59,tt2641191
+1540,War Mountain,2016,Taika Waititi,Action|Film-Noir|Horror,Action,239.8,3.27,0.76,tt7759445
+1541,Finding Queen,2017,Pedro Almodóvar,Crime|Animation|Western|Film-Noir,Crime,186.9,3.24,0.6,tt5329204
+1542,A Storm,1990,Ingmar Bergman,Crime|Action|Comedy,Crime,39.3,3.41,0.7,tt3229598
+1543,Ultimate Wall,1976,Martin Scorsese,Children|Animation|Musical|Romance,Children,2.9,3.29,0.7,tt9339729
+1544,New River,1981,James Cameron,Crime|Animation|Musical,Crime,73.0,3.28,0.58,tt2188644
+1545,Leaving Door,2006,Michael Mann,Children,Children,195.5,3.27,0.55,tt3647307
+1546,Lost King,2000,Michael Mann,Thriller|Crime|Children,Thriller,101.6,3.32,0.64,tt944630
+1547,Experiment Fire,2021,John Woo,Documentary|Animation|Mystery,Documentary,156.1,3.27,0.35,tt9862401
+1548,First Awakening,2002,Lars von Trier,Children|War|Comedy|Animation,Children,183.4,3.31,0.61,tt120454
+1549,Broken Sky,1976,Terrence Malick,Drama|Comedy|War|Action,Drama,4.2,3.38,0.58,tt8275112
+1550,Matrix Life,1974,David Fincher,Musical|Documentary,Musical,10.7,3.19,0.44,tt318871
+1551,Rising Sky,1995,Paul Thomas Anderson,Comedy|Western,Comedy,58.8,3.3,0.6,tt2233929
+1552,Love Journey,1984,Christopher Nolan,Comedy|War|Animation|Documentary,Comedy,30.2,3.29,0.32,tt4352448
+1553,The Protocol,1967,Andrei Tarkovsky,Drama|Sci-Fi|War,Drama,7.2,3.33,0.58,tt9907326
+1554,Broken Storm Heart,1962,Alfonso Cuarón,Animation|Romance|Western|Drama|Comedy,Animation,6.0,3.35,0.76,tt2769613
+1555,Infinite Sky Revelation,1963,Alex Garland,Western|Fantasy,Western,1.5,3.23,0.4,tt2821304
+1556,My Awakening,1975,Ingmar Bergman,War|Adventure,War,5.8,3.3,0.63,tt6283652
+1557,Forest,2010,Stanley Kubrick,Adventure|Mystery|Drama|Musical|Documentary,Adventure,233.2,3.29,0.34,tt8692367
+1558,Star Rain,1996,Alex Garland,Adventure|Sci-Fi,Adventure,77.4,3.38,0.67,tt3394158
+1559,Legend,1988,Michael Mann,Action|Film-Noir,Action,53.5,3.27,0.48,tt7710402
+1560,Searching World River,1975,Ridley Scott,Comedy|Fantasy,Comedy,3.6,3.38,0.68,tt2405951
+1561,Mission Matrix,2001,Damien Chazelle,Children|War|Adventure,Children,138.1,3.29,0.58,tt1745611
+1562,Forest Fire,1999,Ridley Scott,Mystery|Fantasy|Drama,Mystery,20.1,3.33,0.56,tt4116833
+1563,Quest,1996,Stanley Kubrick,Crime|Musical|Adventure|Western|Fantasy,Crime,22.7,3.27,0.41,tt3494146
+1564,Day,1990,David Fincher,Musical,Musical,68.6,3.17,0.36,tt6905976
+1565,Running Shadow Wall,2009,Michael Mann,Thriller|Horror|Sci-Fi,Thriller,106.3,3.31,0.75,tt4600507
+1566,Signal Road,2006,Jordan Peele,Thriller|Fantasy,Thriller,104.3,3.31,0.89,tt8535412
+1567,Standing Heart Shadow,1976,Ridley Scott,Film-Noir|Musical,Film-Noir,0.8,3.15,0.36,tt232864
+1568,Leaving Code,1999,Tim Burton,Horror,Horror,18.9,3.25,0.45,tt2492353
+1569,Hidden Queen Rain,2017,Bong Joon-ho,Drama,Drama,13.3,3.42,1.16,tt4733596
+1570,Hidden Experiment,1975,Damien Chazelle,Children|Film-Noir,Children,1.3,3.2,0.47,tt4542135
+1571,Hero Revelation,1980,Ingmar Bergman,Film-Noir|Horror|Western|Children,Film-Noir,58.9,3.2,0.22,tt9605488
+1572,Falling Experiment Love,1962,Steven Spielberg,Children|Thriller|Musical,Children,13.8,3.26,0.33,tt2117414
+1573,Running King King,1995,Pedro Almodóvar,Musical|Fantasy,Musical,60.4,3.24,0.32,tt8580646
+1574,Ice Protocol,2023,Quentin Tarantino,Documentary,Documentary,164.3,3.2,0.27,tt524716
+1575,Forest,1978,Taika Waititi,Sci-Fi|Western|Comedy|Film-Noir,Sci-Fi,6.7,3.27,0.64,tt6923925
+1576,Ultimate Story Dream,1965,Terrence Malick,Comedy|Sci-Fi|Animation,Comedy,0.9,3.38,1.08,tt5560709
+1577,Algorithm,1964,Steven Spielberg,Thriller|Crime|Comedy|Adventure,Thriller,5.0,3.38,0.63,tt3369335
+1578,The Legend Queen,1975,Chloé Zhao,War|Animation|Thriller,War,14.9,3.28,0.8,tt3429597
+1579,Secret Code Journey,1979,Sam Raimi,Crime|Action|Western,Crime,8.8,3.31,0.7,tt8230904
+1580,Moon Star,2005,Chloé Zhao,Comedy|Crime|Western|Horror,Comedy,176.4,3.3,0.79,tt3905734
+1581,Road,1982,Martin Scorsese,Thriller|Drama,Thriller,63.6,3.38,0.54,tt3902340
+1582,My Window Day,2020,Federico Fellini,Adventure,Adventure,142.3,3.4,0.77,tt8680718
+1583,Forgotten Door,1975,Tim Burton,Documentary|Mystery|Adventure|Thriller,Documentary,0.7,3.3,0.37,tt6750920
+1584,Rising Resurrection,1988,Ang Lee,Crime|Animation|Thriller,Crime,55.0,3.33,0.89,tt7393757
+1585,Project Ice,2011,John Carpenter,Sci-Fi|Fantasy,Sci-Fi,41.4,3.33,0.46,tt3735470
+1586,Time World,1962,Terrence Malick,Film-Noir,Film-Noir,4.2,3.12,0.16,tt9498816
+1587,Mission,1983,Bong Joon-ho,Musical|Mystery|Adventure,Musical,33.3,3.28,0.75,tt5762878
+1588,Rising Dream,1991,Terrence Malick,Thriller|Drama|Animation,Thriller,69.1,3.36,0.44,tt1029824
+1589,Falling Revelation Love,1990,Martin Scorsese,Horror|Drama,Horror,69.3,3.34,0.98,tt2147234
+1590,Wind Algorithm,1969,Taika Waititi,Crime|Mystery|Adventure,Crime,7.9,3.34,0.54,tt6799083
+1591,Waiting Quest Star,2009,David Fincher,Fantasy|Thriller,Fantasy,20.8,3.31,0.51,tt9640816
+1592,First Signal,2007,Ridley Scott,Fantasy|Animation,Fantasy,28.6,3.31,0.79,tt5841514
+1593,Great Night,1971,Michael Mann,Documentary|Horror|Sci-Fi,Documentary,8.4,3.27,0.46,tt3201482
+1594,Standing Story,1962,Alex Garland,Crime|Action,Crime,1.5,3.39,1.06,tt8423687
+1595,Running Algorithm Rain,1969,Greta Gerwig,Romance|Mystery|Sci-Fi,Romance,8.2,3.33,0.76,tt6911271
+1596,Infinite Gate World,2014,George Lucas,Drama|Animation|Crime|War,Drama,115.1,3.33,0.58,tt575103
+1597,Lost Chronicles,2020,John Woo,Drama|Documentary,Drama,235.8,3.31,0.74,tt5280257
+1598,Forgotten Mind,2008,Michael Haneke,Action|War,Action,171.3,3.31,0.8,tt5718205
+1599,Our Time War,1968,Andrei Tarkovsky,Musical|Thriller|Mystery|Comedy,Musical,14.9,3.31,0.65,tt7752001
+1600,Light,1966,Martin Scorsese,Western,Western,7.2,3.15,0.24,tt9239481
+1601,River,1998,Michael Mann,Sci-Fi|Film-Noir,Sci-Fi,71.4,3.24,0.28,tt3477359
+1602,Hidden River,1964,Alex Garland,Adventure|Action|Romance|Children,Adventure,5.6,3.37,0.88,tt7989649
+1603,Shattered Mission Shadow,2014,Richard Linklater,Sci-Fi|Western,Sci-Fi,29.0,3.25,0.69,tt9586385
+1604,Life,2008,Taika Waititi,Adventure|Musical,Adventure,152.5,3.29,0.7,tt3107253
+1605,Our World,2019,Ingmar Bergman,Romance|Film-Noir|Drama,Romance,247.0,3.31,0.83,tt4965071
+1606,Code,2002,Richard Linklater,Film-Noir|Romance,Film-Noir,167.8,3.25,0.37,tt5643319
+1607,Light,1999,Alex Garland,Film-Noir|Children|Mystery,Film-Noir,47.7,3.23,0.5,tt4203508
+1608,Fire,1993,Damien Chazelle,Film-Noir|Drama|Fantasy,Film-Noir,70.8,3.28,0.43,tt8921871
+1609,Algorithm,1981,Paul Thomas Anderson,Horror|War,Horror,36.5,3.23,0.5,tt8103202
+1610,Sky,1994,James Cameron,Children|Action,Children,79.8,3.35,0.88,tt7574972
+1611,Flying City Gate,1965,John Carpenter,War|Musical,War,3.3,3.19,0.42,tt7025610
+1612,Eternal Awakening,1976,Christopher Nolan,Adventure|Film-Noir,Adventure,4.5,3.26,0.49,tt5206760
+1613,My Time,1988,Michael Mann,Action,Action,15.6,3.42,1.05,tt6068855
+1614,Walking War Wall,2002,Federico Fellini,War|Mystery|Documentary|Crime,War,149.8,3.26,0.58,tt8007996
+1615,King,1970,Michael Mann,Animation|Fantasy|Musical,Animation,8.5,3.27,0.37,tt5590445
+1616,Old Mind Castle,2007,Quentin Tarantino,Film-Noir|Crime|Documentary|Romance,Film-Noir,107.8,3.26,0.75,tt2377202
+1617,Old Road Light,1983,Alex Garland,Children|Action,Children,27.6,3.35,0.81,tt9821483
+1618,Running Chronicles,2010,John Woo,Adventure|Horror|Comedy|Film-Noir,Adventure,216.5,3.31,0.54,tt9873847
+1619,Time,1971,George Lucas,Film-Noir|Animation,Film-Noir,7.3,3.23,0.31,tt729814
+1620,Waiting Wind Storm,2006,Quentin Tarantino,Western|Fantasy,Western,111.3,3.23,0.38,tt7623837
+1621,Quest,1980,Greta Gerwig,War|Comedy,War,51.8,3.33,0.48,tt2386603
+1622,Lost Mountain,1973,Chloé Zhao,Action|Drama,Action,0.8,3.42,0.59,tt6949994
+1623,My Quest,2014,Stanley Kubrick,Action|Sci-Fi,Action,215.4,3.39,0.5,tt8126020
+1624,Moon,2000,Jordan Peele,Adventure|Crime|Fantasy|Horror,Adventure,98.8,3.33,0.36,tt3003155
+1625,Mission,1993,George Lucas,Action|Documentary,Action,25.3,3.31,0.89,tt2311404
+1626,Broken Light Awakening,1962,Ridley Scott,Crime|Western,Crime,10.1,3.25,0.32,tt974414
+1627,Dream,2012,Alex Garland,Western|Sci-Fi|Children,Western,209.6,3.26,0.5,tt8407947
+1628,Great Forest Revelation,1983,Alex Garland,Musical,Musical,53.0,3.17,0.25,tt7493823
+1629,Falling Gate,2003,Tim Burton,Animation|Crime|Comedy|War,Animation,153.7,3.33,0.86,tt9913551
+1630,Sun Project,1996,Alex Garland,Comedy|Drama|Thriller|Children,Comedy,52.0,3.37,0.7,tt1380254
+1631,Love Mind,1966,Denis Villeneuve,War|Adventure|Drama,War,10.6,3.34,1.01,tt9374426
+1632,Leaving Mission,1969,Stanley Kubrick,Thriller|Film-Noir|Adventure|Mystery,Thriller,9.6,3.28,0.41,tt2634208
+1633,Shattered Code,2005,Bong Joon-ho,Children|Thriller|Western,Children,51.4,3.25,0.32,tt8358248
+1634,Mission Storm,2018,Bong Joon-ho,Musical|Film-Noir,Musical,45.9,3.15,0.18,tt3055265
+1635,Lost Protocol,2008,Greta Gerwig,Action|Documentary|War|Comedy,Action,80.7,3.32,0.6,tt410742
+1636,Waiting Garden Legend,2002,Martin Scorsese,Action|Crime,Action,12.5,3.39,0.68,tt6433787
+1637,Protocol Code,2000,Greta Gerwig,Sci-Fi|Thriller|Fantasy,Sci-Fi,159.7,3.33,0.91,tt6764932
+1638,Falling Sky Legend,2000,Ingmar Bergman,Crime|Sci-Fi,Crime,231.1,3.35,0.68,tt2960454
+1639,Hidden Queen Forest,1970,Federico Fellini,Animation|Comedy,Animation,12.2,3.39,0.49,tt6288870
+1640,Leaving World Light,1974,David Fincher,Romance|Documentary,Romance,1.1,3.29,0.63,tt5398322
+1641,Chronicles,1989,Jean-Luc Godard,Comedy|Romance,Comedy,17.9,3.41,0.93,tt5077111
+1642,City Ocean,1969,Michael Haneke,War|Action|Horror,War,1.9,3.29,0.41,tt1894644
+1643,Broken Project,1965,Damien Chazelle,Drama|Crime|Animation,Drama,12.4,3.37,0.43,tt2647452
+1644,Waiting City,2007,Barry Jenkins,Children|Musical|Comedy,Children,218.7,3.3,0.63,tt9088988
+1645,Secret Rain,1973,Tony Scott,Horror,Horror,4.3,3.25,0.52,tt6634111
+1646,Dark Project Protocol,1960,Christopher Nolan,Crime|War|Thriller,Crime,6.9,3.29,0.6,tt4202900
+1647,Garden Mission,2009,Terrence Malick,Mystery|Film-Noir,Mystery,196.0,3.2,0.25,tt7403867
+1648,Sky City,1974,Richard Linklater,Romance,Romance,12.2,3.38,0.51,tt3343169
+1649,Dark Chronicles Light,1980,Richard Linklater,Documentary|Children,Documentary,26.1,3.24,0.47,tt8674497
+1650,Queen,1974,Ridley Scott,Sci-Fi|Comedy,Sci-Fi,12.5,3.4,0.73,tt4758782
+1651,Infinite Love,1985,Denis Villeneuve,Action|Adventure|Drama,Action,70.6,3.42,0.77,tt451260
+1652,Mission Story,1967,Martin Scorsese,Documentary|Crime,Documentary,8.3,3.27,0.38,tt6744275
+1653,Our Story Day,2001,Bong Joon-ho,War|Drama,War,142.0,3.31,0.31,tt6060576
+1654,First Forest,1981,Michael Mann,Adventure|Western|Sci-Fi,Adventure,34.9,3.3,0.72,tt2851699
+1655,Project,1991,Taika Waititi,Western|Documentary,Western,71.2,3.17,0.35,tt6565343
+1656,Sky Gate,2012,Ridley Scott,Children|Mystery|Crime,Children,105.4,3.3,0.36,tt7382208
+1657,Walking Love Heart,1984,Paul Thomas Anderson,Crime|Documentary|Drama,Crime,58.8,3.33,0.42,tt9169163
+1658,Quest,2004,Bong Joon-ho,Animation|War,Animation,124.4,3.26,0.63,tt431934
+1659,Finding Gate Love,1965,Jean-Luc Godard,Musical|Crime|Action,Musical,9.7,3.32,0.91,tt8868556
+1660,Rising Resurrection Experiment,1969,Richard Linklater,Sci-Fi,Sci-Fi,14.4,3.35,0.43,tt8541757
+1661,Moon,2013,Tony Scott,Drama|Film-Noir|Musical|Horror,Drama,129.4,3.24,0.6,tt379110
+1662,Resurrection,2010,Hayao Miyazaki,Mystery|Western,Mystery,193.3,3.21,0.47,tt6037488
+1663,Our Life Sky,1999,Richard Linklater,Crime|Horror|War,Crime,21.8,3.27,0.41,tt7400694
+1664,Story,1998,Wes Anderson,Action|Sci-Fi|Fantasy,Action,52.1,3.36,0.46,tt7012309
+1665,Dark Heart,2010,George Lucas,Action,Action,142.8,3.42,0.93,tt5250496
+1666,Door Moon,1996,Federico Fellini,War|Documentary,War,65.2,3.2,0.52,tt5171231
+1667,Ultimate Fire Wall,2003,Chloé Zhao,Western|Children,Western,249.3,3.21,0.34,tt9902589
+1668,Great Light Revelation,1981,Terrence Malick,Mystery|Action|Horror,Mystery,77.4,3.32,0.39,tt626788
+1669,Last Wall Mountain,1997,Ang Lee,Adventure|Action|Crime,Adventure,25.3,3.39,1.04,tt6115793
+1670,Walking Storm Castle,1984,Christopher Nolan,Film-Noir|Drama,Film-Noir,51.4,3.27,0.68,tt4494145
+1671,Mission,2004,Ingmar Bergman,Drama|Action|Comedy|Sci-Fi|Western,Drama,199.2,3.36,1.02,tt892611
+1672,A Protocol Ocean,2011,James Cameron,Musical|Documentary|Action,Musical,228.7,3.27,0.77,tt6599536
+1673,Broken Ice,1984,François Truffaut,Film-Noir|Romance|Sci-Fi|Western|Action,Film-Noir,42.7,3.29,0.56,tt427250
+1674,Garden,2013,Christopher Nolan,Documentary,Documentary,112.7,3.2,0.56,tt2161504
+1675,Great Light Ice,1976,John McTiernan,Adventure|Mystery|Thriller,Adventure,4.5,3.33,0.56,tt7178969
+1676,Leaving Mountain,2007,Alfonso Cuarón,Adventure|Mystery,Adventure,44.0,3.34,0.86,tt2060067
+1677,Hidden Code,2021,Wes Anderson,Romance|Crime,Romance,54.2,3.36,0.98,tt2195208
+1678,Sun Signal,1997,François Truffaut,Fantasy|Thriller|Film-Noir,Fantasy,41.0,3.25,0.44,tt9179558
+1679,Standing Wind Storm,2015,Pedro Almodóvar,Drama|Western,Drama,85.0,3.29,0.57,tt1472974
+1680,Light Moon,1987,James Cameron,Adventure|Action,Adventure,60.6,3.41,0.74,tt3201014
+1681,Heart,2020,Jordan Peele,Comedy|Sci-Fi|Thriller|Animation,Comedy,112.1,3.36,0.56,tt9253276
+1682,Code Wind,2001,Ang Lee,Crime|Film-Noir,Crime,50.9,3.24,0.64,tt2447855

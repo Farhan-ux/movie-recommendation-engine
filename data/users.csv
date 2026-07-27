@@ -1,0 +1,944 @@
+user_id,age,gender,occupation,location,user_type,genre_bias,rating_mean,rating_std,activity_level
+1,40,F,doctor,Nashville,casual,{},3.5,0.8,0.3
+2,33,M,musician,Miami,casual,{},3.5,0.8,0.3
+3,42,F,accountant,Sydney,casual,{},3.5,0.8,0.3
+4,53,M,nurse,Chicago,casual,{},3.5,0.8,0.3
+5,32,M,salesman,Los Angeles,casual,{},3.5,0.8,0.3
+6,32,M,accountant,Austin,casual,{},3.5,0.8,0.3
+7,53,M,programmer,Minneapolis,casual,{},3.5,0.8,0.3
+8,44,F,manager,Denver,casual,{},3.5,0.8,0.3
+9,29,F,writer,Portland,casual,{},3.5,0.8,0.3
+10,41,M,accountant,Phoenix,casual,{},3.5,0.8,0.3
+11,29,F,nurse,Tokyo,casual,{},3.5,0.8,0.3
+12,29,F,doctor,Minneapolis,casual,{},3.5,0.8,0.3
+13,37,M,accountant,Paris,casual,{},3.5,0.8,0.3
+14,18,F,journalist,Minneapolis,casual,{},3.5,0.8,0.3
+15,18,M,programmer,Austin,casual,{},3.5,0.8,0.3
+16,28,M,engineer,Miami,casual,{},3.5,0.8,0.3
+17,22,M,chef,Tokyo,casual,{},3.5,0.8,0.3
+18,38,M,writer,Seattle,casual,{},3.5,0.8,0.3
+19,24,M,musician,Seattle,casual,{},3.5,0.8,0.3
+20,18,F,teacher,Chicago,casual,{},3.5,0.8,0.3
+21,52,M,writer,Tokyo,casual,{},3.5,0.8,0.3
+22,32,M,architect,Los Angeles,casual,{},3.5,0.8,0.3
+23,35,F,musician,Berlin,casual,{},3.5,0.8,0.3
+24,18,M,photographer,Chicago,casual,{},3.5,0.8,0.3
+25,28,F,artist,London,casual,{},3.5,0.8,0.3
+26,36,F,scientist,New York,casual,{},3.5,0.8,0.3
+27,21,F,photographer,Atlanta,casual,{},3.5,0.8,0.3
+28,39,M,salesman,Chicago,casual,{},3.5,0.8,0.3
+29,27,F,artist,Houston,casual,{},3.5,0.8,0.3
+30,31,F,manager,Atlanta,casual,{},3.5,0.8,0.3
+31,27,F,scientist,Miami,casual,{},3.5,0.8,0.3
+32,57,M,chef,Tokyo,casual,{},3.5,0.8,0.3
+33,34,M,doctor,Tokyo,casual,{},3.5,0.8,0.3
+34,22,M,accountant,Atlanta,casual,{},3.5,0.8,0.3
+35,44,F,scientist,Austin,casual,{},3.5,0.8,0.3
+36,20,F,designer,London,casual,{},3.5,0.8,0.3
+37,37,M,chef,Minneapolis,casual,{},3.5,0.8,0.3
+38,18,F,artist,Paris,casual,{},3.5,0.8,0.3
+39,19,F,journalist,Chicago,casual,{},3.5,0.8,0.3
+40,37,F,writer,Seattle,casual,{},3.5,0.8,0.3
+41,43,F,lawyer,Paris,casual,{},3.5,0.8,0.3
+42,37,F,designer,Atlanta,casual,{},3.5,0.8,0.3
+43,33,F,salesman,Los Angeles,casual,{},3.5,0.8,0.3
+44,31,M,engineer,Houston,casual,{},3.5,0.8,0.3
+45,18,M,photographer,Sydney,casual,{},3.5,0.8,0.3
+46,26,F,chef,Boston,casual,{},3.5,0.8,0.3
+47,29,M,photographer,Boston,casual,{},3.5,0.8,0.3
+48,47,F,artist,Houston,casual,{},3.5,0.8,0.3
+49,39,M,photographer,Sydney,casual,{},3.5,0.8,0.3
+50,18,F,musician,Austin,casual,{},3.5,0.8,0.3
+51,38,F,artist,Austin,casual,{},3.5,0.8,0.3
+52,30,F,programmer,Tokyo,casual,{},3.5,0.8,0.3
+53,26,F,librarian,Sydney,casual,{},3.5,0.8,0.3
+54,42,F,journalist,Portland,casual,{},3.5,0.8,0.3
+55,47,F,artist,Berlin,casual,{},3.5,0.8,0.3
+56,46,F,chef,Miami,casual,{},3.5,0.8,0.3
+57,24,F,musician,Phoenix,casual,{},3.5,0.8,0.3
+58,31,M,journalist,Los Angeles,casual,{},3.5,0.8,0.3
+59,38,M,lawyer,Chicago,casual,{},3.5,0.8,0.3
+60,46,F,journalist,Minneapolis,casual,{},3.5,0.8,0.3
+61,29,M,lawyer,Austin,casual,{},3.5,0.8,0.3
+62,32,M,librarian,Minneapolis,casual,{},3.5,0.8,0.3
+63,21,M,nurse,New York,casual,{},3.5,0.8,0.3
+64,20,F,journalist,Tokyo,casual,{},3.5,0.8,0.3
+65,44,F,programmer,Miami,casual,{},3.5,0.8,0.3
+66,51,M,programmer,Seattle,casual,{},3.5,0.8,0.3
+67,34,F,chef,San Francisco,casual,{},3.5,0.8,0.3
+68,47,F,musician,Houston,casual,{},3.5,0.8,0.3
+69,39,M,artist,Seattle,casual,{},3.5,0.8,0.3
+70,27,M,scientist,Tokyo,casual,{},3.5,0.8,0.3
+71,39,F,architect,Berlin,casual,{},3.5,0.8,0.3
+72,53,M,teacher,Paris,casual,{},3.5,0.8,0.3
+73,34,M,librarian,London,casual,{},3.5,0.8,0.3
+74,53,M,programmer,Miami,casual,{},3.5,0.8,0.3
+75,18,M,student,Sydney,casual,{},3.5,0.8,0.3
+76,44,M,doctor,Minneapolis,casual,{},3.5,0.8,0.3
+77,36,F,journalist,Los Angeles,casual,{},3.5,0.8,0.3
+78,31,F,salesman,Phoenix,casual,{},3.5,0.8,0.3
+79,36,F,architect,Paris,casual,{},3.5,0.8,0.3
+80,18,M,writer,Portland,casual,{},3.5,0.8,0.3
+81,32,M,salesman,Tokyo,casual,{},3.5,0.8,0.3
+82,39,M,nurse,New York,casual,{},3.5,0.8,0.3
+83,52,F,scientist,Phoenix,casual,{},3.5,0.8,0.3
+84,28,F,student,Houston,casual,{},3.5,0.8,0.3
+85,25,M,journalist,Boston,casual,{},3.5,0.8,0.3
+86,28,M,student,Boston,casual,{},3.5,0.8,0.3
+87,45,M,journalist,London,casual,{},3.5,0.8,0.3
+88,38,F,lawyer,Miami,casual,{},3.5,0.8,0.3
+89,28,F,doctor,Boston,casual,{},3.5,0.8,0.3
+90,41,F,engineer,Paris,casual,{},3.5,0.8,0.3
+91,36,M,musician,Miami,casual,{},3.5,0.8,0.3
+92,46,M,musician,Houston,casual,{},3.5,0.8,0.3
+93,26,M,manager,Miami,casual,{},3.5,0.8,0.3
+94,31,M,lawyer,Austin,casual,{},3.5,0.8,0.3
+95,30,M,nurse,Seattle,casual,{},3.5,0.8,0.3
+96,18,F,teacher,Miami,casual,{},3.5,0.8,0.3
+97,38,F,scientist,Nashville,casual,{},3.5,0.8,0.3
+98,38,F,lawyer,Minneapolis,casual,{},3.5,0.8,0.3
+99,35,M,scientist,Portland,casual,{},3.5,0.8,0.3
+100,32,F,journalist,Boston,casual,{},3.5,0.8,0.3
+101,18,M,accountant,Boston,casual,{},3.5,0.8,0.3
+102,29,M,student,Miami,casual,{},3.5,0.8,0.3
+103,30,F,architect,Chicago,casual,{},3.5,0.8,0.3
+104,25,F,manager,Minneapolis,casual,{},3.5,0.8,0.3
+105,33,M,teacher,Miami,casual,{},3.5,0.8,0.3
+106,39,F,designer,Boston,casual,{},3.5,0.8,0.3
+107,57,F,journalist,San Francisco,casual,{},3.5,0.8,0.3
+108,37,F,accountant,Houston,casual,{},3.5,0.8,0.3
+109,38,M,designer,Austin,casual,{},3.5,0.8,0.3
+110,34,M,designer,Sydney,casual,{},3.5,0.8,0.3
+111,18,M,lawyer,Tokyo,casual,{},3.5,0.8,0.3
+112,34,M,chef,London,casual,{},3.5,0.8,0.3
+113,35,M,nurse,New York,casual,{},3.5,0.8,0.3
+114,64,M,photographer,Sydney,casual,{},3.5,0.8,0.3
+115,32,F,designer,Atlanta,casual,{},3.5,0.8,0.3
+116,38,M,salesman,Boston,casual,{},3.5,0.8,0.3
+117,34,F,artist,Tokyo,casual,{},3.5,0.8,0.3
+118,20,M,designer,Denver,casual,{},3.5,0.8,0.3
+119,48,F,teacher,Atlanta,casual,{},3.5,0.8,0.3
+120,44,M,engineer,Houston,casual,{},3.5,0.8,0.3
+121,44,F,salesman,Seattle,casual,{},3.5,0.8,0.3
+122,24,F,photographer,Austin,casual,{},3.5,0.8,0.3
+123,51,F,programmer,Los Angeles,casual,{},3.5,0.8,0.3
+124,18,F,doctor,Los Angeles,casual,{},3.5,0.8,0.3
+125,42,M,photographer,Berlin,casual,{},3.5,0.8,0.3
+126,61,M,lawyer,London,casual,{},3.5,0.8,0.3
+127,23,M,student,Denver,casual,{},3.5,0.8,0.3
+128,28,M,chef,Atlanta,casual,{},3.5,0.8,0.3
+129,36,M,architect,Phoenix,casual,{},3.5,0.8,0.3
+130,28,M,programmer,Denver,casual,{},3.5,0.8,0.3
+131,18,F,nurse,Houston,casual,{},3.5,0.8,0.3
+132,35,M,journalist,Miami,casual,{},3.5,0.8,0.3
+133,22,M,student,Paris,casual,{},3.5,0.8,0.3
+134,40,F,journalist,Los Angeles,casual,{},3.5,0.8,0.3
+135,23,F,chef,Nashville,casual,{},3.5,0.8,0.3
+136,53,F,librarian,New York,casual,{},3.5,0.8,0.3
+137,25,M,artist,Tokyo,casual,{},3.5,0.8,0.3
+138,31,F,librarian,Tokyo,casual,{},3.5,0.8,0.3
+139,44,F,programmer,Miami,casual,{},3.5,0.8,0.3
+140,20,F,doctor,Boston,casual,{},3.5,0.8,0.3
+141,37,F,photographer,Minneapolis,casual,{},3.5,0.8,0.3
+142,50,M,chef,Houston,casual,{},3.5,0.8,0.3
+143,18,F,programmer,Seattle,casual,{},3.5,0.8,0.3
+144,37,M,architect,Berlin,casual,{},3.5,0.8,0.3
+145,38,M,doctor,Nashville,casual,{},3.5,0.8,0.3
+146,44,F,engineer,Seattle,casual,{},3.5,0.8,0.3
+147,20,F,scientist,Paris,casual,{},3.5,0.8,0.3
+148,19,M,musician,London,casual,{},3.5,0.8,0.3
+149,41,M,photographer,London,casual,{},3.5,0.8,0.3
+150,38,F,accountant,Tokyo,casual,{},3.5,0.8,0.3
+151,38,M,writer,Seattle,casual,{},3.5,0.8,0.3
+152,39,F,manager,London,casual,{},3.5,0.8,0.3
+153,26,F,student,Denver,casual,{},3.5,0.8,0.3
+154,37,M,writer,New York,casual,{},3.5,0.8,0.3
+155,38,M,librarian,Houston,casual,{},3.5,0.8,0.3
+156,26,F,scientist,Tokyo,casual,{},3.5,0.8,0.3
+157,57,F,student,San Francisco,casual,{},3.5,0.8,0.3
+158,40,M,designer,Phoenix,casual,{},3.5,0.8,0.3
+159,20,F,programmer,San Francisco,casual,{},3.5,0.8,0.3
+160,42,M,programmer,Chicago,casual,{},3.5,0.8,0.3
+161,23,M,writer,Chicago,casual,{},3.5,0.8,0.3
+162,44,M,accountant,Minneapolis,casual,{},3.5,0.8,0.3
+163,48,F,lawyer,New York,casual,{},3.5,0.8,0.3
+164,25,F,programmer,Chicago,casual,{},3.5,0.8,0.3
+165,46,M,engineer,London,casual,{},3.5,0.8,0.3
+166,39,F,doctor,Paris,casual,{},3.5,0.8,0.3
+167,44,M,artist,Denver,casual,{},3.5,0.8,0.3
+168,57,F,writer,Berlin,casual,{},3.5,0.8,0.3
+169,32,M,engineer,Sydney,casual,{},3.5,0.8,0.3
+170,25,F,librarian,Austin,casual,{},3.5,0.8,0.3
+171,24,M,lawyer,Phoenix,casual,{},3.5,0.8,0.3
+172,25,F,photographer,Minneapolis,casual,{},3.5,0.8,0.3
+173,34,M,journalist,Berlin,casual,{},3.5,0.8,0.3
+174,39,F,lawyer,Nashville,casual,{},3.5,0.8,0.3
+175,38,F,journalist,Atlanta,casual,{},3.5,0.8,0.3
+176,44,M,artist,San Francisco,casual,{},3.5,0.8,0.3
+177,35,F,teacher,London,casual,{},3.5,0.8,0.3
+178,52,F,lawyer,San Francisco,casual,{},3.5,0.8,0.3
+179,31,F,student,Denver,casual,{},3.5,0.8,0.3
+180,65,M,artist,Atlanta,casual,{},3.5,0.8,0.3
+181,42,M,doctor,Berlin,casual,{},3.5,0.8,0.3
+182,24,M,engineer,Seattle,casual,{},3.5,0.8,0.3
+183,22,F,designer,Tokyo,casual,{},3.5,0.8,0.3
+184,40,F,doctor,Nashville,casual,{},3.5,0.8,0.3
+185,32,M,engineer,London,casual,{},3.5,0.8,0.3
+186,43,M,lawyer,Berlin,casual,{},3.5,0.8,0.3
+187,40,F,nurse,San Francisco,casual,{},3.5,0.8,0.3
+188,34,M,lawyer,Los Angeles,casual,{},3.5,0.8,0.3
+189,24,M,librarian,Miami,casual,{},3.5,0.8,0.3
+190,18,M,designer,Atlanta,casual,{},3.5,0.8,0.3
+191,29,M,teacher,Paris,casual,{},3.5,0.8,0.3
+192,45,F,scientist,Atlanta,casual,{},3.5,0.8,0.3
+193,37,M,student,Miami,casual,{},3.5,0.8,0.3
+194,20,F,chef,Sydney,casual,{},3.5,0.8,0.3
+195,37,F,student,Los Angeles,casual,{},3.5,0.8,0.3
+196,39,M,chef,Boston,casual,{},3.5,0.8,0.3
+197,24,M,salesman,Paris,casual,{},3.5,0.8,0.3
+198,36,M,student,Minneapolis,casual,{},3.5,0.8,0.3
+199,35,M,librarian,Minneapolis,casual,{},3.5,0.8,0.3
+200,21,M,scientist,Los Angeles,casual,{},3.5,0.8,0.3
+201,39,F,artist,San Francisco,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+202,41,M,doctor,Seattle,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+203,47,F,journalist,Los Angeles,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+204,47,F,teacher,Nashville,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+205,18,F,lawyer,San Francisco,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+206,23,M,student,Denver,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+207,41,F,programmer,Atlanta,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+208,41,M,chef,Houston,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+209,41,M,photographer,Chicago,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+210,65,F,student,Minneapolis,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+211,41,F,manager,Boston,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+212,48,F,engineer,Phoenix,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+213,46,M,manager,Austin,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+214,42,M,artist,Portland,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+215,31,M,teacher,Nashville,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+216,44,M,lawyer,Miami,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+217,25,M,scientist,Paris,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+218,32,F,teacher,Phoenix,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+219,29,M,journalist,Denver,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+220,35,F,nurse,London,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+221,62,M,designer,Sydney,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+222,18,M,scientist,San Francisco,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+223,43,F,accountant,Miami,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+224,18,M,writer,Phoenix,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+225,29,F,architect,Chicago,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+226,48,F,librarian,Austin,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+227,35,M,lawyer,Denver,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+228,22,F,accountant,Paris,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+229,26,F,doctor,Nashville,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+230,43,M,lawyer,Houston,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+231,26,M,journalist,Houston,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+232,37,F,photographer,Paris,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+233,35,M,artist,Atlanta,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+234,27,F,manager,Sydney,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+235,60,F,programmer,London,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+236,42,F,musician,Atlanta,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+237,18,M,scientist,Minneapolis,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+238,37,F,engineer,New York,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+239,27,F,manager,Minneapolis,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+240,45,F,student,Tokyo,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+241,25,M,nurse,Berlin,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+242,33,M,journalist,Houston,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+243,41,M,chef,Austin,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+244,45,M,teacher,Atlanta,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+245,20,F,engineer,Los Angeles,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+246,30,F,journalist,Tokyo,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+247,29,M,designer,Sydney,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+248,27,M,scientist,Miami,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+249,56,M,programmer,Berlin,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+250,39,F,musician,Atlanta,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+251,19,F,nurse,Los Angeles,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+252,46,M,doctor,Boston,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+253,60,F,salesman,Denver,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+254,47,F,artist,Phoenix,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+255,18,M,artist,Chicago,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+256,29,M,scientist,London,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+257,50,M,student,Portland,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+258,26,F,student,Seattle,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+259,40,M,student,Los Angeles,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+260,44,M,student,Berlin,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+261,23,F,writer,Austin,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+262,34,F,nurse,Boston,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+263,18,M,librarian,New York,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+264,22,M,musician,Tokyo,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+265,31,M,doctor,Denver,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+266,20,M,designer,New York,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+267,54,M,journalist,Chicago,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+268,18,F,journalist,Phoenix,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+269,29,M,lawyer,London,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+270,36,M,nurse,Paris,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+271,52,F,librarian,Los Angeles,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+272,18,F,student,Berlin,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+273,48,F,manager,Berlin,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+274,35,M,photographer,Atlanta,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+275,23,F,programmer,Nashville,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+276,40,M,engineer,Los Angeles,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+277,37,M,librarian,Paris,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+278,27,F,writer,Boston,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+279,35,F,doctor,Houston,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+280,30,M,nurse,Chicago,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+281,36,M,musician,Chicago,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+282,42,F,teacher,Sydney,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+283,54,F,programmer,Miami,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+284,20,M,journalist,Austin,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+285,60,M,student,Seattle,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+286,18,F,student,Chicago,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+287,33,F,scientist,Miami,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+288,42,M,programmer,Atlanta,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+289,38,F,student,Minneapolis,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+290,27,F,designer,Paris,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+291,32,F,manager,Paris,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+292,29,F,designer,Atlanta,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+293,27,F,lawyer,Los Angeles,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+294,45,M,engineer,Berlin,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+295,39,M,programmer,New York,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+296,26,M,photographer,Chicago,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+297,45,M,lawyer,Boston,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+298,38,F,librarian,Austin,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+299,44,M,lawyer,Nashville,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+300,42,M,engineer,Tokyo,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+301,25,F,musician,Chicago,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+302,28,F,programmer,Miami,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+303,43,M,nurse,Boston,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+304,42,F,scientist,Atlanta,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+305,34,F,artist,Boston,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+306,36,F,nurse,New York,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+307,50,M,manager,Chicago,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+308,27,M,librarian,Houston,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+309,41,M,photographer,Miami,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+310,32,M,photographer,Houston,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+311,32,F,teacher,San Francisco,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+312,48,F,accountant,Paris,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+313,44,M,manager,Nashville,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+314,44,M,engineer,Los Angeles,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+315,50,F,librarian,San Francisco,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+316,35,M,engineer,Denver,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+317,43,F,architect,New York,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+318,31,M,teacher,Phoenix,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+319,38,M,musician,Phoenix,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+320,33,F,teacher,New York,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+321,36,M,artist,Seattle,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+322,42,M,journalist,Atlanta,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+323,25,M,accountant,Chicago,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+324,60,M,student,Denver,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+325,22,F,student,London,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+326,20,F,architect,Miami,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+327,48,M,programmer,Austin,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+328,44,F,engineer,Austin,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+329,42,M,lawyer,Minneapolis,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+330,42,F,writer,Austin,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+331,34,F,student,Houston,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+332,24,M,salesman,Boston,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+333,35,M,accountant,London,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+334,26,M,manager,London,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+335,46,M,programmer,Boston,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+336,33,F,photographer,Atlanta,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+337,25,M,chef,Atlanta,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+338,31,M,artist,Miami,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+339,39,M,lawyer,Minneapolis,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+340,28,M,designer,Minneapolis,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+341,25,M,musician,Nashville,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+342,37,F,designer,Portland,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+343,37,F,lawyer,Phoenix,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+344,28,F,teacher,Sydney,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+345,29,F,architect,Berlin,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+346,37,F,musician,Denver,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+347,18,F,chef,Minneapolis,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+348,18,M,artist,Paris,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+349,26,M,scientist,Portland,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+350,32,M,engineer,Atlanta,critic,"{'Drama': 0.5, 'Film-Noir': 0.3, 'Documentary': 0.4}",3.0,1.0,0.7
+351,38,M,musician,Austin,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+352,52,F,manager,Phoenix,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+353,45,M,writer,Miami,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+354,33,F,scientist,Austin,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+355,34,M,manager,Atlanta,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+356,22,F,photographer,Phoenix,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+357,34,M,lawyer,Chicago,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+358,31,F,architect,Denver,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+359,38,F,artist,Portland,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+360,25,F,journalist,San Francisco,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+361,41,M,designer,Denver,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+362,53,F,teacher,Houston,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+363,33,M,librarian,London,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+364,39,M,photographer,Berlin,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+365,43,M,musician,Phoenix,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+366,30,F,writer,New York,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+367,37,F,writer,Austin,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+368,35,M,salesman,Paris,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+369,36,F,musician,Tokyo,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+370,25,M,teacher,Tokyo,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+371,35,F,journalist,Atlanta,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+372,40,M,designer,Nashville,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+373,52,F,student,Portland,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+374,46,M,doctor,Los Angeles,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+375,60,M,teacher,San Francisco,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+376,25,F,manager,Seattle,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+377,45,F,teacher,San Francisco,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+378,37,M,student,Houston,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+379,61,F,engineer,Austin,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+380,25,F,student,Boston,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+381,24,F,lawyer,Houston,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+382,27,F,engineer,Los Angeles,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+383,18,M,artist,Los Angeles,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+384,28,M,doctor,Sydney,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+385,25,F,photographer,Paris,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+386,36,M,teacher,Chicago,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+387,39,F,engineer,New York,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+388,57,M,manager,London,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+389,46,M,writer,Houston,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+390,28,F,doctor,Paris,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+391,24,F,photographer,Atlanta,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+392,40,M,doctor,Nashville,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+393,19,M,accountant,Sydney,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+394,56,M,musician,Denver,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+395,49,M,journalist,Austin,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+396,29,F,musician,Miami,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+397,18,F,student,Houston,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+398,51,M,scientist,Minneapolis,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+399,33,F,writer,Miami,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+400,49,M,doctor,New York,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+401,18,F,artist,Berlin,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+402,27,F,musician,New York,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+403,35,F,lawyer,Minneapolis,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+404,35,M,writer,Minneapolis,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+405,29,M,architect,Houston,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+406,42,F,student,Berlin,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+407,22,M,librarian,London,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+408,33,M,lawyer,Seattle,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+409,36,F,programmer,London,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+410,41,F,doctor,Berlin,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+411,43,M,chef,Miami,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+412,21,M,engineer,Minneapolis,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+413,18,F,photographer,Houston,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+414,50,M,artist,Austin,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+415,38,M,photographer,Portland,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+416,26,F,nurse,Tokyo,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+417,53,M,student,San Francisco,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+418,36,F,manager,Seattle,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+419,49,M,scientist,Nashville,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+420,35,M,artist,Houston,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+421,59,F,journalist,Los Angeles,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+422,56,F,librarian,Nashville,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+423,32,F,nurse,Denver,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+424,46,F,chef,New York,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+425,42,F,nurse,Portland,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+426,51,M,architect,Sydney,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+427,23,M,writer,Paris,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+428,43,F,lawyer,Chicago,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+429,47,F,engineer,Houston,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+430,18,F,manager,Phoenix,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+431,20,F,teacher,New York,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+432,18,F,student,Seattle,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+433,31,M,accountant,Los Angeles,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+434,43,F,artist,Austin,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+435,53,M,doctor,Sydney,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+436,35,M,journalist,Phoenix,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+437,54,F,photographer,Austin,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+438,18,M,writer,New York,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+439,18,M,manager,Houston,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+440,34,F,librarian,Chicago,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+441,39,M,salesman,Boston,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+442,34,M,lawyer,Houston,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+443,18,F,teacher,Nashville,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+444,33,F,accountant,Berlin,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+445,19,F,manager,Nashville,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+446,43,M,writer,Sydney,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+447,39,F,writer,Austin,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+448,23,M,teacher,New York,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+449,28,F,student,Houston,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+450,22,F,chef,Atlanta,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+451,34,F,lawyer,London,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+452,46,F,doctor,Miami,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+453,23,F,writer,Berlin,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+454,41,F,salesman,Houston,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+455,28,M,photographer,Chicago,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+456,25,F,chef,Miami,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+457,33,M,lawyer,Boston,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+458,22,F,journalist,London,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+459,28,M,salesman,Portland,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+460,20,F,lawyer,Nashville,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+461,58,M,librarian,Minneapolis,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+462,35,M,writer,Nashville,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+463,26,M,lawyer,Austin,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+464,37,F,architect,Portland,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+465,33,F,architect,Minneapolis,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+466,32,F,lawyer,Los Angeles,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+467,42,F,teacher,Minneapolis,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+468,44,M,student,Minneapolis,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+469,28,M,engineer,Tokyo,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+470,28,F,doctor,Portland,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+471,31,F,programmer,London,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+472,18,M,chef,Los Angeles,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+473,18,M,doctor,London,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+474,51,F,manager,Boston,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+475,54,M,artist,Minneapolis,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+476,32,F,teacher,Austin,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+477,41,F,nurse,San Francisco,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+478,38,F,engineer,San Francisco,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+479,65,M,salesman,Denver,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+480,48,F,musician,Nashville,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+481,33,M,nurse,San Francisco,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+482,23,F,engineer,Minneapolis,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+483,18,F,architect,Denver,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+484,37,M,student,Minneapolis,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+485,25,F,scientist,Phoenix,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+486,18,F,teacher,Seattle,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+487,27,F,scientist,Berlin,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+488,22,F,chef,Atlanta,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+489,55,M,accountant,Sydney,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+490,45,M,scientist,Tokyo,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+491,34,F,musician,London,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+492,52,M,architect,New York,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+493,35,F,musician,Tokyo,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+494,24,F,journalist,Boston,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+495,53,M,engineer,Miami,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+496,41,F,writer,Denver,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+497,22,M,accountant,New York,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+498,32,M,chef,Seattle,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+499,24,F,teacher,Miami,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+500,18,F,architect,Denver,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+501,46,M,salesman,Seattle,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+502,57,F,architect,Minneapolis,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+503,18,M,chef,Tokyo,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+504,41,F,chef,Miami,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+505,27,F,programmer,San Francisco,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+506,29,F,teacher,Paris,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+507,27,M,writer,Tokyo,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+508,24,F,lawyer,San Francisco,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+509,35,F,scientist,Nashville,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+510,25,M,nurse,Seattle,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+511,38,M,engineer,San Francisco,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+512,34,M,lawyer,London,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+513,32,M,doctor,Chicago,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+514,24,F,accountant,London,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+515,28,F,librarian,Houston,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+516,44,F,doctor,Atlanta,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+517,41,M,engineer,Austin,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+518,23,M,librarian,Berlin,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+519,36,F,doctor,Austin,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+520,44,F,photographer,Nashville,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+521,18,M,engineer,Portland,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+522,41,M,doctor,Atlanta,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+523,27,M,scientist,Paris,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+524,41,M,artist,New York,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+525,25,M,architect,Paris,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+526,18,M,doctor,Denver,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+527,18,M,designer,Denver,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+528,35,F,teacher,Los Angeles,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+529,38,F,photographer,New York,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+530,24,M,nurse,Minneapolis,action_fan,"{'Action': 0.7, 'Thriller': 0.5, 'Sci-Fi': 0.4}",3.8,0.6,0.6
+531,42,M,teacher,Nashville,romance_fan,"{'Romance': 0.7, 'Drama': 0.4, 'Musical': 0.3}",3.7,0.5,0.5
+532,18,F,engineer,Miami,romance_fan,"{'Romance': 0.7, 'Drama': 0.4, 'Musical': 0.3}",3.7,0.5,0.5
+533,34,M,manager,Paris,romance_fan,"{'Romance': 0.7, 'Drama': 0.4, 'Musical': 0.3}",3.7,0.5,0.5
+534,20,F,architect,Minneapolis,romance_fan,"{'Romance': 0.7, 'Drama': 0.4, 'Musical': 0.3}",3.7,0.5,0.5
+535,27,F,programmer,Nashville,romance_fan,"{'Romance': 0.7, 'Drama': 0.4, 'Musical': 0.3}",3.7,0.5,0.5
+536,35,M,nurse,San Francisco,romance_fan,"{'Romance': 0.7, 'Drama': 0.4, 'Musical': 0.3}",3.7,0.5,0.5
+537,24,M,architect,Boston,romance_fan,"{'Romance': 0.7, 'Drama': 0.4, 'Musical': 0.3}",3.7,0.5,0.5
+538,30,F,journalist,Los Angeles,romance_fan,"{'Romance': 0.7, 'Drama': 0.4, 'Musical': 0.3}",3.7,0.5,0.5
+539,47,M,salesman,Denver,romance_fan,"{'Romance': 0.7, 'Drama': 0.4, 'Musical': 0.3}",3.7,0.5,0.5
+540,28,F,accountant,Sydney,romance_fan,"{'Romance': 0.7, 'Drama': 0.4, 'Musical': 0.3}",3.7,0.5,0.5
+541,45,F,librarian,Boston,romance_fan,"{'Romance': 0.7, 'Drama': 0.4, 'Musical': 0.3}",3.7,0.5,0.5
+542,21,F,artist,London,romance_fan,"{'Romance': 0.7, 'Drama': 0.4, 'Musical': 0.3}",3.7,0.5,0.5
+543,41,F,teacher,San Francisco,romance_fan,"{'Romance': 0.7, 'Drama': 0.4, 'Musical': 0.3}",3.7,0.5,0.5
+544,52,M,writer,Portland,romance_fan,"{'Romance': 0.7, 'Drama': 0.4, 'Musical': 0.3}",3.7,0.5,0.5
+545,18,F,journalist,Atlanta,romance_fan,"{'Romance': 0.7, 'Drama': 0.4, 'Musical': 0.3}",3.7,0.5,0.5
+546,25,F,architect,Atlanta,romance_fan,"{'Romance': 0.7, 'Drama': 0.4, 'Musical': 0.3}",3.7,0.5,0.5
+547,41,F,salesman,San Francisco,romance_fan,"{'Romance': 0.7, 'Drama': 0.4, 'Musical': 0.3}",3.7,0.5,0.5
+548,32,M,photographer,Austin,romance_fan,"{'Romance': 0.7, 'Drama': 0.4, 'Musical': 0.3}",3.7,0.5,0.5
+549,39,M,journalist,London,romance_fan,"{'Romance': 0.7, 'Drama': 0.4, 'Musical': 0.3}",3.7,0.5,0.5
+550,27,M,journalist,Portland,romance_fan,"{'Romance': 0.7, 'Drama': 0.4, 'Musical': 0.3}",3.7,0.5,0.5
+551,36,F,student,Tokyo,romance_fan,"{'Romance': 0.7, 'Drama': 0.4, 'Musical': 0.3}",3.7,0.5,0.5
+552,33,F,student,Atlanta,romance_fan,"{'Romance': 0.7, 'Drama': 0.4, 'Musical': 0.3}",3.7,0.5,0.5
+553,49,M,architect,New York,romance_fan,"{'Romance': 0.7, 'Drama': 0.4, 'Musical': 0.3}",3.7,0.5,0.5
+554,38,F,student,Houston,romance_fan,"{'Romance': 0.7, 'Drama': 0.4, 'Musical': 0.3}",3.7,0.5,0.5
+555,39,F,artist,San Francisco,romance_fan,"{'Romance': 0.7, 'Drama': 0.4, 'Musical': 0.3}",3.7,0.5,0.5
+556,30,M,manager,Boston,romance_fan,"{'Romance': 0.7, 'Drama': 0.4, 'Musical': 0.3}",3.7,0.5,0.5
+557,29,F,photographer,Paris,romance_fan,"{'Romance': 0.7, 'Drama': 0.4, 'Musical': 0.3}",3.7,0.5,0.5
+558,29,F,artist,San Francisco,romance_fan,"{'Romance': 0.7, 'Drama': 0.4, 'Musical': 0.3}",3.7,0.5,0.5
+559,39,M,writer,Seattle,romance_fan,"{'Romance': 0.7, 'Drama': 0.4, 'Musical': 0.3}",3.7,0.5,0.5
+560,29,F,artist,Boston,romance_fan,"{'Romance': 0.7, 'Drama': 0.4, 'Musical': 0.3}",3.7,0.5,0.5
+561,38,F,lawyer,Portland,romance_fan,"{'Romance': 0.7, 'Drama': 0.4, 'Musical': 0.3}",3.7,0.5,0.5
+562,59,F,engineer,Houston,romance_fan,"{'Romance': 0.7, 'Drama': 0.4, 'Musical': 0.3}",3.7,0.5,0.5
+563,45,M,manager,Miami,romance_fan,"{'Romance': 0.7, 'Drama': 0.4, 'Musical': 0.3}",3.7,0.5,0.5
+564,31,F,designer,Paris,romance_fan,"{'Romance': 0.7, 'Drama': 0.4, 'Musical': 0.3}",3.7,0.5,0.5
+565,49,M,scientist,Sydney,romance_fan,"{'Romance': 0.7, 'Drama': 0.4, 'Musical': 0.3}",3.7,0.5,0.5
+566,30,M,writer,Seattle,romance_fan,"{'Romance': 0.7, 'Drama': 0.4, 'Musical': 0.3}",3.7,0.5,0.5
+567,18,F,writer,Nashville,romance_fan,"{'Romance': 0.7, 'Drama': 0.4, 'Musical': 0.3}",3.7,0.5,0.5
+568,22,F,lawyer,New York,romance_fan,"{'Romance': 0.7, 'Drama': 0.4, 'Musical': 0.3}",3.7,0.5,0.5
+569,18,F,photographer,Boston,romance_fan,"{'Romance': 0.7, 'Drama': 0.4, 'Musical': 0.3}",3.7,0.5,0.5
+570,30,F,programmer,Denver,romance_fan,"{'Romance': 0.7, 'Drama': 0.4, 'Musical': 0.3}",3.7,0.5,0.5
+571,35,F,journalist,Los Angeles,romance_fan,"{'Romance': 0.7, 'Drama': 0.4, 'Musical': 0.3}",3.7,0.5,0.5
+572,55,M,librarian,Nashville,romance_fan,"{'Romance': 0.7, 'Drama': 0.4, 'Musical': 0.3}",3.7,0.5,0.5
+573,38,M,librarian,Sydney,romance_fan,"{'Romance': 0.7, 'Drama': 0.4, 'Musical': 0.3}",3.7,0.5,0.5
+574,32,M,doctor,Phoenix,romance_fan,"{'Romance': 0.7, 'Drama': 0.4, 'Musical': 0.3}",3.7,0.5,0.5
+575,44,M,designer,Seattle,romance_fan,"{'Romance': 0.7, 'Drama': 0.4, 'Musical': 0.3}",3.7,0.5,0.5
+576,18,F,manager,Paris,romance_fan,"{'Romance': 0.7, 'Drama': 0.4, 'Musical': 0.3}",3.7,0.5,0.5
+577,37,F,teacher,New York,romance_fan,"{'Romance': 0.7, 'Drama': 0.4, 'Musical': 0.3}",3.7,0.5,0.5
+578,44,F,programmer,Chicago,romance_fan,"{'Romance': 0.7, 'Drama': 0.4, 'Musical': 0.3}",3.7,0.5,0.5
+579,18,M,salesman,Sydney,romance_fan,"{'Romance': 0.7, 'Drama': 0.4, 'Musical': 0.3}",3.7,0.5,0.5
+580,48,F,artist,Nashville,romance_fan,"{'Romance': 0.7, 'Drama': 0.4, 'Musical': 0.3}",3.7,0.5,0.5
+581,39,F,writer,Houston,romance_fan,"{'Romance': 0.7, 'Drama': 0.4, 'Musical': 0.3}",3.7,0.5,0.5
+582,30,F,designer,Phoenix,romance_fan,"{'Romance': 0.7, 'Drama': 0.4, 'Musical': 0.3}",3.7,0.5,0.5
+583,42,M,programmer,London,romance_fan,"{'Romance': 0.7, 'Drama': 0.4, 'Musical': 0.3}",3.7,0.5,0.5
+584,62,F,musician,Nashville,romance_fan,"{'Romance': 0.7, 'Drama': 0.4, 'Musical': 0.3}",3.7,0.5,0.5
+585,37,F,lawyer,New York,romance_fan,"{'Romance': 0.7, 'Drama': 0.4, 'Musical': 0.3}",3.7,0.5,0.5
+586,37,F,writer,New York,romance_fan,"{'Romance': 0.7, 'Drama': 0.4, 'Musical': 0.3}",3.7,0.5,0.5
+587,29,F,artist,Berlin,romance_fan,"{'Romance': 0.7, 'Drama': 0.4, 'Musical': 0.3}",3.7,0.5,0.5
+588,24,F,lawyer,Denver,romance_fan,"{'Romance': 0.7, 'Drama': 0.4, 'Musical': 0.3}",3.7,0.5,0.5
+589,44,F,doctor,Chicago,romance_fan,"{'Romance': 0.7, 'Drama': 0.4, 'Musical': 0.3}",3.7,0.5,0.5
+590,24,M,salesman,Portland,romance_fan,"{'Romance': 0.7, 'Drama': 0.4, 'Musical': 0.3}",3.7,0.5,0.5
+591,35,F,programmer,Seattle,romance_fan,"{'Romance': 0.7, 'Drama': 0.4, 'Musical': 0.3}",3.7,0.5,0.5
+592,29,F,doctor,Austin,romance_fan,"{'Romance': 0.7, 'Drama': 0.4, 'Musical': 0.3}",3.7,0.5,0.5
+593,40,M,engineer,Tokyo,romance_fan,"{'Romance': 0.7, 'Drama': 0.4, 'Musical': 0.3}",3.7,0.5,0.5
+594,39,F,journalist,Minneapolis,romance_fan,"{'Romance': 0.7, 'Drama': 0.4, 'Musical': 0.3}",3.7,0.5,0.5
+595,47,F,librarian,Phoenix,romance_fan,"{'Romance': 0.7, 'Drama': 0.4, 'Musical': 0.3}",3.7,0.5,0.5
+596,28,M,programmer,Phoenix,romance_fan,"{'Romance': 0.7, 'Drama': 0.4, 'Musical': 0.3}",3.7,0.5,0.5
+597,31,M,musician,Berlin,romance_fan,"{'Romance': 0.7, 'Drama': 0.4, 'Musical': 0.3}",3.7,0.5,0.5
+598,23,M,programmer,Miami,romance_fan,"{'Romance': 0.7, 'Drama': 0.4, 'Musical': 0.3}",3.7,0.5,0.5
+599,29,F,student,Austin,romance_fan,"{'Romance': 0.7, 'Drama': 0.4, 'Musical': 0.3}",3.7,0.5,0.5
+600,39,F,architect,London,romance_fan,"{'Romance': 0.7, 'Drama': 0.4, 'Musical': 0.3}",3.7,0.5,0.5
+601,44,M,scientist,Seattle,romance_fan,"{'Romance': 0.7, 'Drama': 0.4, 'Musical': 0.3}",3.7,0.5,0.5
+602,23,M,journalist,Paris,romance_fan,"{'Romance': 0.7, 'Drama': 0.4, 'Musical': 0.3}",3.7,0.5,0.5
+603,45,F,accountant,Sydney,romance_fan,"{'Romance': 0.7, 'Drama': 0.4, 'Musical': 0.3}",3.7,0.5,0.5
+604,51,F,nurse,Berlin,romance_fan,"{'Romance': 0.7, 'Drama': 0.4, 'Musical': 0.3}",3.7,0.5,0.5
+605,39,M,programmer,Los Angeles,romance_fan,"{'Romance': 0.7, 'Drama': 0.4, 'Musical': 0.3}",3.7,0.5,0.5
+606,57,M,accountant,Tokyo,romance_fan,"{'Romance': 0.7, 'Drama': 0.4, 'Musical': 0.3}",3.7,0.5,0.5
+607,25,M,photographer,San Francisco,romance_fan,"{'Romance': 0.7, 'Drama': 0.4, 'Musical': 0.3}",3.7,0.5,0.5
+608,20,M,chef,Phoenix,romance_fan,"{'Romance': 0.7, 'Drama': 0.4, 'Musical': 0.3}",3.7,0.5,0.5
+609,18,M,student,Tokyo,romance_fan,"{'Romance': 0.7, 'Drama': 0.4, 'Musical': 0.3}",3.7,0.5,0.5
+610,52,F,lawyer,Paris,romance_fan,"{'Romance': 0.7, 'Drama': 0.4, 'Musical': 0.3}",3.7,0.5,0.5
+611,42,F,scientist,Miami,romance_fan,"{'Romance': 0.7, 'Drama': 0.4, 'Musical': 0.3}",3.7,0.5,0.5
+612,34,F,journalist,Nashville,romance_fan,"{'Romance': 0.7, 'Drama': 0.4, 'Musical': 0.3}",3.7,0.5,0.5
+613,38,F,artist,San Francisco,romance_fan,"{'Romance': 0.7, 'Drama': 0.4, 'Musical': 0.3}",3.7,0.5,0.5
+614,21,F,doctor,Berlin,romance_fan,"{'Romance': 0.7, 'Drama': 0.4, 'Musical': 0.3}",3.7,0.5,0.5
+615,64,F,designer,San Francisco,romance_fan,"{'Romance': 0.7, 'Drama': 0.4, 'Musical': 0.3}",3.7,0.5,0.5
+616,36,F,photographer,Atlanta,romance_fan,"{'Romance': 0.7, 'Drama': 0.4, 'Musical': 0.3}",3.7,0.5,0.5
+617,36,F,programmer,San Francisco,romance_fan,"{'Romance': 0.7, 'Drama': 0.4, 'Musical': 0.3}",3.7,0.5,0.5
+618,43,F,artist,San Francisco,romance_fan,"{'Romance': 0.7, 'Drama': 0.4, 'Musical': 0.3}",3.7,0.5,0.5
+619,40,M,teacher,Austin,romance_fan,"{'Romance': 0.7, 'Drama': 0.4, 'Musical': 0.3}",3.7,0.5,0.5
+620,37,F,student,Sydney,romance_fan,"{'Romance': 0.7, 'Drama': 0.4, 'Musical': 0.3}",3.7,0.5,0.5
+621,25,F,nurse,Los Angeles,romance_fan,"{'Romance': 0.7, 'Drama': 0.4, 'Musical': 0.3}",3.7,0.5,0.5
+622,40,F,student,Denver,romance_fan,"{'Romance': 0.7, 'Drama': 0.4, 'Musical': 0.3}",3.7,0.5,0.5
+623,57,M,engineer,Paris,romance_fan,"{'Romance': 0.7, 'Drama': 0.4, 'Musical': 0.3}",3.7,0.5,0.5
+624,51,F,artist,Chicago,romance_fan,"{'Romance': 0.7, 'Drama': 0.4, 'Musical': 0.3}",3.7,0.5,0.5
+625,54,M,engineer,New York,romance_fan,"{'Romance': 0.7, 'Drama': 0.4, 'Musical': 0.3}",3.7,0.5,0.5
+626,28,M,engineer,Chicago,romance_fan,"{'Romance': 0.7, 'Drama': 0.4, 'Musical': 0.3}",3.7,0.5,0.5
+627,23,F,scientist,Berlin,romance_fan,"{'Romance': 0.7, 'Drama': 0.4, 'Musical': 0.3}",3.7,0.5,0.5
+628,33,F,manager,Minneapolis,romance_fan,"{'Romance': 0.7, 'Drama': 0.4, 'Musical': 0.3}",3.7,0.5,0.5
+629,35,F,journalist,Boston,romance_fan,"{'Romance': 0.7, 'Drama': 0.4, 'Musical': 0.3}",3.7,0.5,0.5
+630,48,M,engineer,Atlanta,romance_fan,"{'Romance': 0.7, 'Drama': 0.4, 'Musical': 0.3}",3.7,0.5,0.5
+631,18,M,lawyer,Minneapolis,romance_fan,"{'Romance': 0.7, 'Drama': 0.4, 'Musical': 0.3}",3.7,0.5,0.5
+632,53,M,salesman,Nashville,romance_fan,"{'Romance': 0.7, 'Drama': 0.4, 'Musical': 0.3}",3.7,0.5,0.5
+633,33,F,architect,Los Angeles,romance_fan,"{'Romance': 0.7, 'Drama': 0.4, 'Musical': 0.3}",3.7,0.5,0.5
+634,29,M,lawyer,Nashville,romance_fan,"{'Romance': 0.7, 'Drama': 0.4, 'Musical': 0.3}",3.7,0.5,0.5
+635,22,F,musician,Portland,romance_fan,"{'Romance': 0.7, 'Drama': 0.4, 'Musical': 0.3}",3.7,0.5,0.5
+636,18,F,salesman,Boston,romance_fan,"{'Romance': 0.7, 'Drama': 0.4, 'Musical': 0.3}",3.7,0.5,0.5
+637,44,F,programmer,Atlanta,romance_fan,"{'Romance': 0.7, 'Drama': 0.4, 'Musical': 0.3}",3.7,0.5,0.5
+638,35,F,architect,Phoenix,romance_fan,"{'Romance': 0.7, 'Drama': 0.4, 'Musical': 0.3}",3.7,0.5,0.5
+639,19,M,scientist,Seattle,romance_fan,"{'Romance': 0.7, 'Drama': 0.4, 'Musical': 0.3}",3.7,0.5,0.5
+640,19,F,librarian,Denver,romance_fan,"{'Romance': 0.7, 'Drama': 0.4, 'Musical': 0.3}",3.7,0.5,0.5
+641,30,M,architect,Austin,romance_fan,"{'Romance': 0.7, 'Drama': 0.4, 'Musical': 0.3}",3.7,0.5,0.5
+642,55,M,doctor,Nashville,romance_fan,"{'Romance': 0.7, 'Drama': 0.4, 'Musical': 0.3}",3.7,0.5,0.5
+643,31,F,manager,Houston,romance_fan,"{'Romance': 0.7, 'Drama': 0.4, 'Musical': 0.3}",3.7,0.5,0.5
+644,18,F,nurse,London,romance_fan,"{'Romance': 0.7, 'Drama': 0.4, 'Musical': 0.3}",3.7,0.5,0.5
+645,32,F,chef,Atlanta,romance_fan,"{'Romance': 0.7, 'Drama': 0.4, 'Musical': 0.3}",3.7,0.5,0.5
+646,31,F,scientist,Denver,romance_fan,"{'Romance': 0.7, 'Drama': 0.4, 'Musical': 0.3}",3.7,0.5,0.5
+647,18,F,engineer,Denver,romance_fan,"{'Romance': 0.7, 'Drama': 0.4, 'Musical': 0.3}",3.7,0.5,0.5
+648,34,M,chef,Miami,romance_fan,"{'Romance': 0.7, 'Drama': 0.4, 'Musical': 0.3}",3.7,0.5,0.5
+649,32,F,photographer,Minneapolis,romance_fan,"{'Romance': 0.7, 'Drama': 0.4, 'Musical': 0.3}",3.7,0.5,0.5
+650,43,M,chef,Sydney,romance_fan,"{'Romance': 0.7, 'Drama': 0.4, 'Musical': 0.3}",3.7,0.5,0.5
+651,57,M,artist,Austin,horror_fan,"{'Horror': 0.7, 'Thriller': 0.4, 'Mystery': 0.3}",3.4,0.7,0.4
+652,48,M,engineer,San Francisco,horror_fan,"{'Horror': 0.7, 'Thriller': 0.4, 'Mystery': 0.3}",3.4,0.7,0.4
+653,31,F,photographer,Boston,horror_fan,"{'Horror': 0.7, 'Thriller': 0.4, 'Mystery': 0.3}",3.4,0.7,0.4
+654,21,F,manager,Denver,horror_fan,"{'Horror': 0.7, 'Thriller': 0.4, 'Mystery': 0.3}",3.4,0.7,0.4
+655,65,F,teacher,London,horror_fan,"{'Horror': 0.7, 'Thriller': 0.4, 'Mystery': 0.3}",3.4,0.7,0.4
+656,35,M,writer,Denver,horror_fan,"{'Horror': 0.7, 'Thriller': 0.4, 'Mystery': 0.3}",3.4,0.7,0.4
+657,35,F,architect,Miami,horror_fan,"{'Horror': 0.7, 'Thriller': 0.4, 'Mystery': 0.3}",3.4,0.7,0.4
+658,34,M,musician,Nashville,horror_fan,"{'Horror': 0.7, 'Thriller': 0.4, 'Mystery': 0.3}",3.4,0.7,0.4
+659,37,F,nurse,Paris,horror_fan,"{'Horror': 0.7, 'Thriller': 0.4, 'Mystery': 0.3}",3.4,0.7,0.4
+660,33,M,artist,Portland,horror_fan,"{'Horror': 0.7, 'Thriller': 0.4, 'Mystery': 0.3}",3.4,0.7,0.4
+661,28,F,photographer,Portland,horror_fan,"{'Horror': 0.7, 'Thriller': 0.4, 'Mystery': 0.3}",3.4,0.7,0.4
+662,28,M,designer,Phoenix,horror_fan,"{'Horror': 0.7, 'Thriller': 0.4, 'Mystery': 0.3}",3.4,0.7,0.4
+663,34,F,photographer,Paris,horror_fan,"{'Horror': 0.7, 'Thriller': 0.4, 'Mystery': 0.3}",3.4,0.7,0.4
+664,28,M,programmer,Minneapolis,horror_fan,"{'Horror': 0.7, 'Thriller': 0.4, 'Mystery': 0.3}",3.4,0.7,0.4
+665,26,M,scientist,Tokyo,horror_fan,"{'Horror': 0.7, 'Thriller': 0.4, 'Mystery': 0.3}",3.4,0.7,0.4
+666,36,F,programmer,Chicago,horror_fan,"{'Horror': 0.7, 'Thriller': 0.4, 'Mystery': 0.3}",3.4,0.7,0.4
+667,31,M,student,Sydney,horror_fan,"{'Horror': 0.7, 'Thriller': 0.4, 'Mystery': 0.3}",3.4,0.7,0.4
+668,53,F,writer,Tokyo,horror_fan,"{'Horror': 0.7, 'Thriller': 0.4, 'Mystery': 0.3}",3.4,0.7,0.4
+669,18,F,salesman,London,horror_fan,"{'Horror': 0.7, 'Thriller': 0.4, 'Mystery': 0.3}",3.4,0.7,0.4
+670,48,F,artist,Chicago,horror_fan,"{'Horror': 0.7, 'Thriller': 0.4, 'Mystery': 0.3}",3.4,0.7,0.4
+671,49,F,programmer,Boston,horror_fan,"{'Horror': 0.7, 'Thriller': 0.4, 'Mystery': 0.3}",3.4,0.7,0.4
+672,18,F,journalist,Sydney,horror_fan,"{'Horror': 0.7, 'Thriller': 0.4, 'Mystery': 0.3}",3.4,0.7,0.4
+673,30,M,engineer,Paris,horror_fan,"{'Horror': 0.7, 'Thriller': 0.4, 'Mystery': 0.3}",3.4,0.7,0.4
+674,30,M,chef,Berlin,horror_fan,"{'Horror': 0.7, 'Thriller': 0.4, 'Mystery': 0.3}",3.4,0.7,0.4
+675,18,M,programmer,Atlanta,horror_fan,"{'Horror': 0.7, 'Thriller': 0.4, 'Mystery': 0.3}",3.4,0.7,0.4
+676,25,M,manager,London,horror_fan,"{'Horror': 0.7, 'Thriller': 0.4, 'Mystery': 0.3}",3.4,0.7,0.4
+677,21,F,doctor,Austin,horror_fan,"{'Horror': 0.7, 'Thriller': 0.4, 'Mystery': 0.3}",3.4,0.7,0.4
+678,56,M,nurse,Tokyo,horror_fan,"{'Horror': 0.7, 'Thriller': 0.4, 'Mystery': 0.3}",3.4,0.7,0.4
+679,46,F,programmer,Seattle,horror_fan,"{'Horror': 0.7, 'Thriller': 0.4, 'Mystery': 0.3}",3.4,0.7,0.4
+680,50,F,engineer,Nashville,horror_fan,"{'Horror': 0.7, 'Thriller': 0.4, 'Mystery': 0.3}",3.4,0.7,0.4
+681,43,F,teacher,Berlin,horror_fan,"{'Horror': 0.7, 'Thriller': 0.4, 'Mystery': 0.3}",3.4,0.7,0.4
+682,21,F,accountant,Atlanta,horror_fan,"{'Horror': 0.7, 'Thriller': 0.4, 'Mystery': 0.3}",3.4,0.7,0.4
+683,28,F,architect,Minneapolis,horror_fan,"{'Horror': 0.7, 'Thriller': 0.4, 'Mystery': 0.3}",3.4,0.7,0.4
+684,40,M,designer,Boston,horror_fan,"{'Horror': 0.7, 'Thriller': 0.4, 'Mystery': 0.3}",3.4,0.7,0.4
+685,20,F,photographer,Chicago,horror_fan,"{'Horror': 0.7, 'Thriller': 0.4, 'Mystery': 0.3}",3.4,0.7,0.4
+686,43,F,manager,Chicago,horror_fan,"{'Horror': 0.7, 'Thriller': 0.4, 'Mystery': 0.3}",3.4,0.7,0.4
+687,32,F,musician,Sydney,horror_fan,"{'Horror': 0.7, 'Thriller': 0.4, 'Mystery': 0.3}",3.4,0.7,0.4
+688,30,M,engineer,Phoenix,horror_fan,"{'Horror': 0.7, 'Thriller': 0.4, 'Mystery': 0.3}",3.4,0.7,0.4
+689,43,F,chef,San Francisco,horror_fan,"{'Horror': 0.7, 'Thriller': 0.4, 'Mystery': 0.3}",3.4,0.7,0.4
+690,40,M,student,Tokyo,horror_fan,"{'Horror': 0.7, 'Thriller': 0.4, 'Mystery': 0.3}",3.4,0.7,0.4
+691,30,F,salesman,Los Angeles,horror_fan,"{'Horror': 0.7, 'Thriller': 0.4, 'Mystery': 0.3}",3.4,0.7,0.4
+692,48,F,photographer,Nashville,horror_fan,"{'Horror': 0.7, 'Thriller': 0.4, 'Mystery': 0.3}",3.4,0.7,0.4
+693,22,M,manager,Boston,horror_fan,"{'Horror': 0.7, 'Thriller': 0.4, 'Mystery': 0.3}",3.4,0.7,0.4
+694,42,F,architect,Atlanta,horror_fan,"{'Horror': 0.7, 'Thriller': 0.4, 'Mystery': 0.3}",3.4,0.7,0.4
+695,42,M,salesman,Los Angeles,horror_fan,"{'Horror': 0.7, 'Thriller': 0.4, 'Mystery': 0.3}",3.4,0.7,0.4
+696,31,M,writer,Minneapolis,horror_fan,"{'Horror': 0.7, 'Thriller': 0.4, 'Mystery': 0.3}",3.4,0.7,0.4
+697,38,F,architect,Paris,horror_fan,"{'Horror': 0.7, 'Thriller': 0.4, 'Mystery': 0.3}",3.4,0.7,0.4
+698,19,M,scientist,New York,horror_fan,"{'Horror': 0.7, 'Thriller': 0.4, 'Mystery': 0.3}",3.4,0.7,0.4
+699,46,F,chef,Minneapolis,horror_fan,"{'Horror': 0.7, 'Thriller': 0.4, 'Mystery': 0.3}",3.4,0.7,0.4
+700,32,M,student,Nashville,horror_fan,"{'Horror': 0.7, 'Thriller': 0.4, 'Mystery': 0.3}",3.4,0.7,0.4
+701,28,F,doctor,Berlin,horror_fan,"{'Horror': 0.7, 'Thriller': 0.4, 'Mystery': 0.3}",3.4,0.7,0.4
+702,47,M,artist,San Francisco,horror_fan,"{'Horror': 0.7, 'Thriller': 0.4, 'Mystery': 0.3}",3.4,0.7,0.4
+703,26,F,architect,London,horror_fan,"{'Horror': 0.7, 'Thriller': 0.4, 'Mystery': 0.3}",3.4,0.7,0.4
+704,18,F,teacher,Sydney,horror_fan,"{'Horror': 0.7, 'Thriller': 0.4, 'Mystery': 0.3}",3.4,0.7,0.4
+705,18,M,musician,Minneapolis,horror_fan,"{'Horror': 0.7, 'Thriller': 0.4, 'Mystery': 0.3}",3.4,0.7,0.4
+706,42,F,salesman,Seattle,horror_fan,"{'Horror': 0.7, 'Thriller': 0.4, 'Mystery': 0.3}",3.4,0.7,0.4
+707,19,F,librarian,Los Angeles,horror_fan,"{'Horror': 0.7, 'Thriller': 0.4, 'Mystery': 0.3}",3.4,0.7,0.4
+708,56,F,chef,Seattle,horror_fan,"{'Horror': 0.7, 'Thriller': 0.4, 'Mystery': 0.3}",3.4,0.7,0.4
+709,18,F,scientist,Austin,horror_fan,"{'Horror': 0.7, 'Thriller': 0.4, 'Mystery': 0.3}",3.4,0.7,0.4
+710,55,M,musician,Sydney,horror_fan,"{'Horror': 0.7, 'Thriller': 0.4, 'Mystery': 0.3}",3.4,0.7,0.4
+711,37,F,designer,New York,horror_fan,"{'Horror': 0.7, 'Thriller': 0.4, 'Mystery': 0.3}",3.4,0.7,0.4
+712,33,F,salesman,New York,horror_fan,"{'Horror': 0.7, 'Thriller': 0.4, 'Mystery': 0.3}",3.4,0.7,0.4
+713,28,F,journalist,Phoenix,horror_fan,"{'Horror': 0.7, 'Thriller': 0.4, 'Mystery': 0.3}",3.4,0.7,0.4
+714,39,M,doctor,Minneapolis,horror_fan,"{'Horror': 0.7, 'Thriller': 0.4, 'Mystery': 0.3}",3.4,0.7,0.4
+715,34,M,programmer,Berlin,horror_fan,"{'Horror': 0.7, 'Thriller': 0.4, 'Mystery': 0.3}",3.4,0.7,0.4
+716,48,F,teacher,Berlin,horror_fan,"{'Horror': 0.7, 'Thriller': 0.4, 'Mystery': 0.3}",3.4,0.7,0.4
+717,36,F,nurse,New York,horror_fan,"{'Horror': 0.7, 'Thriller': 0.4, 'Mystery': 0.3}",3.4,0.7,0.4
+718,36,F,designer,Seattle,horror_fan,"{'Horror': 0.7, 'Thriller': 0.4, 'Mystery': 0.3}",3.4,0.7,0.4
+719,30,M,engineer,Chicago,horror_fan,"{'Horror': 0.7, 'Thriller': 0.4, 'Mystery': 0.3}",3.4,0.7,0.4
+720,34,F,artist,Paris,horror_fan,"{'Horror': 0.7, 'Thriller': 0.4, 'Mystery': 0.3}",3.4,0.7,0.4
+721,38,M,chef,Seattle,horror_fan,"{'Horror': 0.7, 'Thriller': 0.4, 'Mystery': 0.3}",3.4,0.7,0.4
+722,18,M,musician,Sydney,horror_fan,"{'Horror': 0.7, 'Thriller': 0.4, 'Mystery': 0.3}",3.4,0.7,0.4
+723,18,M,journalist,Berlin,horror_fan,"{'Horror': 0.7, 'Thriller': 0.4, 'Mystery': 0.3}",3.4,0.7,0.4
+724,43,M,chef,Houston,horror_fan,"{'Horror': 0.7, 'Thriller': 0.4, 'Mystery': 0.3}",3.4,0.7,0.4
+725,37,M,architect,Miami,horror_fan,"{'Horror': 0.7, 'Thriller': 0.4, 'Mystery': 0.3}",3.4,0.7,0.4
+726,32,M,writer,Minneapolis,horror_fan,"{'Horror': 0.7, 'Thriller': 0.4, 'Mystery': 0.3}",3.4,0.7,0.4
+727,35,M,nurse,New York,horror_fan,"{'Horror': 0.7, 'Thriller': 0.4, 'Mystery': 0.3}",3.4,0.7,0.4
+728,39,F,manager,Sydney,horror_fan,"{'Horror': 0.7, 'Thriller': 0.4, 'Mystery': 0.3}",3.4,0.7,0.4
+729,28,F,artist,Nashville,horror_fan,"{'Horror': 0.7, 'Thriller': 0.4, 'Mystery': 0.3}",3.4,0.7,0.4
+730,25,F,artist,New York,horror_fan,"{'Horror': 0.7, 'Thriller': 0.4, 'Mystery': 0.3}",3.4,0.7,0.4
+731,37,M,journalist,Berlin,horror_fan,"{'Horror': 0.7, 'Thriller': 0.4, 'Mystery': 0.3}",3.4,0.7,0.4
+732,23,M,teacher,Boston,horror_fan,"{'Horror': 0.7, 'Thriller': 0.4, 'Mystery': 0.3}",3.4,0.7,0.4
+733,39,F,manager,Sydney,horror_fan,"{'Horror': 0.7, 'Thriller': 0.4, 'Mystery': 0.3}",3.4,0.7,0.4
+734,18,M,doctor,Austin,horror_fan,"{'Horror': 0.7, 'Thriller': 0.4, 'Mystery': 0.3}",3.4,0.7,0.4
+735,47,F,journalist,Sydney,horror_fan,"{'Horror': 0.7, 'Thriller': 0.4, 'Mystery': 0.3}",3.4,0.7,0.4
+736,40,F,nurse,New York,horror_fan,"{'Horror': 0.7, 'Thriller': 0.4, 'Mystery': 0.3}",3.4,0.7,0.4
+737,38,F,librarian,San Francisco,horror_fan,"{'Horror': 0.7, 'Thriller': 0.4, 'Mystery': 0.3}",3.4,0.7,0.4
+738,46,M,librarian,Miami,horror_fan,"{'Horror': 0.7, 'Thriller': 0.4, 'Mystery': 0.3}",3.4,0.7,0.4
+739,54,F,scientist,New York,horror_fan,"{'Horror': 0.7, 'Thriller': 0.4, 'Mystery': 0.3}",3.4,0.7,0.4
+740,47,F,programmer,Sydney,horror_fan,"{'Horror': 0.7, 'Thriller': 0.4, 'Mystery': 0.3}",3.4,0.7,0.4
+741,18,M,programmer,Boston,horror_fan,"{'Horror': 0.7, 'Thriller': 0.4, 'Mystery': 0.3}",3.4,0.7,0.4
+742,19,F,writer,Los Angeles,horror_fan,"{'Horror': 0.7, 'Thriller': 0.4, 'Mystery': 0.3}",3.4,0.7,0.4
+743,27,M,teacher,Minneapolis,horror_fan,"{'Horror': 0.7, 'Thriller': 0.4, 'Mystery': 0.3}",3.4,0.7,0.4
+744,35,M,architect,London,horror_fan,"{'Horror': 0.7, 'Thriller': 0.4, 'Mystery': 0.3}",3.4,0.7,0.4
+745,41,M,designer,Nashville,horror_fan,"{'Horror': 0.7, 'Thriller': 0.4, 'Mystery': 0.3}",3.4,0.7,0.4
+746,26,F,writer,Houston,horror_fan,"{'Horror': 0.7, 'Thriller': 0.4, 'Mystery': 0.3}",3.4,0.7,0.4
+747,37,F,musician,Paris,horror_fan,"{'Horror': 0.7, 'Thriller': 0.4, 'Mystery': 0.3}",3.4,0.7,0.4
+748,25,M,doctor,Nashville,horror_fan,"{'Horror': 0.7, 'Thriller': 0.4, 'Mystery': 0.3}",3.4,0.7,0.4
+749,27,F,journalist,Phoenix,horror_fan,"{'Horror': 0.7, 'Thriller': 0.4, 'Mystery': 0.3}",3.4,0.7,0.4
+750,18,M,salesman,New York,horror_fan,"{'Horror': 0.7, 'Thriller': 0.4, 'Mystery': 0.3}",3.4,0.7,0.4
+751,23,M,engineer,Houston,family,"{'Children': 0.6, 'Animation': 0.5, 'Comedy': 0.4}",3.9,0.4,0.35
+752,18,F,librarian,Phoenix,family,"{'Children': 0.6, 'Animation': 0.5, 'Comedy': 0.4}",3.9,0.4,0.35
+753,23,M,engineer,Minneapolis,family,"{'Children': 0.6, 'Animation': 0.5, 'Comedy': 0.4}",3.9,0.4,0.35
+754,47,F,musician,Berlin,family,"{'Children': 0.6, 'Animation': 0.5, 'Comedy': 0.4}",3.9,0.4,0.35
+755,23,F,teacher,Minneapolis,family,"{'Children': 0.6, 'Animation': 0.5, 'Comedy': 0.4}",3.9,0.4,0.35
+756,65,F,musician,San Francisco,family,"{'Children': 0.6, 'Animation': 0.5, 'Comedy': 0.4}",3.9,0.4,0.35
+757,40,F,manager,Austin,family,"{'Children': 0.6, 'Animation': 0.5, 'Comedy': 0.4}",3.9,0.4,0.35
+758,37,M,student,New York,family,"{'Children': 0.6, 'Animation': 0.5, 'Comedy': 0.4}",3.9,0.4,0.35
+759,24,F,musician,Paris,family,"{'Children': 0.6, 'Animation': 0.5, 'Comedy': 0.4}",3.9,0.4,0.35
+760,43,M,artist,Minneapolis,family,"{'Children': 0.6, 'Animation': 0.5, 'Comedy': 0.4}",3.9,0.4,0.35
+761,28,F,architect,Berlin,family,"{'Children': 0.6, 'Animation': 0.5, 'Comedy': 0.4}",3.9,0.4,0.35
+762,36,F,journalist,Houston,family,"{'Children': 0.6, 'Animation': 0.5, 'Comedy': 0.4}",3.9,0.4,0.35
+763,65,M,artist,London,family,"{'Children': 0.6, 'Animation': 0.5, 'Comedy': 0.4}",3.9,0.4,0.35
+764,33,F,student,Berlin,family,"{'Children': 0.6, 'Animation': 0.5, 'Comedy': 0.4}",3.9,0.4,0.35
+765,48,F,student,Boston,family,"{'Children': 0.6, 'Animation': 0.5, 'Comedy': 0.4}",3.9,0.4,0.35
+766,26,F,artist,Atlanta,family,"{'Children': 0.6, 'Animation': 0.5, 'Comedy': 0.4}",3.9,0.4,0.35
+767,34,M,programmer,Denver,family,"{'Children': 0.6, 'Animation': 0.5, 'Comedy': 0.4}",3.9,0.4,0.35
+768,56,F,librarian,Nashville,family,"{'Children': 0.6, 'Animation': 0.5, 'Comedy': 0.4}",3.9,0.4,0.35
+769,27,M,salesman,Tokyo,family,"{'Children': 0.6, 'Animation': 0.5, 'Comedy': 0.4}",3.9,0.4,0.35
+770,56,M,teacher,San Francisco,family,"{'Children': 0.6, 'Animation': 0.5, 'Comedy': 0.4}",3.9,0.4,0.35
+771,43,M,manager,Phoenix,family,"{'Children': 0.6, 'Animation': 0.5, 'Comedy': 0.4}",3.9,0.4,0.35
+772,28,F,accountant,Seattle,family,"{'Children': 0.6, 'Animation': 0.5, 'Comedy': 0.4}",3.9,0.4,0.35
+773,42,F,journalist,Chicago,family,"{'Children': 0.6, 'Animation': 0.5, 'Comedy': 0.4}",3.9,0.4,0.35
+774,46,M,nurse,Portland,family,"{'Children': 0.6, 'Animation': 0.5, 'Comedy': 0.4}",3.9,0.4,0.35
+775,42,F,photographer,Denver,family,"{'Children': 0.6, 'Animation': 0.5, 'Comedy': 0.4}",3.9,0.4,0.35
+776,18,F,engineer,Boston,family,"{'Children': 0.6, 'Animation': 0.5, 'Comedy': 0.4}",3.9,0.4,0.35
+777,26,M,nurse,New York,family,"{'Children': 0.6, 'Animation': 0.5, 'Comedy': 0.4}",3.9,0.4,0.35
+778,32,M,manager,Boston,family,"{'Children': 0.6, 'Animation': 0.5, 'Comedy': 0.4}",3.9,0.4,0.35
+779,34,F,manager,Los Angeles,family,"{'Children': 0.6, 'Animation': 0.5, 'Comedy': 0.4}",3.9,0.4,0.35
+780,42,F,architect,Denver,family,"{'Children': 0.6, 'Animation': 0.5, 'Comedy': 0.4}",3.9,0.4,0.35
+781,37,M,nurse,Portland,family,"{'Children': 0.6, 'Animation': 0.5, 'Comedy': 0.4}",3.9,0.4,0.35
+782,18,M,writer,Nashville,family,"{'Children': 0.6, 'Animation': 0.5, 'Comedy': 0.4}",3.9,0.4,0.35
+783,39,M,musician,Berlin,family,"{'Children': 0.6, 'Animation': 0.5, 'Comedy': 0.4}",3.9,0.4,0.35
+784,42,F,journalist,Minneapolis,family,"{'Children': 0.6, 'Animation': 0.5, 'Comedy': 0.4}",3.9,0.4,0.35
+785,41,F,accountant,Denver,family,"{'Children': 0.6, 'Animation': 0.5, 'Comedy': 0.4}",3.9,0.4,0.35
+786,47,F,scientist,Phoenix,family,"{'Children': 0.6, 'Animation': 0.5, 'Comedy': 0.4}",3.9,0.4,0.35
+787,45,F,designer,Nashville,family,"{'Children': 0.6, 'Animation': 0.5, 'Comedy': 0.4}",3.9,0.4,0.35
+788,40,M,librarian,Tokyo,family,"{'Children': 0.6, 'Animation': 0.5, 'Comedy': 0.4}",3.9,0.4,0.35
+789,34,F,teacher,Phoenix,family,"{'Children': 0.6, 'Animation': 0.5, 'Comedy': 0.4}",3.9,0.4,0.35
+790,18,F,journalist,London,family,"{'Children': 0.6, 'Animation': 0.5, 'Comedy': 0.4}",3.9,0.4,0.35
+791,40,F,engineer,Denver,family,"{'Children': 0.6, 'Animation': 0.5, 'Comedy': 0.4}",3.9,0.4,0.35
+792,37,M,designer,San Francisco,family,"{'Children': 0.6, 'Animation': 0.5, 'Comedy': 0.4}",3.9,0.4,0.35
+793,38,M,journalist,Sydney,family,"{'Children': 0.6, 'Animation': 0.5, 'Comedy': 0.4}",3.9,0.4,0.35
+794,19,F,architect,Nashville,family,"{'Children': 0.6, 'Animation': 0.5, 'Comedy': 0.4}",3.9,0.4,0.35
+795,22,M,journalist,Paris,family,"{'Children': 0.6, 'Animation': 0.5, 'Comedy': 0.4}",3.9,0.4,0.35
+796,47,F,accountant,Nashville,family,"{'Children': 0.6, 'Animation': 0.5, 'Comedy': 0.4}",3.9,0.4,0.35
+797,34,F,librarian,Berlin,family,"{'Children': 0.6, 'Animation': 0.5, 'Comedy': 0.4}",3.9,0.4,0.35
+798,43,F,photographer,London,family,"{'Children': 0.6, 'Animation': 0.5, 'Comedy': 0.4}",3.9,0.4,0.35
+799,35,F,nurse,London,family,"{'Children': 0.6, 'Animation': 0.5, 'Comedy': 0.4}",3.9,0.4,0.35
+800,35,M,accountant,Atlanta,family,"{'Children': 0.6, 'Animation': 0.5, 'Comedy': 0.4}",3.9,0.4,0.35
+801,46,F,writer,Denver,family,"{'Children': 0.6, 'Animation': 0.5, 'Comedy': 0.4}",3.9,0.4,0.35
+802,28,F,programmer,Sydney,family,"{'Children': 0.6, 'Animation': 0.5, 'Comedy': 0.4}",3.9,0.4,0.35
+803,36,F,scientist,Sydney,family,"{'Children': 0.6, 'Animation': 0.5, 'Comedy': 0.4}",3.9,0.4,0.35
+804,29,M,librarian,Chicago,family,"{'Children': 0.6, 'Animation': 0.5, 'Comedy': 0.4}",3.9,0.4,0.35
+805,29,M,designer,New York,family,"{'Children': 0.6, 'Animation': 0.5, 'Comedy': 0.4}",3.9,0.4,0.35
+806,31,F,teacher,Austin,family,"{'Children': 0.6, 'Animation': 0.5, 'Comedy': 0.4}",3.9,0.4,0.35
+807,37,F,nurse,Nashville,family,"{'Children': 0.6, 'Animation': 0.5, 'Comedy': 0.4}",3.9,0.4,0.35
+808,29,M,teacher,Austin,family,"{'Children': 0.6, 'Animation': 0.5, 'Comedy': 0.4}",3.9,0.4,0.35
+809,50,M,manager,Paris,family,"{'Children': 0.6, 'Animation': 0.5, 'Comedy': 0.4}",3.9,0.4,0.35
+810,24,F,doctor,New York,family,"{'Children': 0.6, 'Animation': 0.5, 'Comedy': 0.4}",3.9,0.4,0.35
+811,32,F,journalist,London,family,"{'Children': 0.6, 'Animation': 0.5, 'Comedy': 0.4}",3.9,0.4,0.35
+812,29,F,photographer,London,family,"{'Children': 0.6, 'Animation': 0.5, 'Comedy': 0.4}",3.9,0.4,0.35
+813,52,F,librarian,Berlin,family,"{'Children': 0.6, 'Animation': 0.5, 'Comedy': 0.4}",3.9,0.4,0.35
+814,37,M,designer,Austin,family,"{'Children': 0.6, 'Animation': 0.5, 'Comedy': 0.4}",3.9,0.4,0.35
+815,47,M,lawyer,Austin,family,"{'Children': 0.6, 'Animation': 0.5, 'Comedy': 0.4}",3.9,0.4,0.35
+816,18,F,lawyer,Los Angeles,family,"{'Children': 0.6, 'Animation': 0.5, 'Comedy': 0.4}",3.9,0.4,0.35
+817,38,F,writer,New York,family,"{'Children': 0.6, 'Animation': 0.5, 'Comedy': 0.4}",3.9,0.4,0.35
+818,45,M,architect,Sydney,family,"{'Children': 0.6, 'Animation': 0.5, 'Comedy': 0.4}",3.9,0.4,0.35
+819,35,M,programmer,Berlin,family,"{'Children': 0.6, 'Animation': 0.5, 'Comedy': 0.4}",3.9,0.4,0.35
+820,47,F,journalist,Berlin,family,"{'Children': 0.6, 'Animation': 0.5, 'Comedy': 0.4}",3.9,0.4,0.35
+821,28,M,accountant,Nashville,family,"{'Children': 0.6, 'Animation': 0.5, 'Comedy': 0.4}",3.9,0.4,0.35
+822,51,M,teacher,London,family,"{'Children': 0.6, 'Animation': 0.5, 'Comedy': 0.4}",3.9,0.4,0.35
+823,62,F,student,Minneapolis,family,"{'Children': 0.6, 'Animation': 0.5, 'Comedy': 0.4}",3.9,0.4,0.35
+824,30,F,musician,Atlanta,family,"{'Children': 0.6, 'Animation': 0.5, 'Comedy': 0.4}",3.9,0.4,0.35
+825,29,M,lawyer,Austin,family,"{'Children': 0.6, 'Animation': 0.5, 'Comedy': 0.4}",3.9,0.4,0.35
+826,52,F,manager,London,family,"{'Children': 0.6, 'Animation': 0.5, 'Comedy': 0.4}",3.9,0.4,0.35
+827,53,F,artist,Miami,family,"{'Children': 0.6, 'Animation': 0.5, 'Comedy': 0.4}",3.9,0.4,0.35
+828,28,M,scientist,London,family,"{'Children': 0.6, 'Animation': 0.5, 'Comedy': 0.4}",3.9,0.4,0.35
+829,29,M,doctor,New York,family,"{'Children': 0.6, 'Animation': 0.5, 'Comedy': 0.4}",3.9,0.4,0.35
+830,31,F,chef,Seattle,family,"{'Children': 0.6, 'Animation': 0.5, 'Comedy': 0.4}",3.9,0.4,0.35
+831,18,M,teacher,London,comedy_fan,"{'Comedy': 0.7, 'Romance': 0.3}",3.6,0.6,0.45
+832,23,F,engineer,Boston,comedy_fan,"{'Comedy': 0.7, 'Romance': 0.3}",3.6,0.6,0.45
+833,22,F,teacher,Paris,comedy_fan,"{'Comedy': 0.7, 'Romance': 0.3}",3.6,0.6,0.45
+834,25,M,engineer,Phoenix,comedy_fan,"{'Comedy': 0.7, 'Romance': 0.3}",3.6,0.6,0.45
+835,34,F,librarian,Paris,comedy_fan,"{'Comedy': 0.7, 'Romance': 0.3}",3.6,0.6,0.45
+836,37,M,journalist,Seattle,comedy_fan,"{'Comedy': 0.7, 'Romance': 0.3}",3.6,0.6,0.45
+837,53,F,scientist,Seattle,comedy_fan,"{'Comedy': 0.7, 'Romance': 0.3}",3.6,0.6,0.45
+838,23,F,engineer,Seattle,comedy_fan,"{'Comedy': 0.7, 'Romance': 0.3}",3.6,0.6,0.45
+839,46,F,artist,Austin,comedy_fan,"{'Comedy': 0.7, 'Romance': 0.3}",3.6,0.6,0.45
+840,32,F,programmer,Minneapolis,comedy_fan,"{'Comedy': 0.7, 'Romance': 0.3}",3.6,0.6,0.45
+841,34,F,photographer,Sydney,comedy_fan,"{'Comedy': 0.7, 'Romance': 0.3}",3.6,0.6,0.45
+842,43,M,programmer,London,comedy_fan,"{'Comedy': 0.7, 'Romance': 0.3}",3.6,0.6,0.45
+843,21,F,student,Minneapolis,comedy_fan,"{'Comedy': 0.7, 'Romance': 0.3}",3.6,0.6,0.45
+844,39,F,lawyer,Boston,comedy_fan,"{'Comedy': 0.7, 'Romance': 0.3}",3.6,0.6,0.45
+845,36,F,teacher,New York,comedy_fan,"{'Comedy': 0.7, 'Romance': 0.3}",3.6,0.6,0.45
+846,40,F,architect,Miami,comedy_fan,"{'Comedy': 0.7, 'Romance': 0.3}",3.6,0.6,0.45
+847,38,M,librarian,Chicago,comedy_fan,"{'Comedy': 0.7, 'Romance': 0.3}",3.6,0.6,0.45
+848,64,F,engineer,Berlin,comedy_fan,"{'Comedy': 0.7, 'Romance': 0.3}",3.6,0.6,0.45
+849,27,F,teacher,London,comedy_fan,"{'Comedy': 0.7, 'Romance': 0.3}",3.6,0.6,0.45
+850,28,M,artist,Berlin,comedy_fan,"{'Comedy': 0.7, 'Romance': 0.3}",3.6,0.6,0.45
+851,27,F,teacher,Denver,comedy_fan,"{'Comedy': 0.7, 'Romance': 0.3}",3.6,0.6,0.45
+852,28,F,designer,Seattle,comedy_fan,"{'Comedy': 0.7, 'Romance': 0.3}",3.6,0.6,0.45
+853,27,F,engineer,Sydney,comedy_fan,"{'Comedy': 0.7, 'Romance': 0.3}",3.6,0.6,0.45
+854,49,M,photographer,Portland,comedy_fan,"{'Comedy': 0.7, 'Romance': 0.3}",3.6,0.6,0.45
+855,52,M,accountant,Portland,comedy_fan,"{'Comedy': 0.7, 'Romance': 0.3}",3.6,0.6,0.45
+856,28,M,doctor,Miami,comedy_fan,"{'Comedy': 0.7, 'Romance': 0.3}",3.6,0.6,0.45
+857,25,F,programmer,Denver,comedy_fan,"{'Comedy': 0.7, 'Romance': 0.3}",3.6,0.6,0.45
+858,40,F,accountant,Boston,comedy_fan,"{'Comedy': 0.7, 'Romance': 0.3}",3.6,0.6,0.45
+859,28,M,designer,Los Angeles,comedy_fan,"{'Comedy': 0.7, 'Romance': 0.3}",3.6,0.6,0.45
+860,42,F,chef,New York,comedy_fan,"{'Comedy': 0.7, 'Romance': 0.3}",3.6,0.6,0.45
+861,37,M,manager,New York,comedy_fan,"{'Comedy': 0.7, 'Romance': 0.3}",3.6,0.6,0.45
+862,18,M,student,Austin,comedy_fan,"{'Comedy': 0.7, 'Romance': 0.3}",3.6,0.6,0.45
+863,53,F,manager,Houston,comedy_fan,"{'Comedy': 0.7, 'Romance': 0.3}",3.6,0.6,0.45
+864,56,F,student,Boston,comedy_fan,"{'Comedy': 0.7, 'Romance': 0.3}",3.6,0.6,0.45
+865,27,M,artist,Chicago,comedy_fan,"{'Comedy': 0.7, 'Romance': 0.3}",3.6,0.6,0.45
+866,30,M,scientist,Paris,comedy_fan,"{'Comedy': 0.7, 'Romance': 0.3}",3.6,0.6,0.45
+867,38,F,designer,San Francisco,comedy_fan,"{'Comedy': 0.7, 'Romance': 0.3}",3.6,0.6,0.45
+868,39,M,writer,Tokyo,comedy_fan,"{'Comedy': 0.7, 'Romance': 0.3}",3.6,0.6,0.45
+869,42,F,photographer,Berlin,comedy_fan,"{'Comedy': 0.7, 'Romance': 0.3}",3.6,0.6,0.45
+870,59,F,programmer,New York,comedy_fan,"{'Comedy': 0.7, 'Romance': 0.3}",3.6,0.6,0.45
+871,32,F,photographer,Berlin,comedy_fan,"{'Comedy': 0.7, 'Romance': 0.3}",3.6,0.6,0.45
+872,25,M,lawyer,Nashville,comedy_fan,"{'Comedy': 0.7, 'Romance': 0.3}",3.6,0.6,0.45
+873,18,F,artist,Sydney,comedy_fan,"{'Comedy': 0.7, 'Romance': 0.3}",3.6,0.6,0.45
+874,26,F,teacher,Nashville,comedy_fan,"{'Comedy': 0.7, 'Romance': 0.3}",3.6,0.6,0.45
+875,34,F,architect,Sydney,comedy_fan,"{'Comedy': 0.7, 'Romance': 0.3}",3.6,0.6,0.45
+876,56,M,scientist,Boston,comedy_fan,"{'Comedy': 0.7, 'Romance': 0.3}",3.6,0.6,0.45
+877,28,F,architect,Phoenix,comedy_fan,"{'Comedy': 0.7, 'Romance': 0.3}",3.6,0.6,0.45
+878,37,M,engineer,Seattle,comedy_fan,"{'Comedy': 0.7, 'Romance': 0.3}",3.6,0.6,0.45
+879,34,F,manager,Denver,comedy_fan,"{'Comedy': 0.7, 'Romance': 0.3}",3.6,0.6,0.45
+880,49,M,musician,Tokyo,comedy_fan,"{'Comedy': 0.7, 'Romance': 0.3}",3.6,0.6,0.45
+881,65,M,architect,London,comedy_fan,"{'Comedy': 0.7, 'Romance': 0.3}",3.6,0.6,0.45
+882,28,M,musician,Sydney,comedy_fan,"{'Comedy': 0.7, 'Romance': 0.3}",3.6,0.6,0.45
+883,29,F,engineer,Sydney,comedy_fan,"{'Comedy': 0.7, 'Romance': 0.3}",3.6,0.6,0.45
+884,47,M,engineer,Houston,comedy_fan,"{'Comedy': 0.7, 'Romance': 0.3}",3.6,0.6,0.45
+885,43,M,photographer,Austin,comedy_fan,"{'Comedy': 0.7, 'Romance': 0.3}",3.6,0.6,0.45
+886,57,M,teacher,Chicago,comedy_fan,"{'Comedy': 0.7, 'Romance': 0.3}",3.6,0.6,0.45
+887,42,M,lawyer,Nashville,comedy_fan,"{'Comedy': 0.7, 'Romance': 0.3}",3.6,0.6,0.45
+888,30,F,doctor,Houston,comedy_fan,"{'Comedy': 0.7, 'Romance': 0.3}",3.6,0.6,0.45
+889,42,F,photographer,Denver,comedy_fan,"{'Comedy': 0.7, 'Romance': 0.3}",3.6,0.6,0.45
+890,48,F,photographer,Los Angeles,comedy_fan,"{'Comedy': 0.7, 'Romance': 0.3}",3.6,0.6,0.45
+891,44,F,artist,Nashville,comedy_fan,"{'Comedy': 0.7, 'Romance': 0.3}",3.6,0.6,0.45
+892,41,M,artist,Houston,comedy_fan,"{'Comedy': 0.7, 'Romance': 0.3}",3.6,0.6,0.45
+893,47,M,librarian,Nashville,comedy_fan,"{'Comedy': 0.7, 'Romance': 0.3}",3.6,0.6,0.45
+894,49,M,manager,Minneapolis,comedy_fan,"{'Comedy': 0.7, 'Romance': 0.3}",3.6,0.6,0.45
+895,51,M,lawyer,New York,comedy_fan,"{'Comedy': 0.7, 'Romance': 0.3}",3.6,0.6,0.45
+896,42,F,writer,Sydney,comedy_fan,"{'Comedy': 0.7, 'Romance': 0.3}",3.6,0.6,0.45
+897,32,F,student,London,comedy_fan,"{'Comedy': 0.7, 'Romance': 0.3}",3.6,0.6,0.45
+898,36,F,programmer,Portland,comedy_fan,"{'Comedy': 0.7, 'Romance': 0.3}",3.6,0.6,0.45
+899,49,F,manager,London,comedy_fan,"{'Comedy': 0.7, 'Romance': 0.3}",3.6,0.6,0.45
+900,25,M,photographer,Phoenix,comedy_fan,"{'Comedy': 0.7, 'Romance': 0.3}",3.6,0.6,0.45
+901,39,M,teacher,Minneapolis,comedy_fan,"{'Comedy': 0.7, 'Romance': 0.3}",3.6,0.6,0.45
+902,30,M,manager,Nashville,comedy_fan,"{'Comedy': 0.7, 'Romance': 0.3}",3.6,0.6,0.45
+903,35,M,librarian,Paris,comedy_fan,"{'Comedy': 0.7, 'Romance': 0.3}",3.6,0.6,0.45
+904,50,F,writer,Paris,comedy_fan,"{'Comedy': 0.7, 'Romance': 0.3}",3.6,0.6,0.45
+905,37,F,architect,London,comedy_fan,"{'Comedy': 0.7, 'Romance': 0.3}",3.6,0.6,0.45
+906,35,F,architect,Phoenix,comedy_fan,"{'Comedy': 0.7, 'Romance': 0.3}",3.6,0.6,0.45
+907,18,F,artist,Boston,comedy_fan,"{'Comedy': 0.7, 'Romance': 0.3}",3.6,0.6,0.45
+908,43,F,journalist,Nashville,comedy_fan,"{'Comedy': 0.7, 'Romance': 0.3}",3.6,0.6,0.45
+909,42,M,accountant,Boston,comedy_fan,"{'Comedy': 0.7, 'Romance': 0.3}",3.6,0.6,0.45
+910,60,M,lawyer,Nashville,comedy_fan,"{'Comedy': 0.7, 'Romance': 0.3}",3.6,0.6,0.45
+911,31,M,photographer,Austin,comedy_fan,"{'Comedy': 0.7, 'Romance': 0.3}",3.6,0.6,0.45
+912,37,M,lawyer,Portland,comedy_fan,"{'Comedy': 0.7, 'Romance': 0.3}",3.6,0.6,0.45
+913,37,F,photographer,Minneapolis,comedy_fan,"{'Comedy': 0.7, 'Romance': 0.3}",3.6,0.6,0.45
+914,53,M,scientist,Nashville,comedy_fan,"{'Comedy': 0.7, 'Romance': 0.3}",3.6,0.6,0.45
+915,33,F,engineer,Miami,comedy_fan,"{'Comedy': 0.7, 'Romance': 0.3}",3.6,0.6,0.45
+916,38,M,designer,Boston,comedy_fan,"{'Comedy': 0.7, 'Romance': 0.3}",3.6,0.6,0.45
+917,42,M,designer,Nashville,comedy_fan,"{'Comedy': 0.7, 'Romance': 0.3}",3.6,0.6,0.45
+918,37,M,architect,New York,comedy_fan,"{'Comedy': 0.7, 'Romance': 0.3}",3.6,0.6,0.45
+919,29,F,engineer,Phoenix,comedy_fan,"{'Comedy': 0.7, 'Romance': 0.3}",3.6,0.6,0.45
+920,37,M,architect,Denver,comedy_fan,"{'Comedy': 0.7, 'Romance': 0.3}",3.6,0.6,0.45
+921,47,M,librarian,Berlin,comedy_fan,"{'Comedy': 0.7, 'Romance': 0.3}",3.6,0.6,0.45
+922,22,M,student,Seattle,comedy_fan,"{'Comedy': 0.7, 'Romance': 0.3}",3.6,0.6,0.45
+923,36,M,journalist,Houston,comedy_fan,"{'Comedy': 0.7, 'Romance': 0.3}",3.6,0.6,0.45
+924,26,M,engineer,Boston,comedy_fan,"{'Comedy': 0.7, 'Romance': 0.3}",3.6,0.6,0.45
+925,49,M,lawyer,Portland,comedy_fan,"{'Comedy': 0.7, 'Romance': 0.3}",3.6,0.6,0.45
+926,18,M,student,Sydney,comedy_fan,"{'Comedy': 0.7, 'Romance': 0.3}",3.6,0.6,0.45
+927,28,F,salesman,San Francisco,comedy_fan,"{'Comedy': 0.7, 'Romance': 0.3}",3.6,0.6,0.45
+928,39,M,nurse,Portland,comedy_fan,"{'Comedy': 0.7, 'Romance': 0.3}",3.6,0.6,0.45
+929,53,F,librarian,Portland,comedy_fan,"{'Comedy': 0.7, 'Romance': 0.3}",3.6,0.6,0.45
+930,34,M,doctor,Paris,comedy_fan,"{'Comedy': 0.7, 'Romance': 0.3}",3.6,0.6,0.45
+931,28,M,designer,Los Angeles,comedy_fan,"{'Comedy': 0.7, 'Romance': 0.3}",3.6,0.6,0.45
+932,57,M,librarian,Berlin,comedy_fan,"{'Comedy': 0.7, 'Romance': 0.3}",3.6,0.6,0.45
+933,18,F,engineer,Phoenix,comedy_fan,"{'Comedy': 0.7, 'Romance': 0.3}",3.6,0.6,0.45
+934,18,F,accountant,London,comedy_fan,"{'Comedy': 0.7, 'Romance': 0.3}",3.6,0.6,0.45
+935,40,F,salesman,Denver,comedy_fan,"{'Comedy': 0.7, 'Romance': 0.3}",3.6,0.6,0.45
+936,28,F,journalist,Phoenix,comedy_fan,"{'Comedy': 0.7, 'Romance': 0.3}",3.6,0.6,0.45
+937,22,M,salesman,Austin,comedy_fan,"{'Comedy': 0.7, 'Romance': 0.3}",3.6,0.6,0.45
+938,43,F,manager,Miami,comedy_fan,"{'Comedy': 0.7, 'Romance': 0.3}",3.6,0.6,0.45
+939,37,M,musician,Chicago,comedy_fan,"{'Comedy': 0.7, 'Romance': 0.3}",3.6,0.6,0.45
+940,28,M,photographer,New York,comedy_fan,"{'Comedy': 0.7, 'Romance': 0.3}",3.6,0.6,0.45
+941,19,M,photographer,Sydney,comedy_fan,"{'Comedy': 0.7, 'Romance': 0.3}",3.6,0.6,0.45
+942,45,F,accountant,Portland,comedy_fan,"{'Comedy': 0.7, 'Romance': 0.3}",3.6,0.6,0.45
+943,42,M,manager,Austin,comedy_fan,"{'Comedy': 0.7, 'Romance': 0.3}",3.6,0.6,0.45
